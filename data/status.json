@@ -1,15 +1,15 @@
 {
  "basis": {
-  "Census address match": 1276,
+  "Census address match": 1273,
   "County not confirmed": 16,
   "Likely county": 73,
   "ODOT county code": 14,
-  "ZIP in one county": 118
+  "ZIP in one county": 117
  },
- "built": "2026-11-29T01:42:52+00:00",
- "confirmed": 1408,
+ "built": "2026-11-29T07:42:22+00:00",
+ "confirmed": 1404,
  "epa_as_of": "11/27/2026 9:00:04 PM",
- "epa_posted": "Sun, 29 Nov 2026 01:38:22 GMT",
+ "epa_posted": "Sun, 29 Nov 2026 07:38:17 GMT",
  "epa_rows": 73369,
  "epa_sha256": "47ae3cf3eb6913add00722855e5a5bb1888e74add5c983b5e3a4c50d4626fdbf",
  "likely": 73,
@@ -187,12 +187,12 @@
   "1216": {
    "abate_underway": 6,
    "abate_upcoming": 2,
-   "demo_underway": 23,
+   "demo_underway": 22,
    "demo_upcoming": 1,
    "likely": 4,
    "maybe": 3,
    "not_confirmed": 4,
-   "sites": 31
+   "sites": 30
   },
   "125": {
    "abate_underway": 2,
@@ -217,12 +217,12 @@
   "1410": {
    "abate_underway": 33,
    "abate_upcoming": 8,
-   "demo_underway": 79,
+   "demo_underway": 78,
    "demo_upcoming": 22,
    "likely": 3,
    "maybe": 4,
    "not_confirmed": 3,
-   "sites": 118
+   "sites": 117
   },
   "245": {
    "abate_underway": 6,
@@ -245,14 +245,14 @@
    "sites": 119
   },
   "310": {
-   "abate_underway": 209,
+   "abate_underway": 208,
    "abate_upcoming": 13,
-   "demo_underway": 170,
+   "demo_underway": 169,
    "demo_upcoming": 25,
    "likely": 0,
    "maybe": 1,
    "not_confirmed": 0,
-   "sites": 378
+   "sites": 377
   },
   "329": {
    "abate_underway": 7,
@@ -267,12 +267,12 @@
   "423": {
    "abate_underway": 65,
    "abate_upcoming": 4,
-   "demo_underway": 122,
+   "demo_underway": 121,
    "demo_upcoming": 18,
    "likely": 15,
    "maybe": 3,
    "not_confirmed": 18,
-   "sites": 198
+   "sites": 197
   },
   "480": {
    "abate_underway": 3,
@@ -365,14 +365,14 @@
    "sites": 59
   },
   "860": {
-   "abate_underway": 209,
+   "abate_underway": 208,
    "abate_upcoming": 13,
-   "demo_underway": 170,
+   "demo_underway": 169,
    "demo_upcoming": 25,
    "likely": 0,
    "maybe": 1,
    "not_confirmed": 0,
-   "sites": 378
+   "sites": 377
   },
   "894": {
    "abate_underway": 45,
@@ -398,8 +398,8 @@
  "no_details": 2,
  "not_confirmed": 89,
  "not_confirmed_no_local": 8,
- "notifications": 995,
+ "notifications": 991,
  "review": 94,
- "sites": 1497,
- "today": "2026-11-28"
+ "sites": 1493,
+ "today": "2026-11-29"
 }
