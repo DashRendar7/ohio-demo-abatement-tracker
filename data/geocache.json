@@ -1,12 +1,12 @@
 {
 "0 Andover OH 44003": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "0 Byxbe Parkway Delaware OH 43015": {
 "alt": null,
@@ -19,21 +19,21 @@
 },
 "0 E. High St. Mendon OH 45862": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "0 Hartsook Rd Vinton OH 45686": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "0 High St Mendon OH 45862": {
 "alt": null,
@@ -46,12 +46,12 @@
 },
 "0 State Route 155 Hemlock OH 48626": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "Tie",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "0.62 Miles West of SR-71 Columbus OH 43232": {
 "alt": null,
@@ -64,12 +64,12 @@
 },
 "0.92 Mi N Of SR245 Marysville OH 43040": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "06959 Glynwood Road St. Marys OH 45885": {
 "county": "39011",
@@ -80,12 +80,12 @@
 },
 "1 Akron General Avenue Akron OH 44137": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "1 Hilltop Lanen Cincinnati OH 45208": {
 "county": "39061",
@@ -110,30 +110,30 @@
 },
 "1 Paycor Stadium Cincinnati OH 45202": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "1 Perkins Square Akron OH 44308": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "1 Riverside Plaza Columbus OH 43215": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "1 South High Street Akron OH 44308": {
 "county": "39153",
@@ -158,12 +158,12 @@
 },
 "1.70 Mi East of Jct SR237 Coordinates: 41.69331, -81.790108 Lakewood OH 44107": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "1.99 Miles East of SR-270 Columbus OH 43232": {
 "alt": null,
@@ -183,12 +183,12 @@
 },
 "10 Imperial Street New Lexington OH 43764": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "100 E. Fifth St. Cincinnati OH 45202": {
 "county": "39061",
@@ -297,12 +297,12 @@
 },
 "1002 Gilbert Ave Cincinnati OH 45202": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "10035 Township Road 253 Lakeview OH 43331": {
 "county": "39091",
@@ -560,12 +560,12 @@
 },
 "105 Jefferson St. Mendon OH 45862": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "105 Lake St. Delaware OH 43015": {
 "county": "39041",
@@ -758,12 +758,12 @@
 },
 "1100 Squires Aurora OH 44202": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "11000 Cedar Avenue Cleveland OH 44106": {
 "county": "39035",
@@ -816,12 +816,12 @@
 },
 "11158 OH-38 Milford Center OH 43045": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "1118 Troy Hill Road Urbana OH 43078": {
 "county": "39021",
@@ -1086,12 +1086,12 @@
 },
 "1164-1188 Hill Road N Pickerington OH 43147": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "11641 Mosteller Road Cincinnati OH 45241": {
 "county": "39061",
@@ -1116,12 +1116,12 @@
 },
 "117 3rd St. Ansonia OH 45303": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "117 S Kilmer Dayton OH 45417": {
 "county": "39113",
@@ -1281,12 +1281,12 @@
 },
 "12016 Nelson Parkman Road Ravenna OH 44266": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "12020 Jug St. Johnstown OH 43031": {
 "county": "39089",
@@ -1325,12 +1325,12 @@
 },
 "121 S. Lake St. Gypsum OH 43433": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "121 W Beech St. Hillsboro OH 45133": {
 "county": "39071",
@@ -1362,21 +1362,21 @@
 },
 "12138 Jug St. Johnstown OH 43031": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "12170 Jug St. Johnstown OH 43031": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "1219 Oak Knoll Warren OH 44484": {
 "county": "39155",
@@ -1387,21 +1387,21 @@
 },
 "12190 Jug St. Johnstown OH 43031": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "12196 Jug St. Johnstown OH 43031": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "122 west Smith Street Hicksvillle OH 43526": {
 "county": "39039",
@@ -1524,12 +1524,12 @@
 },
 "1236 Cherry Street Granville OH 43023": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "1239 East Ash Street Piqua OH 45356": {
 "county": "39109",
@@ -1638,12 +1638,12 @@
 },
 "12755 Berkshire Road Cleveland Heights OH 44106": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "1276 W 3rd Street Cleveland OH 44113": {
 "county": "39035",
@@ -1710,21 +1710,21 @@
 },
 "1293 CR B Deshler OH 43516": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "1293 cr B Deshler OH 43516": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "12955 Snow Road Parma OH 44130": {
 "county": "39035",
@@ -1742,12 +1742,12 @@
 },
 "12th Avenue and Neil Avenue Columbus OH 43210": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "Tie",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "13-17 East Main St Salineville OH 43945": {
 "county": "39029",
@@ -1786,12 +1786,12 @@
 },
 "13094 Barrett Mill Road Bainbridge OH 45612": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "131 E. Central Ave. Van Wert OH 45891": {
 "county": "39161",
@@ -1865,12 +1865,12 @@
 },
 "1337 East Third Street Dayton OH 45403": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "Tie",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "134 South Ave SW Massillon OH 44646": {
 "county": "39151",
@@ -1944,12 +1944,12 @@
 },
 "13618 Rd 171 Defiance OH 43512": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "Tie",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "1367 Hamilton Street SW Warren OH 44485": {
 "county": "39155",
@@ -2121,12 +2121,12 @@
 },
 "14266 3rd St. Rocky Ridge OH 43458": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "143 West Main Street Corning OH 43730": {
 "county": "39127",
@@ -2165,12 +2165,12 @@
 },
 "14438 RD 126 PAULDING OH 45879": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "Tie",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "14460 Euclid Ave. East Cleveland OH 44112": {
 "alt": null,
@@ -2204,12 +2204,12 @@
 },
 "145 Truax RD Cloverdale OH 45827": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "14501 - 14515 Detroit Avenue Lakewood OH 44107": {
 "county": "39035",
@@ -2276,12 +2276,12 @@
 },
 "1488 US-68 Wilmington OH 45177": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "149 Thompson Ave. East Liverpool OH 43920": {
 "county": "39029",
@@ -2334,21 +2334,21 @@
 },
 "15 W. Water Street hillsboro OH 45133": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "150 Avon Belden Rd Avon Lake OH 44012": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "150 Breaden St Youngstown OH 44502": {
 "county": "39099",
@@ -2520,12 +2520,12 @@
 },
 "155 Fifth Street Barberton OH 44203": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "Tie",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "155 Freedom Rd. Painesville OH 44077": {
 "county": "39085",
@@ -2543,12 +2543,12 @@
 },
 "15676 OH-691 Nelsonville OH 45764": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "157 ISABEL AVE. SE NEWARK OH 43055": {
 "county": "39089",
@@ -2678,12 +2678,12 @@
 },
 "1616-1636 St Clair Ave Cleveland OH 44106": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "1617 Highland aVE Portsmouth OH 45662": {
 "county": "39145",
@@ -2722,12 +2722,12 @@
 },
 "163 Stormont Street New Concord OH 43762": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "16360 Euclid Ave East Cleveland OH 44112": {
 "county": "39035",
@@ -2845,12 +2845,12 @@
 },
 "1716 Wilson Road Wooster OH 44691": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "1719 Anderson Blvd East Liverpool OH 43920": {
 "county": "39029",
@@ -2910,12 +2910,12 @@
 },
 "17499 West Sprague Road Middleburg Heights OH 44130": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "175 N Marion Dayton OH 45417": {
 "county": "39113",
@@ -2947,12 +2947,12 @@
 },
 "17531 Dana Avenue Cincinnati OH 45207": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "1757 Township Road 115 Rayland OH 43943": {
 "alt": null,
@@ -3028,12 +3028,12 @@
 },
 "180 1st St Barberton OH 44203": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "Tie",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "1800 Industrial Dr. Celina OH 45822": {
 "county": "39107",
@@ -3261,12 +3261,12 @@
 },
 "1900 Ft. Amanda Rd. Lima OH 45804": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "1901 Turkeyfoot Lake Rd Akron OH 44312": {
 "county": "39153",
@@ -3312,12 +3312,12 @@
 },
 "1947 Harrington Memorial Rd. Mansfield OH 44903": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "195 Wadsworth Road Wadsworth OH 44281": {
 "county": "39103",
@@ -3349,12 +3349,12 @@
 },
 "196 Charles Warren OH 44483": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "Tie",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "1973 Edison Drive Piqua OH 45356": {
 "county": "39109",
@@ -3400,12 +3400,12 @@
 },
 "1998 Refugee Street Millersport OH 43046": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "19991 Villaview Road Cleveland OH 44119": {
 "county": "39035",
@@ -3437,21 +3437,21 @@
 },
 "200 HOLLY LANE GALLIPOLIS OH 45631": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "200 Innovation Way Akron OH 44301": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "200 LINCOLN AVE. NW CANTON OH 44708": {
 "county": "39151",
@@ -3651,12 +3651,12 @@
 },
 "2040 Midway Mall Elyria OH 44035": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "2042 Claremont Ave. Ashland OH 44805": {
 "county": "39005",
@@ -3849,21 +3849,21 @@
 },
 "21000 Brookpark Rd Cleveland OH 44135": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "21000 Brookpark Road Cleveland OH 44135": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "2101 Charles Street Portsmouth OH 45662": {
 "county": "39145",
@@ -3923,12 +3923,12 @@
 },
 "2121 MLK Jr. Drive Cleveland OH 44106": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "2121 WALCUTT RD COLUMBUS OH 43228": {
 "county": "39049",
@@ -4023,12 +4023,12 @@
 },
 "217 Alex Rd Miamisburg OH 45342": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "2173 Jervis Road Columbus OH 43221": {
 "county": "39049",
@@ -4104,12 +4104,12 @@
 },
 "2200 W. Scott Park Drive Toledo OH 43607": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "2200 Winemiller Batavia OH 45103": {
 "county": "39025",
@@ -4137,12 +4137,12 @@
 "county": "39035",
 "matched": "2230 SUPERIOR VIA, CLEVELAND, OH, 44113"
 },
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "2216 Milan Road Sandusky OH 44870": {
 "county": "39043",
@@ -4221,12 +4221,12 @@
 "county": "39155",
 "matched": "2234 S MAIN ST, WARREN, OH, 44481"
 },
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "2235 Holt Road Grove City OH 43123": {
 "county": "39049",
@@ -4272,12 +4272,12 @@
 },
 "227 3rd street Canton OH 44702": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "Tie",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "2274 Canal Rd Cleveland OH 44113": {
 "county": "39035",
@@ -4463,12 +4463,12 @@
 },
 "235 Forest Warren OH 44483": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "Tie",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "2350 COLLING RD.SE NEWARK OH 43055": {
 "alt": null,
@@ -4481,12 +4481,12 @@
 },
 "2352 state route 45 austinburg OH 44010": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "23555 Euclid Ave Euclid OH 44117": {
 "county": "39035",
@@ -4567,30 +4567,30 @@
 },
 "2409 State Route 750 Powell OH 43065": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "24097 RD I-23 Cloverdale OH 45827": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "24097 RD I-23 cloverdale OH 45827": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "241 South Abbe Road Elyria OH 44035": {
 "county": "39093",
@@ -4601,12 +4601,12 @@
 },
 "2419 state rt 618 belpre OH 45714": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "2426 Middle Road Ashtabula OH 44004": {
 "county": "39007",
@@ -4823,12 +4823,12 @@
 "county": "39061",
 "matched": "26 WEST ST, CINCINNATI, OH, 45220"
 },
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "Tie",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "260 E Main Street Ney OH 43549": {
 "county": "39039",
@@ -4902,21 +4902,21 @@
 },
 "26427 OH-281 Defiance OH 43512": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "26427 State Route 281 Defiance OH 43512": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "265 Washington Avenue Elyria OH 44035": {
 "county": "39093",
@@ -4934,12 +4934,12 @@
 },
 "2655 W National Road Springfield OH 45504": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "2663 Bloom Dr Columbus OH 43219": {
 "county": "39049",
@@ -5141,12 +5141,12 @@
 },
 "28009 TR 281 newcomerstown OH 43832": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "Tie",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "2801 Gallia Pike Franklin Furnace OH 45629": {
 "county": "39145",
@@ -5171,21 +5171,21 @@
 },
 "28099 County Road 12 Coshocton OH 43812": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "28099 Cr 12 Coshocton OH 43812": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "281 Dickey Ave NW Warren OH 44485": {
 "county": "39155",
@@ -5252,12 +5252,12 @@
 },
 "286 Ogden Avenue Fairborn OH 45324": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "2860 E 130th St Cleveland OH 44120": {
 "county": "39035",
@@ -5352,12 +5352,12 @@
 },
 "2900 Lorain Road North olmsted OH 44070": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "29000 Center Ridge Rd Westlake OH 44145": {
 "county": "39035",
@@ -5599,21 +5599,21 @@
 },
 "301 Clifton Court Cincinnati OH 45221": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "301 Clifton Ct./318 College Ct. Cincinnati OH 45221": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "301 E State Street Trenton OH 45067": {
 "county": "39017",
@@ -5834,12 +5834,12 @@
 },
 "318 College Ct Cincinnati OH 45221": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "318 GIRARD AVE SE CANTON OH 44707": {
 "county": "39151",
@@ -5878,21 +5878,21 @@
 },
 "3200 Vine St Cincinnati OH 45220": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "3200 Vine Street Cincinnati OH 45220": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "3202 West 30th Street Cleveland OH 44109": {
 "county": "39035",
@@ -6015,12 +6015,12 @@
 },
 "329 Judson Ave Youngstown OH 44502": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "Tie",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "3296 W. 23rd Street Cleveland OH 44109": {
 "county": "39035",
@@ -6066,12 +6066,12 @@
 },
 "3300 Mayfield Rd. Cleveland Hts. OH 44118": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "3301 Payne Ave Cleveland OH 44114": {
 "county": "39035",
@@ -6180,21 +6180,21 @@
 },
 "33300 Cleveland Clinic Blvd avon OH 44011": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "33300 Cleveland Clinic Blvd. Avon OH 44011": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "3333 Burnett Avenue Cincinnati OH 45214": {
 "county": "39061",
@@ -6261,12 +6261,12 @@
 },
 "33600 Chagrin Blvd Pepper Pike OH 44124": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "3363 Clark Mill Road Norton OH 44203": {
 "county": "39153",
@@ -6291,12 +6291,12 @@
 },
 "3400 Vine Street Cincinnati OH 45220": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "341 West Central Ave Dayton OH 45449": {
 "county": "39113",
@@ -6510,12 +6510,12 @@
 },
 "3685 Dublin-Granville Road Dublin OH 43017": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "369 Tod Avenue NW Warren OH 44485": {
 "alt": null,
@@ -6598,12 +6598,12 @@
 },
 "38 Fountain Square Plaza Cincinnati OH 45263": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "Tie",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "380 S Sycamore St St. Henry OH 45883": {
 "county": "39107",
@@ -6656,12 +6656,12 @@
 },
 "385 North Warren OH 44483": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "Tie",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "3867 Independence Rd. Cleveland OH 44105": {
 "county": "39035",
@@ -6679,21 +6679,21 @@
 },
 "39.17417 Lattitude, -84.48549 Longitude Cincinnati OH 45237": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "39.815046-84.044746 Dayton OH 45433": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "3900 N SUMMIT ST (AKA-3910 N SUMMIT ST) BAYVIEW CLUB HOUSE TOLEDO OH 43611": {
 "county": "39095",
@@ -6760,12 +6760,12 @@
 },
 "400 Dayton Street Hamilton OH 45011": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "4000 Watterson Street (aka 6000 Murray) Cincinnati OH 45227": {
 "county": "39061",
@@ -6804,12 +6804,12 @@
 },
 "4014 Medina Rd Copley OH 44321": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "4019 E. Filager Rd batavia OH 45103": {
 "county": "39025",
@@ -6820,12 +6820,12 @@
 },
 "4025 Alexander lane williamsburg OH 45176": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "4041 Northfield Road Highland Hills OH 44122": {
 "county": "39035",
@@ -6871,12 +6871,12 @@
 },
 "40\u00b049'33.99\" N 82\u00b057'22.61\" W Bucyrus OH 44820": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "410 Canton St Youngstown OH 44502": {
 "county": "39099",
@@ -7006,12 +7006,12 @@
 },
 "4180 Watson Way Dayton OH 45433": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "4199 West Dublin Granville Road Dublin OH 43017": {
 "county": "39049",
@@ -7190,12 +7190,12 @@
 },
 "4400 Everett Road Akron OH 44333": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "441 Vine Street Cincinnati OH 45202": {
 "county": "39061",
@@ -7262,12 +7262,12 @@
 },
 "444 Nordson Drive Amherst OH 44001": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "4440 Quick Road Peninsula OH 44264": {
 "county": "39153",
@@ -7383,12 +7383,12 @@
 },
 "4577 Emerson Road South Euclid OH 44121": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "459 Main St. Philo OH 43771": {
 "county": "39119",
@@ -7413,12 +7413,12 @@
 },
 "4600 Madison School Drive Groveport OH 43125": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "4618 (aka, 4618-4652) Wilmington Pike Kettering OH 45440": {
 "county": "39113",
@@ -7576,12 +7576,12 @@
 },
 "4800 Monroe st sylvania OH 43560": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "4826 Fairland Road Barberton OH 44203": {
 "county": "39153",
@@ -7683,12 +7683,12 @@
 },
 "4th Street Bridge over I-70 Columbus OH 43215": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "5 Clay Street Clifton OH 45316": {
 "county": "39057",
@@ -7699,12 +7699,12 @@
 },
 "50 Village Hall Road New Albany OH 4354": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "Tie",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "50 west walnut jefferson OH 44047": {
 "county": "39007",
@@ -7722,21 +7722,21 @@
 },
 "500 Maple St Dupont OH 45837": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "500 Maple street Dupont OH 45837": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "500 N. 4th Street Coshocton OH 43812": {
 "county": "39031",
@@ -7768,12 +7768,12 @@
 },
 "5022 Old Windham Ridge Rd. Newton Falls OH 44444": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "504 S 4th Street Ironton OH 45638": {
 "county": "39087",
@@ -7917,12 +7917,12 @@
 },
 "5151 Wright Ave Fairborn OH 45324": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "5155 Warner Kinsman OH 44428": {
 "county": "39155",
@@ -7954,21 +7954,21 @@
 },
 "520 Northeast St Hillsboro OH 45133": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "520 S. Main St. Bay Village OH 44140": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "5206 Clover Valley Road Johnstown OH 43031": {
 "county": "39089",
@@ -7986,12 +7986,12 @@
 },
 "5210 Airbase Road Ashville OH 43103": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "523 Stimmel Rd. Columbus OH 43223": {
 "county": "39049",
@@ -8044,12 +8044,12 @@
 },
 "529 OH-125 Cincinnati OH 45255": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "529 Sawyer Blvd Columbus OH 43203": {
 "county": "39049",
@@ -8088,21 +8088,21 @@
 },
 "5300 Riverside Drive Cleveland OH 44135": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "531 Douglas Warren OH 44483": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "Tie",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "5311 Shady Newton Falls OH 44444": {
 "county": "39155",
@@ -8162,12 +8162,12 @@
 },
 "5381 Darrow Road Hudson OH 44236": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "5391 Lee Rd. Maple Heights OH 44137": {
 "county": "39035",
@@ -8185,12 +8185,12 @@
 },
 "5410 Vine Street Cincinnati OH 45217": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "544 Braceville Robinson Road NW Newton Falls OH 44444": {
 "county": "39155",
@@ -8243,12 +8243,12 @@
 },
 "550 Moore Road Avon Lake OH 44012": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "550 Shoop Dayton OH 45402": {
 "county": "39113",
@@ -8457,12 +8457,12 @@
 },
 "5785 Skeel Avenue Dayton OH 45433": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "5800 Cleveland Memorial Shoreway Cleveland OH 44102": {
 "county": "39035",
@@ -8494,12 +8494,12 @@
 },
 "5821-5823-5825-5827 Bramble Cincinnati OH 45227": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "5829 Bramble Ave Cincinnati OH 45227": {
 "county": "39061",
@@ -8615,12 +8615,12 @@
 },
 "603 D Court Ct Newton Falls OH 44444": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "6036 Lexington Salem Rd. West Alexandria OH 45381": {
 "county": "39135",
@@ -8848,12 +8848,12 @@
 },
 "647 Tod Ave Warren OH 44485": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "6478 State Road Unit G9 Parma OH 44134": {
 "county": "39035",
@@ -8892,12 +8892,12 @@
 },
 "6506 OH 229 Centerburg OH 45629": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "651 E University St Wooster OH 44691": {
 "county": "39169",
@@ -8964,12 +8964,12 @@
 },
 "660 Stumbo Road Ontario OH 44906": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "660 Walbridge toledo OH 43609": {
 "county": "39095",
@@ -9218,12 +9218,12 @@
 },
 "717 E 17th Ave Columbus OH 43211": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "719 Ingram St. Dayton OH 45417": {
 "county": "39113",
@@ -9292,12 +9292,12 @@
 },
 "7274 North SR 345 Clayton OH 45315": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "7288 Old grade road Chesterhill OH 43728": {
 "county": "39115",
@@ -9399,12 +9399,12 @@
 },
 "7541 OH-7541 Celina OH 45822": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "757 Mooberry Street Columbus OH 43205": {
 "county": "39049",
@@ -9506,12 +9506,12 @@
 },
 "800 DuPont Road Circleville OH 43113": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "800 Huron Dayton OH 45402": {
 "county": "39113",
@@ -9532,12 +9532,12 @@
 "county": "39167",
 "matched": "805 CENTER ST, BEVERLY, OH, 45715"
 },
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "805 S Perry ST napoleon OH 43545": {
 "county": "39069",
@@ -9674,12 +9674,12 @@
 },
 "828 3rd Ave. Gallipolis OH 45631": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "Tie",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "8287 Winton Rd Cincinnati OH 45231": {
 "county": "39061",
@@ -9697,12 +9697,12 @@
 },
 "8302 S Perimeter Road Columbus OH 43217": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "835 North Cassady Avenue Columbus OH 43219": {
 "county": "39049",
@@ -9720,21 +9720,21 @@
 },
 "8359 County Road 95 Roseville OH 43777": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "838 Lisbon St. East Liverpool OH 43920": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "840 Sumner St Akron OH 44311": {
 "county": "39153",
@@ -9787,21 +9787,21 @@
 },
 "8533 Ohio 119 Maria Stien OH 45860": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "8570 Taylor Made Rd. Chagrin Falls OH 44023": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "860 Walter Road Medina OH 44256": {
 "county": "39103",
@@ -9812,21 +9812,21 @@
 },
 "862 ARIAN DR MANCHESTER OH 45144": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "862 ARIAN DRIVE MANCHESTER OH 45144": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "8665 Tanglewood Trail Chagrin Falls OH 44023": {
 "county": "39055",
@@ -9865,21 +9865,21 @@
 },
 "8700 Mason-Montgomery Road Mason OH 45040": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "8750 High Street SE Hemlock OH 43730": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "876 West Maple Street Hartville OH 44632": {
 "county": "39151",
@@ -10051,12 +10051,12 @@
 },
 "9245 Pike Twp Junction City OH 43748": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "927 5th St NW Canton OH 44709": {
 "county": "39151",
@@ -10235,12 +10235,12 @@
 },
 "9737 Kings Auto Mall Rd Cincinnati OH 45249": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "9772 Diagonal Road Mantua OH 44255": {
 "county": "39133",
@@ -10279,12 +10279,12 @@
 },
 "9873 RD 151 OAKWOOD OH 45873": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "Tie",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "99 Kent St Akron OH 44308": {
 "county": "39153",
@@ -10323,264 +10323,264 @@
 },
 "Baseline Road over Ashland Railroad Plymouth OH 44865": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "Berlin Station Rd Bridge Berlin Center OH 44401": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "CR 65, Mile Marker 2.11 Monroeville OH 44847": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "Cedar Avenue Bridge Over I-90 Highway in Cleveland OH 44115": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "Coordinates: 41.394753, -81.43775 SOLON OH 44139": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "Coordinates: 41.394983, -81.437908 SOLON OH 44139": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "Coordinates: 41.409455, -81.470341 SOLON OH 44139": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "Coordinates: 41.409588, -81.470106 SOLON OH 44139": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "E 1st Street Roseville OH 43777": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "E 22nd Street Bridge over Innerbelt Fwy Cleveland OH 44115": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "Granger-Rd Bridge over I-480 Brooklyn Heights OH 44131": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "I-71 N Ramp Bridge over I-480 Cleveland OH 44135": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "I-77 Bridge over E 14th St Cuyahoga OH 44115": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "I-77 Bridge over E 22nd St Cleveland OH 44115": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "I-77 Bridge over OH-87 Cleveland OH 44115": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "I-90 Bridge over Joslyn Road, NS, RTA Cleveland OH 44111": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "I-90 over the Rocky River (SFN 1808567) Rocky River OH 44116": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "IR 480 Bridge over Stow Rd Hudson OH 44236": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "IR 680 over Price Rd and Mill Creek Youngstown OH 44509": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "Interstate 70 over State Route 149 Belmont OH 43718": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "Kuther Rd Bridge over RR Tracks Sidney OH 45365": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "MAHONING AVE BRIDGE OVER RT 680 YOUNGSTOWN OH 44509": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "Mile mark 0.3 of Township Road 103 Nile Township OH 45663": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "Mile marker 0.87 of State Route 788 Jackson OH 45640": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "Mile marker 6.82 on SR 139 Jefferson Township OH 45640": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "OH 73 over East Fork Little Miami River New Vienna OH 45159": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "OH-7 Stratton OH 43961": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "One Flexjet Pkwy Richmond Heights OH 44143": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "One Perkins Square Akron OH 44308": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "One University Plaza Youngstown OH 44502": {
 "county": "39099",
@@ -10591,219 +10591,219 @@
 },
 "P.O. Box 5190 Kent OH 44242": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "Pylon Road Wright-Patterson AFB OH 45433": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "Q + R Street Dayton OH 45433": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "R-808 CR 6C Liberty Center OH 43532": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "Ramp K I-270 WB to I-71 SB Columbus OH 43229": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "Ramp K Over Ramp O I-270 WB to I-71 SB Columbus OH 43229": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "Ramp O I-71 NB to I-70 WB Columbus OH 43229": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "Route 8 Bridge crossing the Little Cuyahoga River, North Street, RR Tracks Akron OH 44304": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "SOUTH AVE. OVER INTERSTATE 680 MAHONING COUNTY YOUNGSTOWN OH 44509": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "SR 14 Bridge over Tinkers Creek Bedford OH 44146": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "SR 746 Bridge over Olentangy River Caledonia OH 43314": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "See attached building list Columbus OH 43210": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "See attached building list Lima OH 45802": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "See attached building list Mansfielf OH 44901": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "See attached building list Marion OH 43301": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "See attached building list Newark OH 43056": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "See attached building list Wooster OH 44691": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "Shurz Road over Elk Creek Middletown OH 45042": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "South G Street Bridge Hamilton OH 45013": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "Spruce Avenue bridge over railroad Sidney OH 45365": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "State Forest Service Road 1 over Pond Ru Nile Township OH 45684": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "State Route 148 Over Capitina Creek Barnesville OH 45011": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "State Route 73 over Ohio Brush Creek Jackson Township OH 45133": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "Township Road 921 over Little Muskingum Reno OH 45773": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "U469 CR 1D Liberty Center OH 43532": {
 "county": "39069",
@@ -10814,83 +10814,83 @@
 },
 "UNI 33-7.85/7.86 L&R over SR 245 Marysville OH 43040": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "UNI 33-8.79/8.80 L&R over Northwest Pkwy Marysville OH 43040": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "US 30 E Bridge over RR Bucyrus OH 44820": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "US 30 W Bridge over RR Bucyrus OH 44820": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "US 33 Bridge over CR114 (Waldo Rd) Marysville OH 43040": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "US 33 Bridge over Raymond Rd Marysville OH 43040": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "US 6 Bridge Over Abandoned RR Napoleon OH 43545": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "WAY-CR436-0.50 Apple Creek OH 44606": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 },
 "West Junction Road Bridge over RR Chillicothe OH 45601": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-11-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-11-30"
 }
 }
