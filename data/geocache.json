@@ -346,6 +346,13 @@
 "type": "Exact",
 "when": "2026-11-16"
 },
+"101 E. Federal Street Youngstown OH 44503": {
+"county": "39099",
+"match": "Match",
+"matched": "101 FEDERAL PLZ E, YOUNGSTOWN, OH, 44503",
+"type": "Non_Exact",
+"when": "2026-12-01"
+},
 "101 E. Spring Street St. Mary's OH 44885": {
 "county": "39011",
 "match": "Match",
@@ -359,6 +366,13 @@
 "matched": "101 FAIRVIEW WAY, MINGO JUNCTION, OH, 43938",
 "type": "Exact",
 "when": "2026-11-16"
+},
+"101 Lawrence Street Proctorville OH 45669": {
+"county": "39087",
+"match": "Match",
+"matched": "101 LAWRENCE ST, PROCTORVILLE, OH, 45669",
+"type": "Exact",
+"when": "2026-12-01"
 },
 "10119 Walnut Creek Pike Ashville OH 43103": {
 "county": "39129",
@@ -2174,12 +2188,12 @@
 },
 "14460 Euclid Ave. East Cleveland OH 44112": {
 "alt": null,
-"alt_when": "2026-11-16",
+"alt_when": "2026-12-01",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-16"
+"when": "2026-12-01"
 },
 "14477 Watkins Rd Marysville OH 43040": {
 "county": "39159",
@@ -4734,6 +4748,13 @@
 "type": "Exact",
 "when": "2026-11-16"
 },
+"250 Ludlow Ave Cincinnati OH 45202": {
+"county": "39061",
+"match": "Match",
+"matched": "250 LUDLOW AVE, CINCINNATI, OH, 45220",
+"type": "Non_Exact",
+"when": "2026-12-01"
+},
 "2500 Airport Drive Columbus OH 43219": {
 "county": "39049",
 "match": "Match",
@@ -6654,6 +6675,13 @@
 "type": "Exact",
 "when": "2026-11-26"
 },
+"3849 30th ST.NE CANTON OH 44705": {
+"county": "39151",
+"match": "Match",
+"matched": "3849 30TH ST NE, CANTON, OH, 44705",
+"type": "Exact",
+"when": "2026-12-01"
+},
 "385 North Warren OH 44483": {
 "alt": null,
 "alt_when": "2026-11-30",
@@ -6669,6 +6697,13 @@
 "matched": "3867 INDEPENDENCE RD, CLEVELAND, OH, 44105",
 "type": "Exact",
 "when": "2026-11-16"
+},
+"3887 Martha Ave Toledo OH 43612": {
+"county": "39095",
+"match": "Match",
+"matched": "3887 MARTHA AVE, TOLEDO, OH, 43612",
+"type": "Exact",
+"when": "2026-12-01"
 },
 "3891 Applewood Drive Brunswick OH 44212": {
 "county": "39103",
@@ -6833,6 +6868,13 @@
 "matched": "4041 NORTHFIELD RD, HIGHLAND HILLS, OH, 44122",
 "type": "Exact",
 "when": "2026-11-16"
+},
+"405 Lancaster Pike Circleville OH 43113": {
+"county": "39129",
+"match": "Match",
+"matched": "405 LANCASTER PIKE, CIRCLEVILLE, OH, 43113",
+"type": "Exact",
+"when": "2026-12-01"
 },
 "406 S. Franklin St. Eaton OH 45320": {
 "county": "39135",
@@ -7952,6 +7994,13 @@
 "type": "Exact",
 "when": "2026-11-16"
 },
+"52 Private Drive 8202 County Road 1 south point OH 45680": {
+"county": "39087",
+"match": "Match",
+"matched": "8202 CO RD 1, SOUTH POINT, OH, 45680",
+"type": "Non_Exact",
+"when": "2026-12-01"
+},
 "520 Northeast St Hillsboro OH 45133": {
 "alt": null,
 "alt_when": "2026-11-30",
@@ -7992,6 +8041,13 @@
 "matched": "",
 "type": "",
 "when": "2026-11-30"
+},
+"5222 Ridge Rd. Parma OH 44129": {
+"county": "39035",
+"match": "Match",
+"matched": "5222 RIDGE RD, PARMA, OH, 44129",
+"type": "Exact",
+"when": "2026-12-01"
 },
 "523 Stimmel Rd. Columbus OH 43223": {
 "county": "39049",
@@ -8169,6 +8225,13 @@
 "type": "",
 "when": "2026-11-30"
 },
+"539 South Main Street Findlay OH 45840": {
+"county": "39063",
+"match": "Match",
+"matched": "539 S MAIN ST, FINDLAY, OH, 45840",
+"type": "Exact",
+"when": "2026-12-01"
+},
 "5391 Lee Rd. Maple Heights OH 44137": {
 "county": "39035",
 "match": "Match",
@@ -8212,6 +8275,13 @@
 "matched": "545 PITTSBURG AVE, WOOSTER, OH, 44691",
 "type": "Non_Exact",
 "when": "2026-11-16"
+},
+"546 Wilson Ave Marion OH 43302": {
+"county": "39101",
+"match": "Match",
+"matched": "546 WILSON AVE, MARION, OH, 43302",
+"type": "Exact",
+"when": "2026-12-01"
 },
 "547 Ridge Ave Youngstown OH 44502": {
 "county": "39099",
@@ -9306,6 +9376,13 @@
 "type": "Exact",
 "when": "2026-11-21"
 },
+"7288 old Grade rd Chesterhill OH 43728": {
+"county": "39115",
+"match": "Match",
+"matched": "7288 OLD GRADE RD, CHESTERHILL, OH, 43728",
+"type": "Exact",
+"when": "2026-12-01"
+},
 "7298 Lake Road Madison Township OH 44057": {
 "county": "39085",
 "match": "Match",
@@ -9490,6 +9567,13 @@
 "type": "Exact",
 "when": "2026-11-16"
 },
+"795 Fountain St Marion OH 43302": {
+"county": "39101",
+"match": "Match",
+"matched": "795 FOUNTAIN ST, MARION, OH, 43302",
+"type": "Exact",
+"when": "2026-12-01"
+},
 "7973 State Route 609 Orangeville OH 44404": {
 "county": "39155",
 "match": "Match",
@@ -9527,6 +9611,13 @@
 "type": "Non_Exact",
 "when": "2026-11-16"
 },
+"801 Seavers Way Sandusky OH 44807": {
+"county": "39043",
+"match": "Match",
+"matched": "801 SEAVERS WAY, SANDUSKY, OH, 44870",
+"type": "Non_Exact",
+"when": "2026-12-01"
+},
 "805 Center Bend Road Beverly OH 45715": {
 "alt": {
 "county": "39167",
@@ -9538,6 +9629,13 @@
 "matched": "",
 "type": "",
 "when": "2026-11-30"
+},
+"805 Lagrange St. Toledo OH 43604": {
+"county": "39095",
+"match": "Match",
+"matched": "805 LAGRANGE ST, TOLEDO, OH, 43604",
+"type": "Exact",
+"when": "2026-12-01"
 },
 "805 S Perry ST napoleon OH 43545": {
 "county": "39069",
@@ -9680,6 +9778,13 @@
 "matched": "",
 "type": "",
 "when": "2026-11-30"
+},
+"828 N. Michigan St. Toledo OH 43604": {
+"county": "39095",
+"match": "Match",
+"matched": "828 N MICHIGAN ST, TOLEDO, OH, 43604",
+"type": "Exact",
+"when": "2026-12-01"
 },
 "8287 Winton Rd Cincinnati OH 45231": {
 "county": "39061",
@@ -9908,6 +10013,13 @@
 "matched": "8801 COLERAIN AVE, CINCINNATI, OH, 45251",
 "type": "Exact",
 "when": "2026-11-16"
+},
+"891 N. Main St. Marion OH 43302": {
+"county": "39101",
+"match": "Match",
+"matched": "891 N MAIN ST, MARION, OH, 43302",
+"type": "Exact",
+"when": "2026-12-01"
 },
 "8916 Fontainebleau Terrace Cincinnati OH 45231": {
 "county": "39061",
