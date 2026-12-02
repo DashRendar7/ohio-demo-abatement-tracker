@@ -623,6 +623,13 @@
 "type": "Exact",
 "when": "2026-11-16"
 },
+"106 Squirrel Road Dayton OH 45405": {
+"county": "39113",
+"match": "Match",
+"matched": "106 SQUIRREL RD, DAYTON, OH, 45405",
+"type": "Exact",
+"when": "2026-12-01"
+},
 "106 church st stryker OH 43557": {
 "county": "39171",
 "match": "Match",
@@ -1522,6 +1529,13 @@
 "type": "Exact",
 "when": "2026-11-16"
 },
+"1235-1285 Old River Rd Cleveland OH 44113": {
+"county": "39035",
+"match": "Match",
+"matched": "1285 OLD RIVER RD, CLEVELAND, OH, 44113",
+"type": "Non_Exact",
+"when": "2026-12-01"
+},
 "12354 Jug St. Johnstown OH 43031": {
 "county": "39089",
 "match": "Match",
@@ -1636,12 +1650,26 @@
 "type": "Exact",
 "when": "2026-11-16"
 },
+"1261 Copley Road Akron OH 44320": {
+"county": "39153",
+"match": "Match",
+"matched": "1261 COPLEY RD, AKRON, OH, 44320",
+"type": "Exact",
+"when": "2026-12-01"
+},
 "1262 Youngstown Warren OH 44484": {
 "county": "39155",
 "match": "Match",
 "matched": "1262 YOUNGSTOWN RD SE, WARREN, OH, 44484",
 "type": "Non_Exact",
 "when": "2026-11-16"
+},
+"1265 Copley Road Akron OH 44320": {
+"county": "39153",
+"match": "Match",
+"matched": "1265 COPLEY RD, AKRON, OH, 44320",
+"type": "Exact",
+"when": "2026-12-01"
 },
 "1275 Olentangy River Road Columbus OH 43212": {
 "county": "39049",
@@ -1798,6 +1826,13 @@
 "type": "Exact",
 "when": "2026-11-16"
 },
+"13058 Brannon Road Bethel OH 45106": {
+"county": "39015",
+"match": "Match",
+"matched": "13058 BRANNON RD, BETHEL, OH, 45106",
+"type": "Exact",
+"when": "2026-12-01"
+},
 "13094 Barrett Mill Road Bainbridge OH 45612": {
 "alt": null,
 "alt_when": "2026-11-30",
@@ -1892,6 +1927,13 @@
 "matched": "134 SOUTH AVE SW, MASSILLON, OH, 44646",
 "type": "Exact",
 "when": "2026-11-16"
+},
+"1340 Professor Rd. Lyndhurst OH 44124": {
+"county": "39035",
+"match": "Match",
+"matched": "1340 PROFESSOR RD, LYNDHURST, OH, 44124",
+"type": "Exact",
+"when": "2026-12-01"
 },
 "13491 Walhonding Rd Pleasant City OH 43772": {
 "county": "39059",
@@ -6164,6 +6206,13 @@
 "type": "Exact",
 "when": "2026-11-16"
 },
+"332 Trigonia drive Akron OH 44302": {
+"county": "39153",
+"match": "Match",
+"matched": "332 TRIGONIA DR, AKRON, OH, 44302",
+"type": "Exact",
+"when": "2026-12-01"
+},
 "3328 W 58th St. Cleveland OH 44102": {
 "county": "39035",
 "match": "Match",
@@ -6515,6 +6564,13 @@
 "type": "Exact",
 "when": "2026-11-16"
 },
+"367 Uncapher Ave Marion OH 43302": {
+"county": "39101",
+"match": "Match",
+"matched": "367 UNCAPHER AVE, MARION, OH, 43302",
+"type": "Exact",
+"when": "2026-12-01"
+},
 "3675 East 55th Street Cleveland OH 44105": {
 "county": "39035",
 "match": "Match",
@@ -6575,6 +6631,13 @@
 "type": "Exact",
 "when": "2026-11-16"
 },
+"3721 Fishinger Blvd Hilliard OH 43026": {
+"county": "39049",
+"match": "Match",
+"matched": "3721 FISHINGER BLVD, HILLIARD, OH, 43026",
+"type": "Exact",
+"when": "2026-12-01"
+},
 "3750 Far Hills Avenue Kettering OH 45429": {
 "county": "39113",
 "match": "Match",
@@ -6609,6 +6672,13 @@
 "matched": "3777 OLD NEEDMORE RD, DAYTON, OH, 45424",
 "type": "Exact",
 "when": "2026-11-16"
+},
+"3795 Leona Ave Shadyside OH 43947": {
+"county": "39013",
+"match": "Match",
+"matched": "3795 LEONA AVE, SHADYSIDE, OH, 43947",
+"type": "Exact",
+"when": "2026-12-01"
 },
 "38 Cowart Dayton OH 45417": {
 "county": "39113",
@@ -8592,6 +8662,13 @@
 "type": "Exact",
 "when": "2026-11-16"
 },
+"5833 Student Street Dayton OH 45449": {
+"county": "39113",
+"match": "Match",
+"matched": "5833 STUDENT ST, DAYTON, OH, 45449",
+"type": "Exact",
+"when": "2026-12-01"
+},
 "5903 Bramble Ave Cincinnati OH 45227": {
 "county": "39061",
 "match": "Match",
@@ -8713,6 +8790,13 @@
 "type": "Non_Exact",
 "when": "2026-11-16"
 },
+"608 Findlay Street Fostoria OH 44830": {
+"county": "39063",
+"match": "Match",
+"matched": "608 FINDLAY ST, FOSTORIA, OH, 44830",
+"type": "Exact",
+"when": "2026-12-01"
+},
 "61 Lake St Akron OH 44301": {
 "county": "39153",
 "match": "Match",
@@ -8831,6 +8915,13 @@
 "matched": "627 RICHLAND MALL, MANSFIELD, OH, 44906",
 "type": "Exact",
 "when": "2026-11-16"
+},
+"6275 Blacklick Eastern Road pickerington OH 43147": {
+"county": "39045",
+"match": "Match",
+"matched": "6275 BLACKLICK EASTERN RD NW, PICKERINGTON, OH, 43147",
+"type": "Non_Exact",
+"when": "2026-12-01"
 },
 "6275 Blacklick Easyern Road pickerington OH 43147": {
 "county": "39045",
@@ -9237,6 +9328,13 @@
 "type": "Exact",
 "when": "2026-11-16"
 },
+"701 Cherry St. AKA 635 N. Erie St. Toledo OH 43604": {
+"county": "39095",
+"match": "Match",
+"matched": "701 CHERRY ST, TOLEDO, OH, 43604",
+"type": "Non_Exact",
+"when": "2026-12-01"
+},
 "701 Dickson St Youngstown OH 44502": {
 "county": "39099",
 "match": "Match",
@@ -9250,6 +9348,13 @@
 "matched": "7030 ERVIN RD, HILLSBORO, OH, 45133",
 "type": "Exact",
 "when": "2026-11-16"
+},
+"706 Columbia Street Higginsport OH 45131": {
+"county": "39015",
+"match": "Match",
+"matched": "706 COLUMBIA ST, HIGGINSPORT, OH, 45131",
+"type": "Exact",
+"when": "2026-12-01"
 },
 "7116 Fullerton Ave. Cleveland OH 44105": {
 "county": "39035",
@@ -11004,5 +11109,14 @@
 "matched": "",
 "type": "",
 "when": "2026-11-30"
+},
+"lot 5BA PURDY ROAD Sardina OH 45171": {
+"alt": null,
+"alt_when": "2026-12-01",
+"county": "",
+"match": "No_Match",
+"matched": "",
+"type": "",
+"when": "2026-12-01"
 }
 }
