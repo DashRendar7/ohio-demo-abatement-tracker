@@ -1,15 +1,15 @@
 {
  "basis": {
-  "Census address match": 1237,
+  "Census address match": 1230,
   "County not confirmed": 14,
   "Likely county": 68,
-  "ODOT county code": 12,
-  "ZIP in one county": 109
+  "ODOT county code": 9,
+  "ZIP in one county": 107
  },
- "built": "2026-12-02T02:44:44+00:00",
- "confirmed": 1358,
+ "built": "2026-12-02T08:57:28+00:00",
+ "confirmed": 1346,
  "epa_as_of": "12/1/2026 9:00:10 PM",
- "epa_posted": "Wed, 02 Dec 2026 02:38:26 GMT",
+ "epa_posted": "Wed, 02 Dec 2026 08:38:20 GMT",
  "epa_rows": 73416,
  "epa_sha256": "b64e81773b543acfc43bd45f67ade9688e947fe19d519857f655027f4eab0522",
  "likely": 68,
@@ -177,16 +177,16 @@
   "1015": {
    "abate_underway": 46,
    "abate_upcoming": 7,
-   "demo_underway": 21,
-   "demo_upcoming": 11,
+   "demo_underway": 22,
+   "demo_upcoming": 10,
    "likely": 2,
    "maybe": 2,
    "not_confirmed": 2,
    "sites": 78
   },
   "1216": {
-   "abate_underway": 6,
-   "abate_upcoming": 2,
+   "abate_underway": 7,
+   "abate_upcoming": 1,
    "demo_underway": 22,
    "demo_upcoming": 0,
    "likely": 4,
@@ -197,8 +197,8 @@
   "125": {
    "abate_underway": 2,
    "abate_upcoming": 2,
-   "demo_underway": 23,
-   "demo_upcoming": 2,
+   "demo_underway": 24,
+   "demo_upcoming": 1,
    "likely": 0,
    "maybe": 4,
    "not_confirmed": 0,
@@ -216,9 +216,9 @@
   },
   "1410": {
    "abate_underway": 32,
-   "abate_upcoming": 4,
-   "demo_underway": 71,
-   "demo_upcoming": 22,
+   "abate_upcoming": 2,
+   "demo_underway": 74,
+   "demo_upcoming": 19,
    "likely": 2,
    "maybe": 4,
    "not_confirmed": 2,
@@ -238,21 +238,21 @@
    "abate_underway": 38,
    "abate_upcoming": 10,
    "demo_underway": 60,
-   "demo_upcoming": 22,
+   "demo_upcoming": 21,
    "likely": 7,
    "maybe": 5,
    "not_confirmed": 7,
-   "sites": 115
+   "sites": 114
   },
   "310": {
-   "abate_underway": 203,
-   "abate_upcoming": 19,
-   "demo_underway": 163,
-   "demo_upcoming": 23,
+   "abate_underway": 204,
+   "abate_upcoming": 17,
+   "demo_underway": 164,
+   "demo_upcoming": 21,
    "likely": 0,
    "maybe": 1,
    "not_confirmed": 0,
-   "sites": 366
+   "sites": 365
   },
   "329": {
    "abate_underway": 8,
@@ -267,8 +267,8 @@
   "423": {
    "abate_underway": 66,
    "abate_upcoming": 1,
-   "demo_underway": 119,
-   "demo_upcoming": 18,
+   "demo_underway": 122,
+   "demo_upcoming": 15,
    "likely": 15,
    "maybe": 3,
    "not_confirmed": 18,
@@ -285,20 +285,20 @@
    "sites": 19
   },
   "500": {
-   "abate_underway": 15,
-   "abate_upcoming": 4,
+   "abate_underway": 16,
+   "abate_upcoming": 2,
    "demo_underway": 37,
-   "demo_upcoming": 7,
+   "demo_upcoming": 5,
    "likely": 4,
    "maybe": 1,
    "not_confirmed": 4,
-   "sites": 58
+   "sites": 56
   },
   "530": {
-   "abate_underway": 7,
-   "abate_upcoming": 2,
-   "demo_underway": 25,
-   "demo_upcoming": 2,
+   "abate_underway": 9,
+   "abate_upcoming": 0,
+   "demo_underway": 26,
+   "demo_upcoming": 1,
    "likely": 3,
    "maybe": 4,
    "not_confirmed": 4,
@@ -357,49 +357,49 @@
   "83": {
    "abate_underway": 10,
    "abate_upcoming": 4,
-   "demo_underway": 40,
+   "demo_underway": 37,
    "demo_upcoming": 9,
    "likely": 7,
    "maybe": 1,
    "not_confirmed": 10,
-   "sites": 59
+   "sites": 56
   },
   "860": {
-   "abate_underway": 203,
-   "abate_upcoming": 19,
-   "demo_underway": 163,
-   "demo_upcoming": 23,
+   "abate_underway": 204,
+   "abate_upcoming": 17,
+   "demo_underway": 164,
+   "demo_upcoming": 21,
    "likely": 0,
    "maybe": 1,
    "not_confirmed": 0,
-   "sites": 366
+   "sites": 365
   },
   "894": {
    "abate_underway": 45,
    "abate_upcoming": 6,
-   "demo_underway": 32,
-   "demo_upcoming": 21,
+   "demo_underway": 34,
+   "demo_upcoming": 16,
    "likely": 6,
    "maybe": 2,
    "not_confirmed": 6,
-   "sites": 99
+   "sites": 96
   },
   "935": {
-   "abate_underway": 10,
+   "abate_underway": 8,
    "abate_upcoming": 1,
-   "demo_underway": 51,
-   "demo_upcoming": 9,
+   "demo_underway": 52,
+   "demo_upcoming": 8,
    "likely": 2,
    "maybe": 2,
    "not_confirmed": 2,
-   "sites": 66
+   "sites": 64
   }
  },
  "no_details": 2,
  "not_confirmed": 82,
  "not_confirmed_no_local": 7,
- "notifications": 960,
+ "notifications": 951,
  "review": 88,
- "sites": 1440,
- "today": "2026-12-01"
+ "sites": 1428,
+ "today": "2026-12-02"
 }
