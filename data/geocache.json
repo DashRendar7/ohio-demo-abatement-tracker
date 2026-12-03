@@ -686,6 +686,13 @@
 "type": "Exact",
 "when": "2026-11-16"
 },
+"10707 Edgewater Dr Cleveland OH 44102": {
+"county": "39035",
+"match": "Match",
+"matched": "10707 EDGEWATER DR, CLEVELAND, OH, 44102",
+"type": "Exact",
+"when": "2026-12-02"
+},
 "1074 Moneta Ave Aurora OH 44202": {
 "county": "39133",
 "match": "Match",
@@ -913,6 +920,15 @@
 "matched": "1123 HARRISON ST NE, WARREN, OH, 44483",
 "type": "Non_Exact",
 "when": "2026-11-16"
+},
+"1125 risman dr kent OH 44242": {
+"alt": null,
+"alt_when": "2026-12-02",
+"county": "",
+"match": "No_Match",
+"matched": "",
+"type": "",
+"when": "2026-12-02"
 },
 "113 South Ardmore Avenue Dayton OH 45417": {
 "county": "39113",
@@ -1158,6 +1174,15 @@
 "type": "Non_Exact",
 "when": "2026-11-16"
 },
+"117 Wilson Ave. Bellville OH 44813": {
+"alt": null,
+"alt_when": "2026-12-02",
+"county": "",
+"match": "No_Match",
+"matched": "",
+"type": "",
+"when": "2026-12-02"
+},
 "117 w. Main st Junction city OH 43748": {
 "county": "39127",
 "match": "Match",
@@ -1381,6 +1406,13 @@
 "type": "Exact",
 "when": "2026-11-16"
 },
+"1213 Bristol Avenue Ashtabula OH 44004": {
+"county": "39007",
+"match": "Match",
+"matched": "1213 BRISTOL AVE, ASHTABULA, OH, 44004",
+"type": "Exact",
+"when": "2026-12-02"
+},
 "12138 Jug St. Johnstown OH 43031": {
 "alt": null,
 "alt_when": "2026-11-30",
@@ -1566,6 +1598,13 @@
 "type": "Exact",
 "when": "2026-11-16"
 },
+"124 12th St. NW Canton OH 44703": {
+"county": "39151",
+"match": "Match",
+"matched": "124 12TH ST NE, CANTON, OH, 44703",
+"type": "Non_Exact",
+"when": "2026-12-02"
+},
 "124 Middle Ave Elyria OH 44035": {
 "county": "39093",
 "match": "Match",
@@ -1670,6 +1709,13 @@
 "matched": "1265 COPLEY RD, AKRON, OH, 44320",
 "type": "Exact",
 "when": "2026-12-01"
+},
+"1272 West Main Street Newark OH 43055": {
+"county": "39089",
+"match": "Match",
+"matched": "1272 W MAIN ST, NEWARK, OH, 43055",
+"type": "Exact",
+"when": "2026-12-02"
 },
 "1275 Olentangy River Road Columbus OH 43212": {
 "county": "39049",
@@ -2308,6 +2354,13 @@
 "matched": "146 W MAIN ST, GLOUSTER, OH, 45732",
 "type": "Non_Exact",
 "when": "2026-11-16"
+},
+"14600 Turney Road Maple Heights OH 44137": {
+"county": "39035",
+"match": "Match",
+"matched": "14600 TURNEY RD, MAPLE HEIGHTS, OH, 44137",
+"type": "Exact",
+"when": "2026-12-02"
 },
 "1463 Cleveland Massillon Rd Akron OH 44321": {
 "county": "39153",
@@ -3440,6 +3493,13 @@
 "type": "Exact",
 "when": "2026-11-16"
 },
+"1988 McCartney Rd Youngstown OH 44505": {
+"county": "39099",
+"match": "Match",
+"matched": "1988 MCCARTNEY RD, YOUNGSTOWN, OH, 44505",
+"type": "Exact",
+"when": "2026-12-02"
+},
 "1990 College Road Columbus OH 43210": {
 "county": "39049",
 "match": "Match",
@@ -3564,6 +3624,13 @@
 "matched": "201 S 1ST ST, OAKWOOD, OH, 45873",
 "type": "Non_Exact",
 "when": "2026-11-18"
+},
+"201 West Indiana Avenue Perrysburg OH 43551": {
+"county": "39173",
+"match": "Match",
+"matched": "201 W INDIANA AVE, PERRYSBURG, OH, 43551",
+"type": "Exact",
+"when": "2026-12-02"
 },
 "201 West Poplar Street Sidney OH 45365": {
 "county": "39149",
@@ -5611,6 +5678,15 @@
 "type": "Exact",
 "when": "2026-11-16"
 },
+"300 Sharon Rd Cincinnati OH 45241": {
+"alt": null,
+"alt_when": "2026-12-02",
+"county": "",
+"match": "Tie",
+"matched": "",
+"type": "",
+"when": "2026-12-02"
+},
 "300 WEST VINE ST. MT. VERNON OH 43050": {
 "county": "39083",
 "match": "Match",
@@ -6974,6 +7050,13 @@
 "type": "Exact",
 "when": "2026-11-16"
 },
+"409 W. Thornton ave Akron OH 44307": {
+"county": "39153",
+"match": "Match",
+"matched": "409 W THORNTON ST, AKRON, OH, 44307",
+"type": "Non_Exact",
+"when": "2026-12-02"
+},
 "4092 Bantas Creek Rd. West Alexandria OH 45381": {
 "county": "39135",
 "match": "Match",
@@ -7060,6 +7143,13 @@
 "type": "Exact",
 "when": "2026-11-16"
 },
+"411 Woody Hayes Drive Columbus OH 43210": {
+"county": "39049",
+"match": "Match",
+"matched": "411 WOODY HAYES DR, COLUMBUS, OH, 43210",
+"type": "Exact",
+"when": "2026-12-02"
+},
 "4111 Hydraulic Road West Carrollton OH 45449": {
 "county": "39113",
 "match": "Match",
@@ -7115,6 +7205,13 @@
 "matched": "415 LANCASTER PIKE, CIRCLEVILLE, OH, 43113",
 "type": "Exact",
 "when": "2026-11-16"
+},
+"4160 N Park ave Cortland OH 44410": {
+"county": "39155",
+"match": "Match",
+"matched": "4160 N PARK AVE, CORTLAND, OH, 44410",
+"type": "Exact",
+"when": "2026-12-02"
 },
 "4180 Watson Way Dayton OH 45433": {
 "alt": null,
@@ -7650,6 +7747,15 @@
 "matched": "47201 CO RD 273, CONESVILLE, OH, 43811",
 "type": "Exact",
 "when": "2026-11-16"
+},
+"4723 Hardin Wapak Rd Sidney OH 45365": {
+"alt": null,
+"alt_when": "2026-12-02",
+"county": "",
+"match": "No_Match",
+"matched": "",
+"type": "",
+"when": "2026-12-02"
 },
 "473 W. 12th Ave Columbus OH 43210": {
 "county": "39049",
@@ -8438,6 +8544,13 @@
 "matched": "557 CLAY ST, JEFFERSON, OH, 44047",
 "type": "Exact",
 "when": "2026-11-16"
+},
+"558 & 560 VERNON ODOM BLVD AKRON OH 44307": {
+"county": "39153",
+"match": "Match",
+"matched": "560 VERNON ODOM BLVD, AKRON, OH, 44307",
+"type": "Non_Exact",
+"when": "2026-12-02"
 },
 "558 Stibbs Street Wooster OH 44691": {
 "county": "39169",
@@ -9356,6 +9469,13 @@
 "type": "Exact",
 "when": "2026-12-01"
 },
+"7106 CORPORATE WAY Dayton OH 45459": {
+"county": "39113",
+"match": "Match",
+"matched": "7106 CORPORATE WAY, DAYTON, OH, 45459",
+"type": "Exact",
+"when": "2026-12-02"
+},
 "7116 Fullerton Ave. Cleveland OH 44105": {
 "county": "39035",
 "match": "Match",
@@ -9769,6 +9889,13 @@
 "matched": "8099 COLUMBIA RD, OLMSTED FALLS, OH, 44138",
 "type": "Non_Exact",
 "when": "2026-11-16"
+},
+"809 Easton Street Northeast Canton OH 44721": {
+"county": "39151",
+"match": "Match",
+"matched": "809 EASTON ST NE, CANTON, OH, 44721",
+"type": "Exact",
+"when": "2026-12-02"
 },
 "809-811 S. Center St. Springfield OH 45506": {
 "county": "39023",
