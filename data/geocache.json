@@ -721,6 +721,13 @@
 "type": "Exact",
 "when": "2026-11-16"
 },
+"109 West Main St. Beaverdam OH 45808": {
+"county": "39003",
+"match": "Match",
+"matched": "109 W MAIN ST, BEAVERDAM, OH, 45808",
+"type": "Exact",
+"when": "2026-12-05"
+},
 "10900 Carnegie Ave Cleveland OH 44106": {
 "county": "39035",
 "match": "Match",
@@ -987,6 +994,13 @@
 "matched": "11359 JUG ST, JOHNSTOWN, OH, 43031",
 "type": "Exact",
 "when": "2026-11-16"
+},
+"11379 State Route 177 Camden OH 45311": {
+"county": "39135",
+"match": "Match",
+"matched": "11379 STATE RTE 177, CAMDEN, OH, 45311",
+"type": "Exact",
+"when": "2026-12-05"
 },
 "1138 East 78 Street Cleveland OH 44103": {
 "county": "39035",
@@ -3398,6 +3412,15 @@
 "type": "",
 "when": "2026-11-30"
 },
+"19001 Villaview Road Cleveland OH 44119": {
+"alt": null,
+"alt_when": "2026-12-05",
+"county": "",
+"match": "No_Match",
+"matched": "",
+"type": "",
+"when": "2026-12-05"
+},
 "1901 Turkeyfoot Lake Rd Akron OH 44312": {
 "county": "39153",
 "match": "Match",
@@ -4766,6 +4789,13 @@
 "type": "Exact",
 "when": "2026-11-16"
 },
+"243 Main Street Roxabel OH 45628": {
+"county": "39141",
+"match": "Match",
+"matched": "243 MAIN ST, FRANKFORT, OH, 45628",
+"type": "Non_Exact",
+"when": "2026-12-05"
+},
 "244 Palmer St. Toledo OH 43608": {
 "county": "39095",
 "match": "Match",
@@ -4975,6 +5005,13 @@
 "matched": "2560 MINK ST NW, JOHNSTOWN, OH, 43031",
 "type": "Non_Exact",
 "when": "2026-11-16"
+},
+"2566 Black Run Rd Chillicothe OH 45601": {
+"county": "39141",
+"match": "Match",
+"matched": "2566 BLACK RUN RD, CHILLICOTHE, OH, 45601",
+"type": "Exact",
+"when": "2026-12-05"
 },
 "26 West Martin Luther King Dr. Cincinnati OH 45220": {
 "alt": {
@@ -5764,6 +5801,13 @@
 "type": "Exact",
 "when": "2026-11-16"
 },
+"3000 Sharon Rd Cincinnati OH 45241": {
+"county": "39061",
+"match": "Match",
+"matched": "3000 E SHARON RD, CINCINNATI, OH, 45241",
+"type": "Non_Exact",
+"when": "2026-12-05"
+},
 "3004 Sudbury Road Columbus OH 43221": {
 "county": "39049",
 "match": "Match",
@@ -6042,6 +6086,13 @@
 "matched": "319 E 2ND ST, MANCHESTER, OH, 45144",
 "type": "Exact",
 "when": "2026-11-16"
+},
+"3198 Third Street Roxabel OH 45628": {
+"county": "39141",
+"match": "Match",
+"matched": "3198 3RD ST, FRANKFORT, OH, 45628",
+"type": "Non_Exact",
+"when": "2026-12-05"
 },
 "32 MINERVA ST TIFFEN OH 44883": {
 "county": "39147",
@@ -7099,6 +7150,13 @@
 "type": "Exact",
 "when": "2026-11-16"
 },
+"4075 Southern Blvd. Kettering OH 45429": {
+"county": "39113",
+"match": "Match",
+"matched": "4075 SOUTHERN BLVD, KETTERING, OH, 45429",
+"type": "Exact",
+"when": "2026-12-05"
+},
 "409 W. Thornton ave Akron OH 44307": {
 "county": "39153",
 "match": "Match",
@@ -7403,6 +7461,13 @@
 "matched": "43259 N RIDGE RD, ELYRIA, OH, 44035",
 "type": "Exact",
 "when": "2026-11-16"
+},
+"435 South Saint Clair Street Toledo OH 43601": {
+"county": "39095",
+"match": "Match",
+"matched": "435 S SAINT CLAIR ST, TOLEDO, OH, 43601",
+"type": "Exact",
+"when": "2026-12-05"
 },
 "436 Palmer St. Toledo OH 43608": {
 "county": "39095",
@@ -7926,6 +7991,13 @@
 "matched": "4947 MEAD AVE, CLEVELAND, OH, 44127",
 "type": "Exact",
 "when": "2026-11-18"
+},
+"49628 Caine Ridge Road Clarington OH 43915": {
+"county": "39111",
+"match": "Match",
+"matched": "49628 CAIN RIDGE RD, CLARINGTON, OH, 43915",
+"type": "Non_Exact",
+"when": "2026-12-05"
 },
 "4977 Sullivant Ave. Columbus OH 43228": {
 "county": "39049",
@@ -9583,6 +9655,13 @@
 "type": "Non_Exact",
 "when": "2026-11-16"
 },
+"72 Ashwood Avenue Dayton OH 45405": {
+"county": "39113",
+"match": "Match",
+"matched": "72 ASHWOOD AVE, DAYTON, OH, 45405",
+"type": "Exact",
+"when": "2026-12-05"
+},
 "72 North High Street Dublin OH 43017": {
 "county": "39049",
 "match": "Match",
@@ -9967,6 +10046,13 @@
 "type": "Non_Exact",
 "when": "2026-11-16"
 },
+"810 Main St Martins Ferry OH 43935": {
+"county": "39013",
+"match": "Match",
+"matched": "810 MAIN ST, MARTINS FERRY, OH, 43935",
+"type": "Exact",
+"when": "2026-12-05"
+},
 "810 Main St, Martins Ferry OH 43935": {
 "county": "39013",
 "match": "Match",
@@ -10103,6 +10189,13 @@
 "matched": "",
 "type": "",
 "when": "2026-11-30"
+},
+"8323 Old 3C Highway Maineville OH 45039": {
+"county": "39165",
+"match": "Match",
+"matched": "8323 OLD 3C HWY, MAINEVILLE, OH, 45039",
+"type": "Exact",
+"when": "2026-12-05"
 },
 "835 North Cassady Avenue Columbus OH 43219": {
 "county": "39049",

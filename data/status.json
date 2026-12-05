@@ -1,18 +1,18 @@
 {
  "basis": {
-  "Census address match": 1250,
+  "Census address match": 1242,
   "County not confirmed": 14,
-  "Likely county": 73,
+  "Likely county": 72,
   "ODOT county code": 9,
   "ZIP in one county": 107
  },
- "built": "2026-12-05T01:53:59+00:00",
- "confirmed": 1366,
- "epa_as_of": "12/3/2026 9:00:08 PM",
- "epa_posted": "Sat, 05 Dec 2026 01:38:16 GMT",
- "epa_rows": 73449,
- "epa_sha256": "e47a3f5580490b77be0df4ca3eee958e1e16efe6be41b01bd9f2c737c476841c",
- "likely": 73,
+ "built": "2026-12-05T07:42:11+00:00",
+ "confirmed": 1358,
+ "epa_as_of": "12/4/2026 9:00:00 PM",
+ "epa_posted": "Sat, 05 Dec 2026 07:38:16 GMT",
+ "epa_rows": 73464,
+ "epa_sha256": "abb67c16f1ed11fc4b60f8126c33ff697d7e21426463e8cc7c69f7d8c0050653",
+ "likely": 72,
  "local_counties": {
   "1015": [
    "CARROLL",
@@ -175,14 +175,14 @@
  },
  "locals": {
   "1015": {
-   "abate_underway": 46,
+   "abate_underway": 45,
    "abate_upcoming": 8,
    "demo_underway": 23,
    "demo_upcoming": 9,
    "likely": 2,
    "maybe": 2,
    "not_confirmed": 2,
-   "sites": 79
+   "sites": 78
   },
   "1216": {
    "abate_underway": 7,
@@ -195,7 +195,7 @@
    "sites": 29
   },
   "125": {
-   "abate_underway": 2,
+   "abate_underway": 1,
    "abate_upcoming": 3,
    "demo_underway": 24,
    "demo_upcoming": 2,
@@ -215,124 +215,124 @@
    "sites": 13
   },
   "1410": {
-   "abate_underway": 34,
-   "abate_upcoming": 2,
-   "demo_underway": 75,
-   "demo_upcoming": 20,
+   "abate_underway": 33,
+   "abate_upcoming": 5,
+   "demo_underway": 74,
+   "demo_upcoming": 23,
    "likely": 2,
-   "maybe": 5,
+   "maybe": 4,
    "not_confirmed": 2,
-   "sites": 112
+   "sites": 114
   },
   "245": {
-   "abate_underway": 5,
+   "abate_underway": 4,
    "abate_upcoming": 4,
-   "demo_underway": 9,
-   "demo_upcoming": 3,
+   "demo_underway": 10,
+   "demo_upcoming": 2,
    "likely": 0,
    "maybe": 0,
    "not_confirmed": 0,
    "sites": 14
   },
   "265": {
-   "abate_underway": 39,
-   "abate_upcoming": 9,
-   "demo_underway": 61,
-   "demo_upcoming": 20,
+   "abate_underway": 38,
+   "abate_upcoming": 10,
+   "demo_underway": 62,
+   "demo_upcoming": 19,
    "likely": 8,
    "maybe": 5,
    "not_confirmed": 8,
-   "sites": 115
+   "sites": 116
   },
   "310": {
-   "abate_underway": 202,
+   "abate_underway": 200,
    "abate_upcoming": 19,
-   "demo_underway": 165,
-   "demo_upcoming": 22,
+   "demo_underway": 163,
+   "demo_upcoming": 23,
    "likely": 0,
    "maybe": 1,
    "not_confirmed": 0,
-   "sites": 366
+   "sites": 365
   },
   "329": {
    "abate_underway": 7,
    "abate_upcoming": 6,
-   "demo_underway": 34,
-   "demo_upcoming": 7,
+   "demo_underway": 32,
+   "demo_upcoming": 8,
    "likely": 11,
    "maybe": 4,
    "not_confirmed": 11,
-   "sites": 50
+   "sites": 49
   },
   "423": {
    "abate_underway": 67,
    "abate_upcoming": 1,
-   "demo_underway": 123,
+   "demo_underway": 111,
    "demo_upcoming": 15,
    "likely": 15,
    "maybe": 3,
    "not_confirmed": 18,
-   "sites": 196
+   "sites": 184
   },
   "480": {
-   "abate_underway": 3,
+   "abate_underway": 2,
    "abate_upcoming": 1,
-   "demo_underway": 14,
-   "demo_upcoming": 2,
+   "demo_underway": 15,
+   "demo_upcoming": 1,
    "likely": 1,
    "maybe": 1,
    "not_confirmed": 1,
-   "sites": 20
+   "sites": 19
   },
   "500": {
-   "abate_underway": 15,
-   "abate_upcoming": 8,
+   "abate_underway": 16,
+   "abate_upcoming": 9,
    "demo_underway": 36,
    "demo_upcoming": 10,
    "likely": 4,
    "maybe": 1,
    "not_confirmed": 4,
-   "sites": 61
+   "sites": 63
   },
   "530": {
    "abate_underway": 8,
    "abate_upcoming": 0,
-   "demo_underway": 27,
+   "demo_underway": 26,
    "demo_upcoming": 0,
    "likely": 3,
    "maybe": 4,
    "not_confirmed": 4,
-   "sites": 35
+   "sites": 34
   },
   "534": {
    "abate_underway": 7,
-   "abate_upcoming": 2,
-   "demo_underway": 13,
-   "demo_upcoming": 0,
-   "likely": 2,
+   "abate_upcoming": 5,
+   "demo_underway": 12,
+   "demo_upcoming": 3,
+   "likely": 1,
    "maybe": 1,
-   "not_confirmed": 2,
-   "sites": 20
+   "not_confirmed": 1,
+   "sites": 22
   },
   "574": {
-   "abate_underway": 7,
+   "abate_underway": 6,
    "abate_upcoming": 3,
    "demo_underway": 8,
    "demo_upcoming": 7,
    "likely": 2,
    "maybe": 14,
    "not_confirmed": 2,
-   "sites": 19
+   "sites": 18
   },
   "639": {
    "abate_underway": 3,
-   "abate_upcoming": 0,
+   "abate_upcoming": 1,
    "demo_underway": 5,
    "demo_upcoming": 3,
    "likely": 0,
    "maybe": 0,
    "not_confirmed": 0,
-   "sites": 11
+   "sites": 12
   },
   "758": {
    "abate_underway": 20,
@@ -357,22 +357,22 @@
   "83": {
    "abate_underway": 10,
    "abate_upcoming": 4,
-   "demo_underway": 43,
-   "demo_upcoming": 3,
+   "demo_underway": 42,
+   "demo_upcoming": 6,
    "likely": 7,
    "maybe": 1,
    "not_confirmed": 10,
-   "sites": 56
+   "sites": 58
   },
   "860": {
-   "abate_underway": 202,
+   "abate_underway": 200,
    "abate_upcoming": 19,
-   "demo_underway": 165,
-   "demo_upcoming": 22,
+   "demo_underway": 163,
+   "demo_upcoming": 23,
    "likely": 0,
    "maybe": 1,
    "not_confirmed": 0,
-   "sites": 366
+   "sites": 365
   },
   "894": {
    "abate_underway": 45,
@@ -387,19 +387,19 @@
   "935": {
    "abate_underway": 8,
    "abate_upcoming": 2,
-   "demo_underway": 54,
+   "demo_underway": 53,
    "demo_upcoming": 6,
    "likely": 2,
    "maybe": 2,
    "not_confirmed": 2,
-   "sites": 64
+   "sites": 63
   }
  },
  "no_details": 2,
- "not_confirmed": 87,
+ "not_confirmed": 86,
  "not_confirmed_no_local": 7,
- "notifications": 976,
- "review": 93,
- "sites": 1453,
- "today": "2026-12-04"
+ "notifications": 975,
+ "review": 92,
+ "sites": 1444,
+ "today": "2026-12-05"
 }
