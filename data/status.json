@@ -1,18 +1,18 @@
 {
  "basis": {
-  "Census address match": 1242,
+  "Census address match": 1240,
   "County not confirmed": 14,
-  "Likely county": 72,
+  "Likely county": 71,
   "ODOT county code": 9,
   "ZIP in one county": 107
  },
- "built": "2026-12-06T01:42:35+00:00",
- "confirmed": 1358,
+ "built": "2026-12-06T07:40:44+00:00",
+ "confirmed": 1356,
  "epa_as_of": "12/4/2026 9:00:00 PM",
- "epa_posted": "Sun, 06 Dec 2026 01:38:12 GMT",
+ "epa_posted": "Sun, 06 Dec 2026 07:38:20 GMT",
  "epa_rows": 73464,
  "epa_sha256": "abb67c16f1ed11fc4b60f8126c33ff697d7e21426463e8cc7c69f7d8c0050653",
- "likely": 72,
+ "likely": 71,
  "local_counties": {
   "1015": [
    "CARROLL",
@@ -177,12 +177,12 @@
   "1015": {
    "abate_underway": 45,
    "abate_upcoming": 8,
-   "demo_underway": 23,
+   "demo_underway": 21,
    "demo_upcoming": 9,
    "likely": 2,
    "maybe": 2,
    "not_confirmed": 2,
-   "sites": 78
+   "sites": 76
   },
   "1216": {
    "abate_underway": 7,
@@ -245,7 +245,7 @@
    "sites": 116
   },
   "310": {
-   "abate_underway": 200,
+   "abate_underway": 199,
    "abate_upcoming": 19,
    "demo_underway": 163,
    "demo_upcoming": 23,
@@ -277,12 +277,12 @@
   "480": {
    "abate_underway": 2,
    "abate_upcoming": 1,
-   "demo_underway": 15,
+   "demo_underway": 14,
    "demo_upcoming": 1,
-   "likely": 1,
+   "likely": 0,
    "maybe": 1,
-   "not_confirmed": 1,
-   "sites": 19
+   "not_confirmed": 0,
+   "sites": 18
   },
   "500": {
    "abate_underway": 16,
@@ -365,7 +365,7 @@
    "sites": 58
   },
   "860": {
-   "abate_underway": 200,
+   "abate_underway": 199,
    "abate_upcoming": 19,
    "demo_underway": 163,
    "demo_upcoming": 23,
@@ -396,10 +396,10 @@
   }
  },
  "no_details": 2,
- "not_confirmed": 86,
+ "not_confirmed": 85,
  "not_confirmed_no_local": 7,
- "notifications": 975,
- "review": 92,
- "sites": 1444,
- "today": "2026-12-05"
+ "notifications": 972,
+ "review": 91,
+ "sites": 1441,
+ "today": "2026-12-06"
 }
