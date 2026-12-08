@@ -807,6 +807,13 @@
 "type": "Exact",
 "when": "2026-11-25"
 },
+"111 White Pond Drive Akron OH 44313": {
+"county": "39153",
+"match": "Match",
+"matched": "111 WHITE POND DR, AKRON, OH, 44313",
+"type": "Exact",
+"when": "2026-12-08"
+},
 "11100 Euclid Ave. Cleveland OH 44106": {
 "county": "39035",
 "match": "Match",
@@ -1246,6 +1253,13 @@
 "type": "Exact",
 "when": "2026-11-16"
 },
+"118-120 Frank Street Dayton OH 45409": {
+"county": "39113",
+"match": "Match",
+"matched": "120 FRANK ST, DAYTON, OH, 45409",
+"type": "Non_Exact",
+"when": "2026-12-08"
+},
 "11800 Reading Road Sharonville OH 45241": {
 "county": "39061",
 "match": "Match",
@@ -1633,6 +1647,13 @@
 "type": "Exact",
 "when": "2026-11-16"
 },
+"124-126 Frank Street Dayton OH 45409": {
+"county": "39113",
+"match": "Match",
+"matched": "126 FRANK ST, DAYTON, OH, 45409",
+"type": "Non_Exact",
+"when": "2026-12-08"
+},
 "1241 East Ash Street Piqua OH 45356": {
 "county": "39109",
 "match": "Match",
@@ -1730,6 +1751,13 @@
 "matched": "1265 COPLEY RD, AKRON, OH, 44320",
 "type": "Exact",
 "when": "2026-12-01"
+},
+"1265-1269 Copley Road Akron OH 44320": {
+"county": "39153",
+"match": "Match",
+"matched": "1269 COPLEY RD, AKRON, OH, 44320",
+"type": "Non_Exact",
+"when": "2026-12-08"
 },
 "1272 West Main Street Newark OH 43055": {
 "county": "39089",
@@ -1857,6 +1885,13 @@
 "matched": "",
 "type": "",
 "when": "2026-11-30"
+},
+"13 & 17 E MAIN STREET SALINEVILLE OH 43945": {
+"county": "39029",
+"match": "Match",
+"matched": "17 E MAIN ST, SALINEVILLE, OH, 43945",
+"type": "Non_Exact",
+"when": "2026-12-08"
 },
 "13-17 East Main St Salineville OH 43945": {
 "county": "39029",
@@ -3060,6 +3095,13 @@
 "matched": "",
 "type": "",
 "when": "2026-11-30"
+},
+"175 Buckeye Road Painesville OH 44077": {
+"county": "39085",
+"match": "Match",
+"matched": "175 BUCKEYE RD, PAINESVILLE, OH, 44077",
+"type": "Exact",
+"when": "2026-12-08"
 },
 "175 N Marion Dayton OH 45417": {
 "county": "39113",
@@ -4732,6 +4774,13 @@
 "type": "Non_Exact",
 "when": "2026-11-16"
 },
+"2408 Gambrinus Ave SW CANTON OH 44706": {
+"county": "39151",
+"match": "Match",
+"matched": "2408 GAMBRINUS AVE SW, CANTON, OH, 44706",
+"type": "Exact",
+"when": "2026-12-08"
+},
 "2408 Gambrinus Ave. S.W. Canton OH 44706": {
 "county": "39151",
 "match": "Match",
@@ -4845,6 +4894,13 @@
 "type": "Non_Exact",
 "when": "2026-11-16"
 },
+"245 WELLS AVENUE WELLSVILLE OH 43968": {
+"county": "39029",
+"match": "Match",
+"matched": "245 WELLS AVE, WELLSVILLE, OH, 43968",
+"type": "Exact",
+"when": "2026-12-08"
+},
 "245 Wells Ave Wellsville OH 43968": {
 "county": "39029",
 "match": "Match",
@@ -4872,6 +4928,15 @@
 "matched": "24526 US RTE 20, FAYETTE, OH, 43521",
 "type": "Exact",
 "when": "2026-11-16"
+},
+"2464 C Street WPAFB OH 45433": {
+"alt": null,
+"alt_when": "2026-12-08",
+"county": "",
+"match": "No_Match",
+"matched": "",
+"type": "",
+"when": "2026-12-08"
 },
 "2470 Miramar Blvd University Hts OH 44118": {
 "county": "39035",
@@ -5046,6 +5111,13 @@
 "type": "Non_Exact",
 "when": "2026-11-16"
 },
+"2603 Benton Avenue Akron OH 44312": {
+"county": "39153",
+"match": "Match",
+"matched": "2603 BENTON AVE, AKRON, OH, 44312",
+"type": "Exact",
+"when": "2026-12-08"
+},
 "2604 Central Ave SE Canton OH 44707": {
 "county": "39151",
 "match": "Match",
@@ -5184,6 +5256,13 @@
 "matched": "2699 FAIRVIEW ST SE, WARREN, OH, 44484",
 "type": "Non_Exact",
 "when": "2026-11-16"
+},
+"27 E MAIN STREET SALINEVILLE OH 43945": {
+"county": "39029",
+"match": "Match",
+"matched": "27 E MAIN ST, SALINEVILLE, OH, 43945",
+"type": "Exact",
+"when": "2026-12-08"
 },
 "27 Henry St. Berea OH 44017": {
 "county": "39035",
@@ -6029,6 +6108,13 @@
 "type": "Exact",
 "when": "2026-11-19"
 },
+"315 RIDGE AVENUE WELLSVILLE OH 43968": {
+"county": "39029",
+"match": "Match",
+"matched": "315 RIDGE AVE, WELLSVILLE, OH, 43968",
+"type": "Exact",
+"when": "2026-12-08"
+},
 "3150 East Dorothy Lane Kettering OH 45420": {
 "county": "39113",
 "match": "Match",
@@ -6497,6 +6583,13 @@
 "matched": "337 BELMONT ST NW, WARREN, OH, 44483",
 "type": "Non_Exact",
 "when": "2026-11-26"
+},
+"33587 Walker Road Avon Lake OH 44012": {
+"county": "39093",
+"match": "Match",
+"matched": "33587 WALKER RD, AVON LAKE, OH, 44012",
+"type": "Exact",
+"when": "2026-12-08"
 },
 "3360 Swishers Mill Rd. Lewisburg OH 45338": {
 "county": "39135",
@@ -7068,6 +7161,13 @@
 "matched": "401 MAIN ST, ZANESVILLE, OH, 43701",
 "type": "Exact",
 "when": "2026-11-19"
+},
+"401 Olive St Findlay OH 45840": {
+"county": "39063",
+"match": "Match",
+"matched": "401 OLIVE ST, FINDLAY, OH, 45840",
+"type": "Exact",
+"when": "2026-12-08"
 },
 "401 STONES LEVEE Cleveland OH 44113": {
 "county": "39035",
@@ -8114,6 +8214,13 @@
 "type": "",
 "when": "2026-11-30"
 },
+"5037 ROWLAND RD TOLEDO OH 43613": {
+"county": "39095",
+"match": "Match",
+"matched": "5037 ROWLAND RD, TOLEDO, OH, 43613",
+"type": "Exact",
+"when": "2026-12-08"
+},
 "504 S 4th Street Ironton OH 45638": {
 "county": "39087",
 "match": "Match",
@@ -8345,6 +8452,15 @@
 "matched": "",
 "type": "",
 "when": "2026-11-30"
+},
+"52174 Twp. Rd. 964 Powhatan Point OH 43942": {
+"alt": null,
+"alt_when": "2026-12-08",
+"county": "",
+"match": "Tie",
+"matched": "",
+"type": "",
+"when": "2026-12-08"
 },
 "5222 Ridge Rd. Parma OH 44129": {
 "county": "39035",
@@ -8751,6 +8867,13 @@
 "matched": "569 EDGEWOOD AVE, AKRON, OH, 44307",
 "type": "Non_Exact",
 "when": "2026-11-16"
+},
+"569 edgewood Ave Akron OH 44307": {
+"county": "39153",
+"match": "Match",
+"matched": "569 EDGEWOOD AVE, AKRON, OH, 44307",
+"type": "Exact",
+"when": "2026-12-08"
 },
 "570 E. Leffel Lane Springfield OH 45501": {
 "county": "39023",
@@ -9185,6 +9308,13 @@
 "type": "Exact",
 "when": "2026-11-16"
 },
+"630 East River Street Elyria OH 44035": {
+"county": "39093",
+"match": "Match",
+"matched": "630 E RIVER ST, ELYRIA, OH, 44035",
+"type": "Exact",
+"when": "2026-12-08"
+},
 "6300 Center Hill Ave Cincinnati OH 45224": {
 "county": "39061",
 "match": "Match",
@@ -9597,6 +9727,13 @@
 "type": "Exact",
 "when": "2026-12-01"
 },
+"71 E. Sprague Rd. Unit 99 Seven Hills OH 44131": {
+"county": "39035",
+"match": "Match",
+"matched": "71 E SPRAGUE RD, SEVEN HILLS, OH, 44131",
+"type": "Exact",
+"when": "2026-12-08"
+},
 "7106 CORPORATE WAY Dayton OH 45459": {
 "county": "39113",
 "match": "Match",
@@ -9963,6 +10100,15 @@
 "matched": "",
 "type": "",
 "when": "2026-11-30"
+},
+"800 Dupont Rd Circleville OH 43113": {
+"alt": null,
+"alt_when": "2026-12-08",
+"county": "",
+"match": "No_Match",
+"matched": "",
+"type": "",
+"when": "2026-12-08"
 },
 "800 Huron Dayton OH 45402": {
 "county": "39113",
