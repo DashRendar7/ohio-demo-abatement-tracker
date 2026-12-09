@@ -395,6 +395,13 @@
 "type": "Exact",
 "when": "2026-11-16"
 },
+"10155 Reading Rd Cincinnati OH 45241": {
+"county": "39061",
+"match": "Match",
+"matched": "10155 READING RD, CINCINNATI, OH, 45241",
+"type": "Exact",
+"when": "2026-12-09"
+},
 "10155 Reading Road Cincinnati OH 45241": {
 "county": "39061",
 "match": "Match",
@@ -769,6 +776,13 @@
 "matched": "10995 NORWICH DR, NORWICH, OH, 43767",
 "type": "Non_Exact",
 "when": "2026-11-16"
+},
+"11 E Main St. Carrollton OH 44615": {
+"county": "39019",
+"match": "Match",
+"matched": "11 E MAIN ST, CARROLLTON, OH, 44615",
+"type": "Exact",
+"when": "2026-12-09"
 },
 "110 Central Plaze South Canton OH 44702": {
 "county": "39151",
@@ -2100,6 +2114,13 @@
 "type": "Exact",
 "when": "2026-11-16"
 },
+"13614 BENWOOD AVE CLEVELAND OH 44105": {
+"county": "39035",
+"match": "Match",
+"matched": "13614 BENWOOD AVE, CLEVELAND, OH, 44105",
+"type": "Exact",
+"when": "2026-12-09"
+},
 "13618 Rd 171 Defiance OH 43512": {
 "alt": null,
 "alt_when": "2026-11-30",
@@ -3008,6 +3029,13 @@
 "type": "Exact",
 "when": "2026-11-16"
 },
+"17 Indian Creek Rudolph OH 43462": {
+"county": "39173",
+"match": "Match",
+"matched": "17 INDIAN CREEK DR, RUDOLPH, OH, 43462",
+"type": "Non_Exact",
+"when": "2026-12-09"
+},
 "1705 Ogden Warren OH 44483": {
 "county": "39155",
 "match": "Match",
@@ -3505,6 +3533,15 @@
 "type": "Non_Exact",
 "when": "2026-11-16"
 },
+"193 DONNELLY DRIVE MILFORD OH 45150": {
+"alt": null,
+"alt_when": "2026-12-09",
+"county": "",
+"match": "No_Match",
+"matched": "",
+"type": "",
+"when": "2026-12-09"
+},
 "1947 Harrington Memorial Rd. Mansfield OH 44903": {
 "alt": null,
 "alt_when": "2026-11-30",
@@ -3829,6 +3866,13 @@
 "matched": "20340 CENTER RIDGE RD, ROCKY RIVER, OH, 44116",
 "type": "Exact",
 "when": "2026-11-16"
+},
+"2035 Neva Drive Dayton OH 45414": {
+"county": "39113",
+"match": "Match",
+"matched": "2035 NEVA DR, DAYTON, OH, 45414",
+"type": "Exact",
+"when": "2026-12-09"
 },
 "20350 Center Ridge Rd Rocky River OH 44116": {
 "county": "39035",
@@ -7420,6 +7464,15 @@
 "type": "Exact",
 "when": "2026-12-02"
 },
+"4172 Duvall Road Ashville OH 43103": {
+"alt": null,
+"alt_when": "2026-12-09",
+"county": "",
+"match": "No_Match",
+"matched": "",
+"type": "",
+"when": "2026-12-09"
+},
 "4180 Watson Way Dayton OH 45433": {
 "alt": null,
 "alt_when": "2026-11-30",
@@ -8803,6 +8856,15 @@
 "type": "Exact",
 "when": "2026-11-16"
 },
+"5582 State Route 61 Shelby OH 44875": {
+"alt": null,
+"alt_when": "2026-12-09",
+"county": "",
+"match": "Tie",
+"matched": "",
+"type": "",
+"when": "2026-12-09"
+},
 "5600 Central Ave./East 55 St. Cleveland OH 44104": {
 "county": "39035",
 "match": "Match",
@@ -8840,12 +8902,12 @@
 },
 "5635 St Rte 219 Coldwater OH 45828": {
 "alt": null,
-"alt_when": "2026-11-25",
+"alt_when": "2026-12-09",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-11-25"
+"when": "2026-12-09"
 },
 "5635 State Route 219 Celina OH 45822": {
 "county": "39107",
@@ -10050,12 +10112,26 @@
 "type": "Exact",
 "when": "2026-11-26"
 },
+"7800 Leffingwell Road Canfield OH 44406": {
+"county": "39099",
+"match": "Match",
+"matched": "7800 LEFFINGWELL RD, CANFIELD, OH, 44406",
+"type": "Exact",
+"when": "2026-12-09"
+},
 "7800 Walton Parkway New Albany OH 43054": {
 "county": "39049",
 "match": "Match",
 "matched": "7800 WALTON PKWY, NEW ALBANY, OH, 43054",
 "type": "Exact",
 "when": "2026-11-16"
+},
+"7806 E Main Street Reynoldsburg OH 43068": {
+"county": "39049",
+"match": "Match",
+"matched": "7806 E MAIN ST, REYNOLDSBURG, OH, 43068",
+"type": "Exact",
+"when": "2026-12-09"
 },
 "784 pauline St 784 Pauline St springfield OH 45503": {
 "county": "39023",
@@ -11061,6 +11137,15 @@
 "matched": "",
 "type": "",
 "when": "2026-11-30"
+},
+"Coordinates; 41.172197, -81.312827 Ravenna OH 44266": {
+"alt": null,
+"alt_when": "2026-12-09",
+"county": "",
+"match": "No_Match",
+"matched": "",
+"type": "",
+"when": "2026-12-09"
 },
 "E 1st Street Roseville OH 43777": {
 "alt": null,
