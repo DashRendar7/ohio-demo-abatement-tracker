@@ -3368,6 +3368,13 @@
 "type": "Exact",
 "when": "2026-11-16"
 },
+"1832 Luke Drive Streetsboro OH 44241": {
+"county": "39133",
+"match": "Match",
+"matched": "1832 LUKE DR, STREETSBORO, OH, 44241",
+"type": "Exact",
+"when": "2026-12-10"
+},
 "1832 West Market St Warren OH 44485": {
 "county": "39155",
 "match": "Match",
@@ -3733,6 +3740,13 @@
 "matched": "2000 BEERSFORD RD, EAST CLEVELAND, OH, 44112",
 "type": "Non_Exact",
 "when": "2026-11-16"
+},
+"20000 Harvard Avenu Warrensville Heights OH 44122": {
+"county": "39035",
+"match": "Match",
+"matched": "20000 HARVARD AVE, WARRENSVILLE HEIGHTS, OH, 44122",
+"type": "Exact",
+"when": "2026-12-10"
 },
 "20000 Harvard Avenue Warrensville Heights OH 44122": {
 "county": "39035",
@@ -5335,6 +5349,15 @@
 "matched": "2700 BROOKPARK RD, CLEVELAND, OH, 44134",
 "type": "Exact",
 "when": "2026-11-19"
+},
+"2700 Miamisburg Centerville Road Dayton OH 45459": {
+"alt": null,
+"alt_when": "2026-12-10",
+"county": "",
+"match": "No_Match",
+"matched": "",
+"type": "",
+"when": "2026-12-10"
 },
 "2710 Linden Ave. Zanesville OH 43701": {
 "county": "39119",
@@ -8865,6 +8888,13 @@
 "type": "",
 "when": "2026-12-09"
 },
+"5599 Lafayette Ave. Maple Heights OH 44137": {
+"county": "39035",
+"match": "Match",
+"matched": "5599 LAFAYETTE AVE, MAPLE HEIGHTS, OH, 44137",
+"type": "Exact",
+"when": "2026-12-10"
+},
 "5600 Central Ave./East 55 St. Cleveland OH 44104": {
 "county": "39035",
 "match": "Match",
@@ -9362,6 +9392,13 @@
 "matched": "6287 TRI RIDGE BLVD, LOVELAND, OH, 45140",
 "type": "Non_Exact",
 "when": "2026-11-16"
+},
+"62871 Institute Rd 62871 Institute Rd Lore City OH 43755": {
+"county": "39059",
+"match": "Match",
+"matched": "62871 INSTITUTE RD, LORE CITY, OH, 43755",
+"type": "Non_Exact",
+"when": "2026-12-10"
 },
 "629 E University St Wooster OH 44691": {
 "county": "39169",
@@ -10926,6 +10963,13 @@
 "matched": "96 N MAIN ST, CEDARVILLE, OH, 45314",
 "type": "Exact",
 "when": "2026-11-16"
+},
+"966 Center Bend Road Beverly OH 45715": {
+"county": "39115",
+"match": "Match",
+"matched": "966 CENTER BEND RD, BEVERLY, OH, 45715",
+"type": "Exact",
+"when": "2026-12-10"
 },
 "966 Spink Street Wooster OH 44691": {
 "county": "39169",
