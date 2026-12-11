@@ -535,6 +535,13 @@
 "type": "Exact",
 "when": "2026-11-16"
 },
+"104 Old National Rd Old Washington OH 43768": {
+"county": "39059",
+"match": "Match",
+"matched": "104 OLD NATIONAL PIKE, OLD WASHINGTON, OH, 43768",
+"type": "Non_Exact",
+"when": "2026-12-11"
+},
 "104 W High Street Bryan OH 43506": {
 "county": "39171",
 "match": "Match",
@@ -1731,6 +1738,15 @@
 "type": "Exact",
 "when": "2026-11-16"
 },
+"12550 Lakewood Avenue Lakewood OH 44107": {
+"alt": null,
+"alt_when": "2026-12-11",
+"county": "",
+"match": "No_Match",
+"matched": "",
+"type": "",
+"when": "2026-12-11"
+},
 "1259 East 61st Street Cleveland OH 44103": {
 "county": "39035",
 "match": "Match",
@@ -2036,6 +2052,13 @@
 "matched": "",
 "type": "",
 "when": "2026-11-30"
+},
+"134 North Sperling Avenue Dayton OH 45403": {
+"county": "39113",
+"match": "Match",
+"matched": "134 N SPERLING AVE, DAYTON, OH, 45403",
+"type": "Exact",
+"when": "2026-12-11"
 },
 "134 South Ave SW Massillon OH 44646": {
 "county": "39151",
@@ -3431,6 +3454,13 @@
 "type": "Non_Exact",
 "when": "2026-11-16"
 },
+"1860 Freshley Avenue, NE Alliance OH 44641": {
+"county": "39151",
+"match": "Match",
+"matched": "1860 FRESHLEY AVE NE, ALLIANCE, OH, 44601",
+"type": "Non_Exact",
+"when": "2026-12-11"
+},
 "188 Beechwood St. East Liverpool OH 43920": {
 "county": "39029",
 "match": "Match",
@@ -4537,6 +4567,13 @@
 "type": "Non_Exact",
 "when": "2026-11-16"
 },
+"2260 Old Springfield Pike Vandalia OH 45377": {
+"county": "39113",
+"match": "Match",
+"matched": "2260 OLD SPRINGFIELD RD, VANDALIA, OH, 45377",
+"type": "Non_Exact",
+"when": "2026-12-11"
+},
 "2268 Schoedinger Avenue Cincinnati OH 45214": {
 "county": "39061",
 "match": "Match",
@@ -5024,12 +5061,26 @@
 "type": "Non_Exact",
 "when": "2026-11-21"
 },
+"2481 West State Street Alliance OH 44641": {
+"county": "39151",
+"match": "Match",
+"matched": "2481 W STATE ST, ALLIANCE, OH, 44601",
+"type": "Non_Exact",
+"when": "2026-12-11"
+},
 "249 S Harbine Dayton OH 45403": {
 "county": "39113",
 "match": "Match",
 "matched": "249 S HARBINE AVE, DAYTON, OH, 45403",
 "type": "Non_Exact",
 "when": "2026-11-16"
+},
+"250 Delaware Avenue Dayton OH 45405": {
+"county": "39113",
+"match": "Match",
+"matched": "250 DELAWARE AVE, DAYTON, OH, 45405",
+"type": "Exact",
+"when": "2026-12-11"
 },
 "250 Hoch Street Dayton OH 45410": {
 "county": "39113",
@@ -5663,6 +5714,13 @@
 "type": "Exact",
 "when": "2026-11-16"
 },
+"2889 Eaton rd Shaker Hts. OH 44122": {
+"county": "39035",
+"match": "Match",
+"matched": "2889 EATON RD, SHAKER HTS, OH, 44122",
+"type": "Exact",
+"when": "2026-12-11"
+},
 "2894 Clearwater St NW Warren OH 44485": {
 "county": "39155",
 "match": "Match",
@@ -6174,6 +6232,13 @@
 "matched": "313 CAMPBELL AVE, PORTSMOUTH, OH, 45662",
 "type": "Exact",
 "when": "2026-11-19"
+},
+"315 East State Street Barberton OH 44203": {
+"county": "39153",
+"match": "Match",
+"matched": "315 E STATE ST, BARBERTON, OH, 44203",
+"type": "Exact",
+"when": "2026-12-11"
 },
 "315 RIDGE AVENUE WELLSVILLE OH 43968": {
 "county": "39029",
@@ -6688,6 +6753,13 @@
 "type": "Exact",
 "when": "2026-11-16"
 },
+"3389 NORTH RIDGE RD PERRY OH 44081": {
+"county": "39085",
+"match": "Match",
+"matched": "3389 N RIDGE RD, PERRY, OH, 44081",
+"type": "Exact",
+"when": "2026-12-11"
+},
 "3400 Lee Rd Shaker Hts. OH 44120": {
 "county": "39035",
 "match": "Match",
@@ -7074,6 +7146,13 @@
 "type": "Exact",
 "when": "2026-11-16"
 },
+"3841 Chevington Road Upper Arlington OH 43103": {
+"county": "39049",
+"match": "Match",
+"matched": "3841 CHEVINGTON RD, UPPER ARLINGTON, OH, 43220",
+"type": "Non_Exact",
+"when": "2026-12-11"
+},
 "3846 Vance Rd. Moraine OH 45439": {
 "county": "39113",
 "match": "Match",
@@ -7170,6 +7249,24 @@
 "matched": "3988 E 66TH ST, CLEVELAND, OH, 44105",
 "type": "Exact",
 "when": "2026-11-16"
+},
+"39\u00b023'30.52\", -84\u00b039'12.66\" millville OH 45013": {
+"alt": null,
+"alt_when": "2026-12-11",
+"county": "",
+"match": "No_Match",
+"matched": "",
+"type": "",
+"when": "2026-12-11"
+},
+"39\u00b023'31.85\", -84\u00b039'04.99\" millville OH 45013": {
+"alt": null,
+"alt_when": "2026-12-11",
+"county": "",
+"match": "No_Match",
+"matched": "",
+"type": "",
+"when": "2026-12-11"
 },
 "4 South Main Dayton OH 45402": {
 "county": "39113",
@@ -7838,6 +7935,15 @@
 "type": "Non_Exact",
 "when": "2026-11-16"
 },
+"45433 National Road St. Clairsville OH 43950": {
+"alt": null,
+"alt_when": "2026-12-11",
+"county": "",
+"match": "No_Match",
+"matched": "",
+"type": "",
+"when": "2026-12-11"
+},
 "4557 Ross Rd Batavia OH 45103": {
 "county": "39025",
 "match": "Match",
@@ -7953,6 +8059,15 @@
 "matched": "466 S BROADWAY ST, GREENVILLE, OH, 45331",
 "type": "Exact",
 "when": "2026-11-16"
+},
+"4668 Duvall Road Ashville OH 43103": {
+"alt": null,
+"alt_when": "2026-12-11",
+"county": "",
+"match": "No_Match",
+"matched": "",
+"type": "",
+"when": "2026-12-11"
 },
 "467 W. Paige St Barberton OH 44203": {
 "county": "39153",
@@ -8119,6 +8234,13 @@
 "type": "Non_Exact",
 "when": "2026-11-16"
 },
+"488 S. Yearling Rd. Columbus OH 43213": {
+"county": "39049",
+"match": "Match",
+"matched": "488 S YEARLING RD, COLUMBUS, OH, 43213",
+"type": "Exact",
+"when": "2026-12-11"
+},
 "488 South Yearling Road Whitehall OH 43213": {
 "county": "39049",
 "match": "Match",
@@ -8153,6 +8275,13 @@
 "matched": "49346 SENECA LAKE RD, SARAHSVILLE, OH, 43779",
 "type": "Exact",
 "when": "2026-11-16"
+},
+"494 S. Yearling Columbus OH 43213": {
+"county": "39049",
+"match": "Match",
+"matched": "494 S YEARLING RD, COLUMBUS, OH, 43213",
+"type": "Non_Exact",
+"when": "2026-12-11"
 },
 "494 South Yearling Road Whitehall OH 43213": {
 "county": "39049",
@@ -8764,6 +8893,13 @@
 "matched": "544 STEWART PL, CINCINNATI, OH, 45229",
 "type": "Non_Exact",
 "when": "2026-11-20"
+},
+"5446 Warrensville Center Rd Maple Heights OH 44137": {
+"county": "39035",
+"match": "Match",
+"matched": "5446 WARRENSVILLE CENTER RD, MAPLE HEIGHTS, OH, 44137",
+"type": "Exact",
+"when": "2026-12-11"
 },
 "545 PITTSBURGH AVENUE WOOSTER OH 44691": {
 "county": "39169",
@@ -9386,6 +9522,13 @@
 "type": "Non_Exact",
 "when": "2026-11-24"
 },
+"628 Western Ave Toledo OH 43616": {
+"county": "39095",
+"match": "Match",
+"matched": "628 WESTERN AVE, TOLEDO, OH, 43609",
+"type": "Non_Exact",
+"when": "2026-12-11"
+},
 "6285 & 6287 Tri Ridge Blvd Loveland OH 45140": {
 "county": "39025",
 "match": "Match",
@@ -9513,6 +9656,13 @@
 "matched": "6500 MADISON RD, CINCINNATI, OH, 45227",
 "type": "Exact",
 "when": "2026-11-16"
+},
+"6500 Ullman Lane Beverly OH 45715": {
+"county": "39115",
+"match": "Match",
+"matched": "6500 ULLMAN LN, BEVERLY, OH, 45715",
+"type": "Exact",
+"when": "2026-12-11"
 },
 "6501 Fleet Ave. Cleveland OH 44105": {
 "county": "39035",
@@ -9891,6 +10041,13 @@
 "type": "Non_Exact",
 "when": "2026-11-16"
 },
+"72 12TH STREET CAMPBELL OH 44405": {
+"county": "39099",
+"match": "Match",
+"matched": "72 12TH ST, CAMPBELL, OH, 44405",
+"type": "Exact",
+"when": "2026-12-11"
+},
 "72 Ashwood Avenue Dayton OH 45405": {
 "county": "39113",
 "match": "Match",
@@ -9918,6 +10075,13 @@
 "matched": "7203 PARK AVE, CLEVELAND, OH, 44105",
 "type": "Exact",
 "when": "2026-11-16"
+},
+"7214 Blacksnake Road Utica OH 43080": {
+"county": "39089",
+"match": "Match",
+"matched": "7214 BLACKSNAKE RD, UTICA, OH, 43080",
+"type": "Exact",
+"when": "2026-12-11"
 },
 "722 Wilson Avenue Coshocton OH 43812": {
 "county": "39031",
@@ -11102,6 +11266,13 @@
 "matched": "9920 CUMBERLAND AVE, CLEVELAND, OH, 44104",
 "type": "Non_Exact",
 "when": "2026-11-16"
+},
+"9936 WATERSTONE BLVD CINCINNATI OH 45249": {
+"county": "39165",
+"match": "Match",
+"matched": "9936 WATERSTONE BLVD, CINCINNATI, OH, 45249",
+"type": "Exact",
+"when": "2026-12-11"
 },
 "998 Ivanhoe Road Cleveland OH 44110": {
 "county": "39035",
