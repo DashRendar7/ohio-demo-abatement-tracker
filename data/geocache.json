@@ -577,6 +577,13 @@
 "type": "Exact",
 "when": "2026-11-16"
 },
+"105 E STATE ST SPRINGBORO OH 45066": {
+"county": "39165",
+"match": "Match",
+"matched": "105 E STATE ST, SPRINGBORO, OH, 45066",
+"type": "Exact",
+"when": "2026-12-12"
+},
 "105 Jefferson St Mendon OH 45862": {
 "alt": null,
 "alt_when": "2026-11-16",
@@ -636,6 +643,13 @@
 "matched": "106 E CHURCH ST, STRYKER, OH, 43557",
 "type": "Exact",
 "when": "2026-11-16"
+},
+"106 N. Main Street Oberlin OH 44074": {
+"county": "39093",
+"match": "Match",
+"matched": "106 N MAIN ST, OBERLIN, OH, 44074",
+"type": "Exact",
+"when": "2026-12-12"
 },
 "106 Squirrel Road Dayton OH 45405": {
 "county": "39113",
@@ -727,6 +741,13 @@
 "matched": "10803 MAGNOLIA DR, CLEVELAND, OH, 44106",
 "type": "Exact",
 "when": "2026-11-16"
+},
+"1081 Rosemary Blvd. Akron OH 44306": {
+"county": "39153",
+"match": "Match",
+"matched": "1081 ROSEMARY BLVD, AKRON, OH, 44306",
+"type": "Exact",
+"when": "2026-12-12"
 },
 "109 South Kilmer Street Dayton OH 45417": {
 "county": "39113",
@@ -6012,6 +6033,13 @@
 "type": "Non_Exact",
 "when": "2026-12-05"
 },
+"3000 Sharon Road Cincinnati OH 45241": {
+"county": "39061",
+"match": "Match",
+"matched": "3000 E SHARON RD, CINCINNATI, OH, 45241",
+"type": "Non_Exact",
+"when": "2026-12-12"
+},
 "3004 Sudbury Road Columbus OH 43221": {
 "county": "39049",
 "match": "Match",
@@ -6529,6 +6557,13 @@
 "matched": "3301 PAYNE AVE, CLEVELAND, OH, 44114",
 "type": "Exact",
 "when": "2026-11-20"
+},
+"3301 Payne Avenue Cleveland OH 44114": {
+"county": "39035",
+"match": "Match",
+"matched": "3301 PAYNE AVE, CLEVELAND, OH, 44114",
+"type": "Exact",
+"when": "2026-12-12"
 },
 "3301 Upton Avenue Toledo OH 43613": {
 "county": "39095",
@@ -7081,6 +7116,13 @@
 "type": "Exact",
 "when": "2026-11-16"
 },
+"3778 Broadview Dr Cincinnati OH 45208": {
+"county": "39061",
+"match": "Match",
+"matched": "3778 BROADVIEW DR, CINCINNATI, OH, 45208",
+"type": "Exact",
+"when": "2026-12-12"
+},
 "3795 Leona Ave Shadyside OH 43947": {
 "county": "39013",
 "match": "Match",
@@ -7124,6 +7166,13 @@
 "matched": "3800 BRIDGE AVE, CLEVELAND, OH, 44113",
 "type": "Non_Exact",
 "when": "2026-11-16"
+},
+"3800 Main St Moraine OH 45439": {
+"county": "39113",
+"match": "Match",
+"matched": "3800 MAIN ST, MORAINE, OH, 45439",
+"type": "Exact",
+"when": "2026-12-12"
 },
 "381 Robbins Rd. Niles OH 44446": {
 "county": "39155",
@@ -7221,6 +7270,13 @@
 "matched": "3900 N SUMMIT ST, TOLEDO, OH, 43611",
 "type": "Non_Exact",
 "when": "2026-11-16"
+},
+"3912 rome corners road galena OH 43021": {
+"county": "39041",
+"match": "Match",
+"matched": "3912 ROME CORNERS RD, GALENA, OH, 43021",
+"type": "Exact",
+"when": "2026-12-12"
 },
 "3930 U.S. 23 South Piketon OH 45661": {
 "county": "39131",
@@ -7443,6 +7499,15 @@
 "matched": "",
 "type": "",
 "when": "2026-11-30"
+},
+"40\u00b053'31.01\", -83\u00b038'36.42\" 0.4 Mi East Arlington OH 45814": {
+"alt": null,
+"alt_when": "2026-12-12",
+"county": "",
+"match": "No_Match",
+"matched": "",
+"type": "",
+"when": "2026-12-12"
 },
 "410 Canton St Youngstown OH 44502": {
 "county": "39099",
@@ -9794,6 +9859,13 @@
 "type": "Exact",
 "when": "2026-11-16"
 },
+"6740 State Road Parma OH 44134": {
+"county": "39035",
+"match": "Match",
+"matched": "6740 STATE RD, PARMA, OH, 44134",
+"type": "Exact",
+"when": "2026-12-12"
+},
 "6748 Murray Ridge Rd Elyria OH 44035": {
 "county": "39093",
 "match": "Match",
@@ -11620,6 +11692,15 @@
 "matched": "",
 "type": "",
 "when": "2026-11-30"
+},
+"Roads 5 and H Perrysburg OH 43551": {
+"alt": null,
+"alt_when": "2026-12-12",
+"county": "",
+"match": "No_Match",
+"matched": "",
+"type": "",
+"when": "2026-12-12"
 },
 "Route 8 Bridge crossing the Little Cuyahoga River, North Street, RR Tracks Akron OH 44304": {
 "alt": null,
