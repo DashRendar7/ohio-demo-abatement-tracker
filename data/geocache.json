@@ -528,6 +528,13 @@
 "type": "Exact",
 "when": "2026-11-16"
 },
+"1035 sweitzer ave Akron OH 44301": {
+"county": "39153",
+"match": "Match",
+"matched": "1035 SWEITZER AVE, AKRON, OH, 44301",
+"type": "Exact",
+"when": "2026-12-15"
+},
 "1037 Regina Ave Cincinnati OH 45205": {
 "county": "39061",
 "match": "Match",
@@ -877,6 +884,13 @@
 "type": "Non_Exact",
 "when": "2026-11-24"
 },
+"1111 E. 61st St. Cleveland OH 44106": {
+"county": "39035",
+"match": "Match",
+"matched": "1111 E 61ST ST, CLEVELAND, OH, 44103",
+"type": "Non_Exact",
+"when": "2026-12-15"
+},
 "1111 Klondike toledo OH 43607": {
 "county": "39095",
 "match": "Match",
@@ -890,6 +904,13 @@
 "matched": "11116 FOREST AVE, CLEVELAND, OH, 44104",
 "type": "Exact",
 "when": "2026-11-16"
+},
+"1113 E. 61st St. Cleveland OH 44106": {
+"county": "39035",
+"match": "Match",
+"matched": "1113 E 61ST ST, CLEVELAND, OH, 44103",
+"type": "Non_Exact",
+"when": "2026-12-15"
 },
 "1115 Bluff St Massillon OH 44646": {
 "county": "39151",
@@ -2223,6 +2244,13 @@
 "type": "Non_Exact",
 "when": "2026-11-16"
 },
+"13823 Beaumont St. East Cleveland OH 44112": {
+"county": "39035",
+"match": "Match",
+"matched": "13823 BEAUMONT AVE, EAST CLEVELAND, OH, 44112",
+"type": "Non_Exact",
+"when": "2026-12-15"
+},
 "139 Townsend Street Zanesville OH 43701": {
 "county": "39119",
 "match": "Match",
@@ -2497,6 +2525,13 @@
 "type": "Exact",
 "when": "2026-11-16"
 },
+"14700 Lorain Ave Cleveland OH 44111": {
+"county": "39035",
+"match": "Match",
+"matched": "14700 LORAIN AVE, CLEVELAND, OH, 44111",
+"type": "Exact",
+"when": "2026-12-15"
+},
 "14808 Lake Ave. Lakewood OH 44107": {
 "county": "39035",
 "match": "Match",
@@ -2600,6 +2635,13 @@
 "matched": "150 TERRACE DR, KENT, OH, 44240",
 "type": "Non_Exact",
 "when": "2026-11-16"
+},
+"15000 Cassell Rd Fredericktown OH 43019": {
+"county": "39083",
+"match": "Match",
+"matched": "15000 CASSELL RD, FREDERICKTOWN, OH, 43019",
+"type": "Exact",
+"when": "2026-12-15"
 },
 "15008 Cardinal Ave Cleveland OH 44110": {
 "county": "39035",
@@ -2899,6 +2941,13 @@
 "type": "Exact",
 "when": "2026-11-16"
 },
+"16128 Pike Street Laurelville OH 43135": {
+"county": "39073",
+"match": "Match",
+"matched": "16128 PIKE ST, LAURELVILLE, OH, 43135",
+"type": "Exact",
+"when": "2026-12-15"
+},
 "1616 sr 28 loveland OH 45140": {
 "county": "39025",
 "match": "Match",
@@ -2958,6 +3007,18 @@
 "matched": "",
 "type": "",
 "when": "2026-12-14"
+},
+"1632 Carlyon Rd. East Cleveland OH 44112": {
+"alt": {
+"county": "39035",
+"matched": "1632 CARLTON RD, CLEVELAND, OH, 44134"
+},
+"alt_when": "2026-12-15",
+"county": "",
+"match": "No_Match",
+"matched": "",
+"type": "",
+"when": "2026-12-15"
 },
 "16360 Euclid Ave East Cleveland OH 44112": {
 "county": "39035",
@@ -3384,6 +3445,13 @@
 "type": "Exact",
 "when": "2026-11-16"
 },
+"18164 Kraft Mill Rd Fredericktown OH 43019": {
+"county": "39083",
+"match": "Match",
+"matched": "18164 KRAFT MILL RD, FREDERICKTOWN, OH, 43019",
+"type": "Exact",
+"when": "2026-12-15"
+},
 "1819 Woodville Road Oregon OH 43616": {
 "county": "39095",
 "match": "Match",
@@ -3623,6 +3691,13 @@
 "type": "Exact",
 "when": "2026-11-16"
 },
+"1956 Hayden Ave. East Cleveland OH 44112": {
+"county": "39035",
+"match": "Match",
+"matched": "1956 HAYDEN AVE, EAST CLEVELAND, OH, 44112",
+"type": "Exact",
+"when": "2026-12-15"
+},
 "1957 OH-730 Wilmington OH 45177": {
 "county": "39027",
 "match": "Match",
@@ -3840,6 +3915,13 @@
 "matched": "2012 LOCKBOURNE RD, COLUMBUS, OH, 43207",
 "type": "Non_Exact",
 "when": "2026-11-16"
+},
+"2014 Hayden Ave. East Cleveland OH 44112": {
+"county": "39035",
+"match": "Match",
+"matched": "2014 HAYDEN AVE, EAST CLEVELAND, OH, 44112",
+"type": "Exact",
+"when": "2026-12-15"
 },
 "202 Arlington Ave SW Canton OH 44706": {
 "county": "39151",
@@ -4245,6 +4327,13 @@
 "matched": "2121 EUCLID AVE, CLEVELAND, OH, 44115",
 "type": "Exact",
 "when": "2026-11-16"
+},
+"2121 Euclid Avenue Cleveland OH 44115": {
+"county": "39035",
+"match": "Match",
+"matched": "2121 EUCLID AVE, CLEVELAND, OH, 44115",
+"type": "Exact",
+"when": "2026-12-15"
 },
 "2121 MLK Jr. Drive Cleveland OH 44106": {
 "alt": null,
@@ -4779,6 +4868,13 @@
 "type": "Exact",
 "when": "2026-11-16"
 },
+"23412 Kirkland Rd. Oakwood OH 44146": {
+"county": "39035",
+"match": "Match",
+"matched": "23412 KIRKLAND DR, OAKWOOD VILLAGE, OH, 44146",
+"type": "Non_Exact",
+"when": "2026-12-15"
+},
 "2343 W 38th St. (Rear) Cleveland OH 44113": {
 "county": "39035",
 "match": "Match",
@@ -4937,6 +5033,15 @@
 "matched": "241 ABBE RD S, ELYRIA, OH, 44035",
 "type": "Non_Exact",
 "when": "2026-11-16"
+},
+"2419 state rt 618 BELPRE OH 45714": {
+"alt": null,
+"alt_when": "2026-12-15",
+"county": "",
+"match": "No_Match",
+"matched": "",
+"type": "",
+"when": "2026-12-15"
 },
 "2419 state rt 618 belpre OH 45714": {
 "alt": null,
@@ -5431,6 +5536,13 @@
 "type": "",
 "when": "2026-12-10"
 },
+"2701 Lake Ave. Ashtabula OH 44004": {
+"county": "39007",
+"match": "Match",
+"matched": "2701 LAKE AVE, ASHTABULA, OH, 44004",
+"type": "Exact",
+"when": "2026-12-15"
+},
 "2710 Linden Ave. Zanesville OH 43701": {
 "county": "39119",
 "match": "Match",
@@ -5502,6 +5614,13 @@
 "matched": "2768 MINK ST NW, JOHNSTOWN, OH, 43031",
 "type": "Non_Exact",
 "when": "2026-11-16"
+},
+"277 Miller St Mansfield OH 44902": {
+"county": "39139",
+"match": "Match",
+"matched": "277 MILLER ST, MANSFIELD, OH, 44902",
+"type": "Exact",
+"when": "2026-12-15"
 },
 "278 2nd Street Bergholz OH 43908": {
 "county": "39081",
@@ -6737,6 +6856,13 @@
 "type": "Exact",
 "when": "2026-11-16"
 },
+"33493 Lake Road Avon Lake OH 44012": {
+"county": "39093",
+"match": "Match",
+"matched": "33493 LAKE RD, AVON LAKE, OH, 44012",
+"type": "Exact",
+"when": "2026-12-15"
+},
 "335-337 Belmont St, NW Warren OH 44483": {
 "county": "39155",
 "match": "Match",
@@ -6867,6 +6993,13 @@
 "type": "Exact",
 "when": "2026-11-16"
 },
+"3464 Central Parkway Cincinnati OH 45233": {
+"county": "39061",
+"match": "Match",
+"matched": "3464 CENTRAL PKWY, CINCINNATI, OH, 45223",
+"type": "Non_Exact",
+"when": "2026-12-15"
+},
 "348 Cole Ave Akron OH 44301": {
 "county": "39153",
 "match": "Match",
@@ -6894,6 +7027,15 @@
 "matched": "351 E 260TH ST, EUCLID, OH, 44132",
 "type": "Exact",
 "when": "2026-11-16"
+},
+"3522 Walbridge Millbury OH 43447": {
+"alt": null,
+"alt_when": "2026-12-15",
+"county": "",
+"match": "No_Match",
+"matched": "",
+"type": "",
+"when": "2026-12-15"
 },
 "3530 Spring Grove Ave Cincinnati OH 45223": {
 "county": "39061",
@@ -6971,6 +7113,13 @@
 "matched": "44 S MAIN ST, DAYTON, OH, 45402",
 "type": "Non_Exact",
 "when": "2026-11-16"
+},
+"3602 N County Line Rd Geneva OH 44057": {
+"county": "39007",
+"match": "Match",
+"matched": "3602 N COUNTY LINE RD, GENEVA, OH, 44041",
+"type": "Non_Exact",
+"when": "2026-12-15"
 },
 "3604 E 118 St Cleveland OH 44105": {
 "county": "39035",
@@ -7550,6 +7699,13 @@
 "matched": "410 W 10TH AVE, COLUMBUS, OH, 43210",
 "type": "Exact",
 "when": "2026-11-16"
+},
+"410 West 10th Avenue Columbus OH 43210": {
+"county": "39049",
+"match": "Match",
+"matched": "410 W 10TH AVE, COLUMBUS, OH, 43210",
+"type": "Exact",
+"when": "2026-12-15"
 },
 "4100 Bennett Rd. Toledo OH 43612": {
 "county": "39095",
@@ -8248,6 +8404,13 @@
 "type": "Exact",
 "when": "2026-11-24"
 },
+"48 Douglas Avenue Mansfield OH 44902": {
+"county": "39139",
+"match": "Match",
+"matched": "48 DOUGLAS AVE, MANSFIELD, OH, 44906",
+"type": "Non_Exact",
+"when": "2026-12-15"
+},
 "48 Hollywood Dr Little Hocking OH 45714": {
 "county": "39167",
 "match": "Match",
@@ -8936,6 +9099,13 @@
 "type": "Exact",
 "when": "2026-11-16"
 },
+"5400 Chevrolet Boulevard Parma OH 44130": {
+"county": "39035",
+"match": "Match",
+"matched": "5400 CHEVROLET BLVD, PARMA, OH, 44130",
+"type": "Exact",
+"when": "2026-12-15"
+},
 "5410 Vine Street Cincinnati OH 45217": {
 "alt": null,
 "alt_when": "2026-11-30",
@@ -8944,6 +9114,13 @@
 "matched": "",
 "type": "",
 "when": "2026-11-30"
+},
+"5415 Fleet Avenue Cleveland OH 44105": {
+"county": "39035",
+"match": "Match",
+"matched": "5415 FLEET AVE, CLEVELAND, OH, 44105",
+"type": "Exact",
+"when": "2026-12-15"
 },
 "544 Braceville Robinson Road NW Newton Falls OH 44444": {
 "county": "39155",
@@ -9023,6 +9200,13 @@
 "matched": "550 SHOOP AVE, DAYTON, OH, 45402",
 "type": "Non_Exact",
 "when": "2026-11-16"
+},
+"551 Sterby St Canal Fulton OH 44614": {
+"county": "39151",
+"match": "Match",
+"matched": "551 STREBY ST, CANAL FULTON, OH, 44614",
+"type": "Non_Exact",
+"when": "2026-12-15"
 },
 "5530 Whitmer Drive Toledo OH 43613": {
 "county": "39095",
@@ -9460,6 +9644,36 @@
 "matched": "61 LAKE ST, AKRON, OH, 44301",
 "type": "Exact",
 "when": "2026-11-16"
+},
+"6101 Glass Ave. Cleveland OH 44106": {
+"alt": null,
+"alt_when": "2026-12-15",
+"county": "",
+"match": "No_Match",
+"matched": "",
+"type": "",
+"when": "2026-12-15"
+},
+"6102 St. Clair Ave. Cleveland OH 44106": {
+"county": "39035",
+"match": "Match",
+"matched": "6102 SAINT CLAIR AVE, CLEVELAND, OH, 44103",
+"type": "Non_Exact",
+"when": "2026-12-15"
+},
+"6112 St. Clair Ave. Cleveland OH 44106": {
+"county": "39035",
+"match": "Match",
+"matched": "6112 SAINT CLAIR AVE, CLEVELAND, OH, 44103",
+"type": "Non_Exact",
+"when": "2026-12-15"
+},
+"6120 St. Clair Ave. Cleveland OH 44103": {
+"county": "39035",
+"match": "Match",
+"matched": "6120 SAINT CLAIR AVE, CLEVELAND, OH, 44103",
+"type": "Exact",
+"when": "2026-12-15"
 },
 "613-615 Hulbert Street Dayton OH 45410": {
 "county": "39113",
@@ -11179,6 +11393,13 @@
 "type": "Exact",
 "when": "2026-11-16"
 },
+"953 Eden Park Drive Cincinnati OH 45202": {
+"county": "39061",
+"match": "Match",
+"matched": "953 EDEN PARK DR, CINCINNATI, OH, 45202",
+"type": "Exact",
+"when": "2026-12-15"
+},
 "954 Cameron Youngstown OH 44502": {
 "county": "39099",
 "match": "Match",
@@ -11819,6 +12040,15 @@
 "type": "",
 "when": "2026-12-14"
 },
+"St Rt 103 Bridge Over Buck Run Crk Arlington OH 45814": {
+"alt": null,
+"alt_when": "2026-12-15",
+"county": "",
+"match": "No_Match",
+"matched": "",
+"type": "",
+"when": "2026-12-15"
+},
 "State Forest Service Road 1 over Pond Ru Nile Township OH 45684": {
 "alt": null,
 "alt_when": "2026-12-14",
@@ -11945,11 +12175,11 @@
 },
 "lot 5BA PURDY ROAD Sardina OH 45171": {
 "alt": null,
-"alt_when": "2026-12-01",
+"alt_when": "2026-12-15",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-12-01"
+"when": "2026-12-15"
 }
 }
