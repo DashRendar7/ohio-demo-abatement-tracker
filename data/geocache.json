@@ -1000,12 +1000,12 @@
 },
 "1125 risman dr kent OH 44242": {
 "alt": null,
-"alt_when": "2026-12-02",
+"alt_when": "2026-12-16",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-12-02"
+"when": "2026-12-16"
 },
 "113 South Ardmore Avenue Dayton OH 45417": {
 "county": "39113",
@@ -1260,12 +1260,12 @@
 },
 "117 Wilson Ave. Bellville OH 44813": {
 "alt": null,
-"alt_when": "2026-12-02",
+"alt_when": "2026-12-16",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-12-02"
+"when": "2026-12-16"
 },
 "117 w. Main st Junction city OH 43748": {
 "county": "39127",
@@ -2783,6 +2783,13 @@
 "type": "Exact",
 "when": "2026-11-16"
 },
+"154 West Xenia Ave. Cedarville OH 45314": {
+"county": "39057",
+"match": "Match",
+"matched": "154 W XENIA AVE, CEDARVILLE, OH, 45314",
+"type": "Exact",
+"when": "2026-12-16"
+},
 "1541 First ST. Warren OH 44485": {
 "county": "39155",
 "match": "Match",
@@ -3140,6 +3147,13 @@
 "matched": "17 INDIAN CREEK DR, RUDOLPH, OH, 43462",
 "type": "Non_Exact",
 "when": "2026-12-09"
+},
+"1701 Lake Ave Ashtabula OH 44004": {
+"county": "39007",
+"match": "Match",
+"matched": "1701 LAKE AVE, ASHTABULA, OH, 44004",
+"type": "Exact",
+"when": "2026-12-16"
 },
 "1705 Ogden Warren OH 44483": {
 "county": "39155",
@@ -4465,6 +4479,15 @@
 "type": "Exact",
 "when": "2026-11-16"
 },
+"2175 Pearl Rd. Medina OH 47565": {
+"alt": null,
+"alt_when": "2026-12-16",
+"county": "",
+"match": "No_Match",
+"matched": "",
+"type": "",
+"when": "2026-12-16"
+},
 "218 Cleveland Ave SW Canton OH 44702": {
 "county": "39151",
 "match": "Match",
@@ -4623,12 +4646,12 @@
 },
 "2229 Buck Street (aka 2229 Spring Grove) Cincinnati OH 45214": {
 "alt": null,
-"alt_when": "2026-12-02",
+"alt_when": "2026-12-16",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-12-02"
+"when": "2026-12-16"
 },
 "2234 Main Avenue SW Warren OH 44481": {
 "alt": {
@@ -5346,6 +5369,13 @@
 "type": "Non_Exact",
 "when": "2026-11-16"
 },
+"2600 Clifton Ave., et al Cincinnati OH 45221": {
+"county": "39061",
+"match": "Match",
+"matched": "2600 CLIFTON AVE, CINCINNATI, OH, 45220",
+"type": "Non_Exact",
+"when": "2026-12-16"
+},
 "2603 Benton Avenue Akron OH 44312": {
 "county": "39153",
 "match": "Match",
@@ -5608,6 +5638,13 @@
 "type": "Exact",
 "when": "2026-11-16"
 },
+"276 N. Market Street East Palestine OH 44413": {
+"county": "39029",
+"match": "Match",
+"matched": "276 N MARKET ST, EAST PALESTINE, OH, 44413",
+"type": "Exact",
+"when": "2026-12-16"
+},
 "2768 Mink St Johnstown OH 43031": {
 "county": "39089",
 "match": "Match",
@@ -5663,6 +5700,15 @@
 "matched": "2790 COLUMBUS RD, GRANVILLE, OH, 43023",
 "type": "Exact",
 "when": "2026-11-16"
+},
+"280 Akron General Avenue Akron OH 44307": {
+"alt": null,
+"alt_when": "2026-12-16",
+"county": "",
+"match": "No_Match",
+"matched": "",
+"type": "",
+"when": "2026-12-16"
 },
 "280 N. High Street Columbus OH 43215": {
 "county": "39049",
@@ -5896,6 +5942,13 @@
 "type": "Exact",
 "when": "2026-11-16"
 },
+"29-31 Peete St Cincinnati OH 45202": {
+"county": "39061",
+"match": "Match",
+"matched": "31 PEETE ST, CINCINNATI, OH, 45202",
+"type": "Non_Exact",
+"when": "2026-12-16"
+},
 "2900 Lorain Road North olmsted OH 44070": {
 "alt": null,
 "alt_when": "2026-11-30",
@@ -6096,12 +6149,12 @@
 },
 "300 Sharon Rd Cincinnati OH 45241": {
 "alt": null,
-"alt_when": "2026-12-02",
+"alt_when": "2026-12-16",
 "county": "",
 "match": "Tie",
 "matched": "",
 "type": "",
-"when": "2026-12-02"
+"when": "2026-12-16"
 },
 "300 W. Lynn St. Stryker OH 43557": {
 "county": "39171",
@@ -6626,6 +6679,13 @@
 "type": "Non_Exact",
 "when": "2026-11-16"
 },
+"33 Peete St Cincinnati OH 45202": {
+"county": "39061",
+"match": "Match",
+"matched": "33 PEETE ST, CINCINNATI, OH, 45202",
+"type": "Exact",
+"when": "2026-12-16"
+},
 "33 Peete Street Cincinnati OH 45202": {
 "county": "39061",
 "match": "Match",
@@ -6806,6 +6866,13 @@
 "matched": "",
 "type": "",
 "when": "2026-12-14"
+},
+"3333 Burnet Avenue Cincinnati OH 45214": {
+"county": "39061",
+"match": "Match",
+"matched": "3333 BURNET AVE, CINCINNATI, OH, 45229",
+"type": "Non_Exact",
+"when": "2026-12-16"
 },
 "3333 Burnett Avenue Cincinnati OH 45214": {
 "county": "39061",
@@ -7419,6 +7486,13 @@
 "matched": "3900 N SUMMIT ST, TOLEDO, OH, 43611",
 "type": "Non_Exact",
 "when": "2026-11-16"
+},
+"3902 Russell Rd Ostrander OH 43061": {
+"county": "39041",
+"match": "Match",
+"matched": "3902 RUSSELL RD, OSTRANDER, OH, 43061",
+"type": "Exact",
+"when": "2026-12-16"
 },
 "3912 rome corners road galena OH 43021": {
 "county": "39041",
@@ -8376,12 +8450,12 @@
 },
 "4723 Hardin Wapak Rd Sidney OH 45365": {
 "alt": null,
-"alt_when": "2026-12-02",
+"alt_when": "2026-12-16",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-12-02"
+"when": "2026-12-16"
 },
 "473 W. 12th Ave Columbus OH 43210": {
 "county": "39049",
@@ -8886,6 +8960,13 @@
 "type": "",
 "when": "2026-11-30"
 },
+"5215 Madison Rd Cincinnati OH 45227": {
+"county": "39061",
+"match": "Match",
+"matched": "5215 MADISON RD, CINCINNATI, OH, 45227",
+"type": "Exact",
+"when": "2026-12-16"
+},
 "52174 Twp. Rd. 964 Powhatan Point OH 43942": {
 "alt": null,
 "alt_when": "2026-12-08",
@@ -8966,6 +9047,13 @@
 "matched": "529 SAWYER BLVD, COLUMBUS, OH, 43203",
 "type": "Exact",
 "when": "2026-11-16"
+},
+"5299 Spring Grove Ave Cincinnati OH 45217": {
+"county": "39061",
+"match": "Match",
+"matched": "5299 SPRING GROVE AVE, CINCINNATI, OH, 45217",
+"type": "Exact",
+"when": "2026-12-16"
 },
 "5299 Spring Grove Avenue Cincinnati OH 45217": {
 "county": "39061",
@@ -10571,6 +10659,13 @@
 "type": "Exact",
 "when": "2026-11-16"
 },
+"7709 Camden Ave Cleveland OH 44102": {
+"county": "39035",
+"match": "Match",
+"matched": "7709 CAMDEN AVE, CLEVELAND, OH, 44102",
+"type": "Exact",
+"when": "2026-12-16"
+},
 "775 Erieside Ave Cleveland OH 44114": {
 "county": "39035",
 "match": "Match",
@@ -10838,6 +10933,13 @@
 "matched": "822 LOCUST ST, COSHOCTON, OH, 43812",
 "type": "Exact",
 "when": "2026-11-25"
+},
+"8225 OH-108 Wauseon OH 43567": {
+"county": "39051",
+"match": "Match",
+"matched": "8225 STATE RTE 108, WAUSEON, OH, 43567",
+"type": "Exact",
+"when": "2026-12-16"
 },
 "823 William Howard Taft Cincinnati OH 45206": {
 "county": "39061",
@@ -12012,6 +12114,51 @@
 "matched": "",
 "type": "",
 "when": "2026-12-14"
+},
+"See attached list. Columbus OH 43210": {
+"alt": null,
+"alt_when": "2026-12-16",
+"county": "",
+"match": "No_Match",
+"matched": "",
+"type": "",
+"when": "2026-12-16"
+},
+"See attached list. Mansfield OH 44901": {
+"alt": null,
+"alt_when": "2026-12-16",
+"county": "",
+"match": "No_Match",
+"matched": "",
+"type": "",
+"when": "2026-12-16"
+},
+"See attached list. Marion OH 43301": {
+"alt": null,
+"alt_when": "2026-12-16",
+"county": "",
+"match": "No_Match",
+"matched": "",
+"type": "",
+"when": "2026-12-16"
+},
+"See attached list. Newark OH 43056": {
+"alt": null,
+"alt_when": "2026-12-16",
+"county": "",
+"match": "No_Match",
+"matched": "",
+"type": "",
+"when": "2026-12-16"
+},
+"See attached list. Wooster OH 44691": {
+"alt": null,
+"alt_when": "2026-12-16",
+"county": "",
+"match": "No_Match",
+"matched": "",
+"type": "",
+"when": "2026-12-16"
 },
 "Shurz Road over Elk Creek Middletown OH 45042": {
 "alt": null,
