@@ -55,12 +55,12 @@
 },
 "0.62 Miles West of SR-71 Columbus OH 43232": {
 "alt": null,
-"alt_when": "2026-12-03",
+"alt_when": "2026-12-17",
 "county": "",
 "match": "Tie",
 "matched": "",
 "type": "",
-"when": "2026-12-03"
+"when": "2026-12-17"
 },
 "0.92 Mi N Of SR245 Marysville OH 43040": {
 "alt": null,
@@ -167,12 +167,12 @@
 },
 "1.99 Miles East of SR-270 Columbus OH 43232": {
 "alt": null,
-"alt_when": "2026-12-03",
+"alt_when": "2026-12-17",
 "county": "",
 "match": "Tie",
 "matched": "",
 "type": "",
-"when": "2026-12-03"
+"when": "2026-12-17"
 },
 "10 EAST VINE ST. MT. VERNON OH 43050": {
 "county": "39083",
@@ -2037,6 +2037,13 @@
 "type": "Exact",
 "when": "2026-11-16"
 },
+"13164 Taylor Wells Road Chardon OH 44122": {
+"county": "39055",
+"match": "Match",
+"matched": "13164 TAYLOR WELLS RD, CHARDON, OH, 44024",
+"type": "Non_Exact",
+"when": "2026-12-17"
+},
 "132 S. Third Street Columbus OH 43215": {
 "county": "39049",
 "match": "Match",
@@ -3338,6 +3345,13 @@
 "type": "Exact",
 "when": "2026-11-16"
 },
+"1779 E. Market Street Akron OH 44305": {
+"county": "39153",
+"match": "Match",
+"matched": "1779 E MARKET ST, AKRON, OH, 44305",
+"type": "Exact",
+"when": "2026-12-17"
+},
 "1783 St. Rt. 60 Ashland OH 44805": {
 "county": "39005",
 "match": "Match",
@@ -3416,6 +3430,13 @@
 "matched": "1802 E 13TH ST, CLEVELAND, OH, 44114",
 "type": "Exact",
 "when": "2026-11-16"
+},
+"1805 East Market Street Akron OH 44305": {
+"county": "39153",
+"match": "Match",
+"matched": "1805 E MARKET ST, AKRON, OH, 44305",
+"type": "Exact",
+"when": "2026-12-17"
 },
 "181 Taylor Ave. Columbus OH 43203": {
 "county": "39049",
@@ -3658,6 +3679,15 @@
 "matched": "1924 SHERMAN AVE, CINCINNATI, OH, 45212",
 "type": "Exact",
 "when": "2026-11-16"
+},
+"19245 Vera Cruz Rd Fayetteville OH 45118": {
+"alt": null,
+"alt_when": "2026-12-17",
+"county": "",
+"match": "No_Match",
+"matched": "",
+"type": "",
+"when": "2026-12-17"
 },
 "1925 TANNER AVE SW CANTON OH 44706": {
 "county": "39151",
@@ -4923,12 +4953,12 @@
 },
 "2350 COLLING RD.SE NEWARK OH 43055": {
 "alt": null,
-"alt_when": "2026-12-03",
+"alt_when": "2026-12-17",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-12-03"
+"when": "2026-12-17"
 },
 "2352 state route 45 austinburg OH 44010": {
 "alt": null,
@@ -5935,6 +5965,13 @@
 "type": "Exact",
 "when": "2026-11-16"
 },
+"29 South Terry Street Dayton OH 45403": {
+"county": "39113",
+"match": "Match",
+"matched": "29 S TERRY ST, DAYTON, OH, 45403",
+"type": "Exact",
+"when": "2026-12-17"
+},
 "29 W Woodruff Ave Columbus OH 43210": {
 "county": "39049",
 "match": "Match",
@@ -6909,6 +6946,13 @@
 "type": "Exact",
 "when": "2026-11-16"
 },
+"3340 Secor Rd Toledo OH 43606": {
+"county": "39095",
+"match": "Match",
+"matched": "3340 SECOR RD, TOLEDO, OH, 43606",
+"type": "Exact",
+"when": "2026-12-17"
+},
 "3349 Airport Hwy Toledo OH 43609": {
 "county": "39095",
 "match": "Match",
@@ -7338,6 +7382,13 @@
 "matched": "3778 BROADVIEW DR, CINCINNATI, OH, 45208",
 "type": "Exact",
 "when": "2026-12-12"
+},
+"3793 Darrow Rd Stow OH 44224": {
+"county": "39153",
+"match": "Match",
+"matched": "3793 DARROW RD, STOW, OH, 44224",
+"type": "Exact",
+"when": "2026-12-17"
 },
 "3795 Leona Ave Shadyside OH 43947": {
 "county": "39013",
@@ -8398,6 +8449,13 @@
 "matched": "47 E FRAMBES AVE, COLUMBUS, OH, 43201",
 "type": "Exact",
 "when": "2026-11-16"
+},
+"47 Frambes Ave. Columbus OH 43201": {
+"county": "39049",
+"match": "Match",
+"matched": "47 E FRAMBES AVE, COLUMBUS, OH, 43201",
+"type": "Non_Exact",
+"when": "2026-12-17"
 },
 "4700 Ashwood Drive Blue Ash OH 24241": {
 "county": "39061",
@@ -9770,6 +9828,13 @@
 "type": "Non_Exact",
 "when": "2026-11-16"
 },
+"613-615 West Grand Avenue Dayton OH 45406": {
+"county": "39113",
+"match": "Match",
+"matched": "615 W GRAND AVE, DAYTON, OH, 45406",
+"type": "Non_Exact",
+"when": "2026-12-17"
+},
 "614 West Superior Ave Cleveland OH 44113": {
 "county": "39035",
 "match": "Match",
@@ -10659,6 +10724,20 @@
 "type": "Exact",
 "when": "2026-11-16"
 },
+"7700 Clocktower Dr Kirtland OH 44094": {
+"county": "39085",
+"match": "Match",
+"matched": "7700 CLOCKTOWER DR, KIRTLAND, OH, 44094",
+"type": "Exact",
+"when": "2026-12-17"
+},
+"7700 Clocktower Drive Kirtland OH 44094": {
+"county": "39085",
+"match": "Match",
+"matched": "7700 CLOCKTOWER DR, KIRTLAND, OH, 44094",
+"type": "Exact",
+"when": "2026-12-17"
+},
 "7709 Camden Ave Cleveland OH 44102": {
 "county": "39035",
 "match": "Match",
@@ -10863,6 +10942,13 @@
 "matched": "810 MAIN ST, MARTINS FERRY, OH, 43935",
 "type": "Exact",
 "when": "2026-11-28"
+},
+"811 Madison Ave Toledo OH 43604": {
+"county": "39095",
+"match": "Match",
+"matched": "811 MADISON AVE, TOLEDO, OH, 43604",
+"type": "Exact",
+"when": "2026-12-17"
 },
 "811 Madison Ave. Toledo OH 43604": {
 "county": "39095",
@@ -11627,12 +11713,12 @@
 },
 "9873 Rd. 151 Oakwood OH 45873": {
 "alt": null,
-"alt_when": "2026-12-03",
+"alt_when": "2026-12-17",
 "county": "",
 "match": "Tie",
 "matched": "",
 "type": "",
-"when": "2026-12-03"
+"when": "2026-12-17"
 },
 "99 Kent St Akron OH 44308": {
 "county": "39153",
