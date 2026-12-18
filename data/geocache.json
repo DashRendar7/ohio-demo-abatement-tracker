@@ -288,6 +288,13 @@
 "type": "Non_Exact",
 "when": "2026-11-16"
 },
+"1001 Old Columbus Rd Wooster OH 44691": {
+"county": "39169",
+"match": "Match",
+"matched": "1001 OLD COLUMBUS RD, WOOSTER, OH, 44691",
+"type": "Exact",
+"when": "2026-12-18"
+},
 "1001 Shiloh Springs Rd. Dayton OH 45415": {
 "county": "39113",
 "match": "Match",
@@ -2927,6 +2934,13 @@
 "type": "Exact",
 "when": "2026-11-16"
 },
+"1600 South High St Columbus OH 43207": {
+"county": "39049",
+"match": "Match",
+"matched": "1600 S HIGH ST, COLUMBUS, OH, 43207",
+"type": "Exact",
+"when": "2026-12-18"
+},
 "1601 Miami Street Toledo OH 43605": {
 "county": "39095",
 "match": "Match",
@@ -3147,6 +3161,13 @@
 "matched": "16759 SNAKE HOLLOW RD, NELSONVILLE, OH, 45764",
 "type": "Exact",
 "when": "2026-11-16"
+},
+"1683 Juanita Ave Youngstown OH 44504": {
+"county": "39099",
+"match": "Match",
+"matched": "1683 JUANITA AVE, YOUNGSTOWN, OH, 44504",
+"type": "Exact",
+"when": "2026-12-18"
 },
 "17 Indian Creek Rudolph OH 43462": {
 "county": "39173",
@@ -4457,6 +4478,13 @@
 "matched": "215 MAIN ST, PLEASANT CITY, OH, 43772",
 "type": "Exact",
 "when": "2026-11-16"
+},
+"216 Flanders Ave Lima OH 45801": {
+"county": "39003",
+"match": "Match",
+"matched": "216 FLANDERS AVE, LIMA, OH, 45801",
+"type": "Exact",
+"when": "2026-12-18"
 },
 "216 Merriweather Dr. Findlay OH 45840": {
 "county": "39063",
@@ -9491,6 +9519,13 @@
 "type": "Non_Exact",
 "when": "2026-11-16"
 },
+"569 Edgewood ave Akron OH 44307": {
+"county": "39153",
+"match": "Match",
+"matched": "569 EDGEWOOD AVE, AKRON, OH, 44307",
+"type": "Exact",
+"when": "2026-12-18"
+},
 "569 edgewood Ave Akron OH 44307": {
 "county": "39153",
 "match": "Match",
@@ -10051,6 +10086,13 @@
 "matched": "6455 TAYLOR RD, BLACKLICK, OH, 43004",
 "type": "Exact",
 "when": "2026-11-16"
+},
+"646 East 162 St. Cleveland OH 44110": {
+"county": "39035",
+"match": "Match",
+"matched": "646 E 162ND ST, CLEVELAND, OH, 44110",
+"type": "Exact",
+"when": "2026-12-18"
 },
 "647 Tod Ave Warren OH 44485": {
 "alt": null,
@@ -11047,6 +11089,13 @@
 "matched": "826 E 149TH ST, CLEVELAND, OH, 44110",
 "type": "Exact",
 "when": "2026-11-16"
+},
+"827 Dibert Ave Springfield OH 45502": {
+"county": "39023",
+"match": "Match",
+"matched": "827 DIBERT AVE, SPRINGFIELD, OH, 45506",
+"type": "Non_Exact",
+"when": "2026-12-18"
 },
 "828 3rd Ave. Gallipolis OH 45631": {
 "alt": null,
@@ -12146,6 +12195,13 @@
 "matched": "",
 "type": "",
 "when": "2026-12-14"
+},
+"SR726 near Winnerline Road Eaton OH 45320": {
+"county": "39135",
+"match": "Match",
+"matched": "726 WINNERLINE RD, EATON, OH, 45320",
+"type": "Non_Exact",
+"when": "2026-12-18"
 },
 "See attached building list Columbus OH 43210": {
 "alt": null,
