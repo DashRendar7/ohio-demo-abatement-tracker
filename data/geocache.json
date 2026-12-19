@@ -2804,6 +2804,13 @@
 "type": "Exact",
 "when": "2026-12-16"
 },
+"15408 West Poe Rd Bowling Green OH 43402": {
+"county": "39173",
+"match": "Match",
+"matched": "15408 W POE RD, BOWLING GREEN, OH, 43402",
+"type": "Exact",
+"when": "2026-12-19"
+},
 "1541 First ST. Warren OH 44485": {
 "county": "39155",
 "match": "Match",
@@ -3331,6 +3338,13 @@
 "type": "Exact",
 "when": "2026-11-24"
 },
+"1766 Arabella Road Cleveland OH 44112": {
+"county": "39035",
+"match": "Match",
+"matched": "1766 ARABELLA RD, CLEVELAND, OH, 44112",
+"type": "Exact",
+"when": "2026-12-19"
+},
 "1767 Coon Hill Road Winchester OH 45697": {
 "county": "39001",
 "match": "Match",
@@ -3666,12 +3680,12 @@
 },
 "19001 Villaview Road Cleveland OH 44119": {
 "alt": null,
-"alt_when": "2026-12-05",
+"alt_when": "2026-12-19",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-12-05"
+"when": "2026-12-19"
 },
 "1901 Turkeyfoot Lake Rd Akron OH 44312": {
 "county": "39153",
@@ -3679,6 +3693,13 @@
 "matched": "1901 E TURKEYFOOT LAKE RD, AKRON, OH, 44312",
 "type": "Non_Exact",
 "when": "2026-11-16"
+},
+"1907 Cone St. Toledo OH 43606": {
+"county": "39095",
+"match": "Match",
+"matched": "1907 CONE ST, TOLEDO, OH, 43606",
+"type": "Exact",
+"when": "2026-12-19"
 },
 "191 West Lane Ave Columbus OH 43210": {
 "county": "39049",
@@ -4750,6 +4771,13 @@
 "matched": "225 WILMER AVE, CINCINNATI, OH, 45226",
 "type": "Exact",
 "when": "2026-11-26"
+},
+"2254 E 80th St Cleveland OH 44103": {
+"county": "39035",
+"match": "Match",
+"matched": "2254 E 80TH ST, CLEVELAND, OH, 44103",
+"type": "Exact",
+"when": "2026-12-19"
 },
 "226 S Jackson Youngstown OH 44504": {
 "county": "39099",
@@ -6114,6 +6142,15 @@
 "type": "Exact",
 "when": "2026-11-16"
 },
+"2977 Hobson Way Dayton OH 45433": {
+"alt": null,
+"alt_when": "2026-12-19",
+"county": "",
+"match": "No_Match",
+"matched": "",
+"type": "",
+"when": "2026-12-19"
+},
 "29801 Euclid Ave Wickliffe OH 44092": {
 "county": "39085",
 "match": "Match",
@@ -6449,6 +6486,13 @@
 "type": "Exact",
 "when": "2026-11-16"
 },
+"31 South Walnut Street Mansfield OH 44902": {
+"county": "39139",
+"match": "Match",
+"matched": "31 S WALNUT ST, MANSFIELD, OH, 44902",
+"type": "Exact",
+"when": "2026-12-19"
+},
 "31-33 Peete St Cincinnati OH 45202": {
 "county": "39061",
 "match": "Match",
@@ -6622,6 +6666,13 @@
 "matched": "321 W LOGAN ST, CELINA, OH, 45822",
 "type": "Exact",
 "when": "2026-11-16"
+},
+"321-323 Hoover Dr. Port Clinton OH 43452": {
+"county": "39123",
+"match": "Match",
+"matched": "323 HOOVER DR, PORT CLINTON, OH, 43452",
+"type": "Non_Exact",
+"when": "2026-12-19"
 },
 "3210 Jefferson Ave Cincinnati OH 45220": {
 "county": "39061",
@@ -8088,6 +8139,13 @@
 "type": "Exact",
 "when": "2026-11-16"
 },
+"429 EASTERN AVE leesburg OH 45135": {
+"county": "39071",
+"match": "Match",
+"matched": "429 EASTERN AVE, LEESBURG, OH, 45135",
+"type": "Exact",
+"when": "2026-12-19"
+},
 "429 eastern ave leesburgh OH 45135": {
 "county": "39071",
 "match": "Match",
@@ -8245,6 +8303,13 @@
 "matched": "4440 QUICK RD, PENINSULA, OH, 44264",
 "type": "Exact",
 "when": "2026-11-16"
+},
+"4440 Warrensville Center Road Warrensville Heights OH 44128": {
+"county": "39035",
+"match": "Match",
+"matched": "4440 WARRENSVILLE CENTER RD, WARRENSVILLE HEIGHTS, OH, 44128",
+"type": "Exact",
+"when": "2026-12-19"
 },
 "450 Summit St NW Warren OH 44485": {
 "county": "39155",
@@ -11203,6 +11268,13 @@
 "type": "Exact",
 "when": "2026-11-16"
 },
+"848 PLUM RUN RD PEEBLES OH 45660": {
+"county": "39001",
+"match": "Match",
+"matched": "848 PLUM RUN RD, PEEBLES, OH, 45660",
+"type": "Exact",
+"when": "2026-12-19"
+},
 "8492 Hicksville Edgerton Rd Hicksville OH 43526": {
 "county": "39039",
 "match": "Match",
@@ -11524,6 +11596,13 @@
 "matched": "927 5TH ST NW, CANTON, OH, 44703",
 "type": "Non_Exact",
 "when": "2026-11-26"
+},
+"927 Wales Road Northeast Massillon OH 44646": {
+"county": "39151",
+"match": "Match",
+"matched": "927 WALES RD NE, MASSILLON, OH, 44646",
+"type": "Exact",
+"when": "2026-12-19"
 },
 "9280 Bruce Dr Franklin OH 45005": {
 "county": "39165",
