@@ -4186,6 +4186,13 @@
 "type": "Exact",
 "when": "2026-11-16"
 },
+"2050 Old Springfield Rd Vandalia OH 45377": {
+"county": "39113",
+"match": "Match",
+"matched": "2050 OLD SPRINGFIELD RD, VANDALIA, OH, 45377",
+"type": "Exact",
+"when": "2026-12-22"
+},
 "2051 W 18th St Cleveland OH 44113": {
 "county": "39035",
 "match": "Match",
@@ -4364,6 +4371,13 @@
 "matched": "21012 HILLIARD BLVD, ROCKY RIVER, OH, 44116",
 "type": "Exact",
 "when": "2026-11-16"
+},
+"2110 Old Springfield Rd Vandalia OH 45377": {
+"county": "39113",
+"match": "Match",
+"matched": "2110 OLD SPRINGFIELD RD, VANDALIA, OH, 45377",
+"type": "Exact",
+"when": "2026-12-22"
 },
 "2115 Presidential Parkway Twinsburg OH 44087": {
 "county": "39153",
@@ -4648,6 +4662,13 @@
 "type": "Exact",
 "when": "2026-11-16"
 },
+"2212 Old Springfield Rd. Vandalia OH 45377": {
+"county": "39113",
+"match": "Match",
+"matched": "2212 OLD SPRINGFIELD RD, VANDALIA, OH, 45377",
+"type": "Exact",
+"when": "2026-12-22"
+},
 "2212--2230 Superior Ave Cleveland OH 44122": {
 "alt": {
 "county": "39035",
@@ -4792,6 +4813,13 @@
 "matched": "2260 OLD SPRINGFIELD RD, VANDALIA, OH, 45377",
 "type": "Non_Exact",
 "when": "2026-12-11"
+},
+"2260 Old Springfield Rd. Vandalia OH 45377": {
+"county": "39113",
+"match": "Match",
+"matched": "2260 OLD SPRINGFIELD RD, VANDALIA, OH, 45377",
+"type": "Exact",
+"when": "2026-12-22"
 },
 "2268 Schoedinger Avenue Cincinnati OH 45214": {
 "county": "39061",
@@ -4962,6 +4990,13 @@
 "matched": "2323 13TH ST NE, CANTON, OH, 44705",
 "type": "Exact",
 "when": "2026-11-16"
+},
+"2323 Lakeside Avenue Cleveland OH 44114": {
+"county": "39035",
+"match": "Match",
+"matched": "2323 LAKESIDE AVE E, CLEVELAND, OH, 44114",
+"type": "Non_Exact",
+"when": "2026-12-22"
 },
 "2334 Weaver St Dayton OH 45417": {
 "county": "39113",
@@ -5261,12 +5296,12 @@
 },
 "2464 C Street WPAFB OH 45433": {
 "alt": null,
-"alt_when": "2026-12-08",
+"alt_when": "2026-12-22",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-12-08"
+"when": "2026-12-22"
 },
 "2470 Miramar Blvd University Hts OH 44118": {
 "county": "39035",
@@ -5351,6 +5386,13 @@
 "matched": "25000 MILES RD, BEDFORD HEIGHTS, OH, 44146",
 "type": "Exact",
 "when": "2026-11-16"
+},
+"2501 Glenwood Ave Youngstown OH 44511": {
+"county": "39099",
+"match": "Match",
+"matched": "2501 GLENWOOD AVE, YOUNGSTOWN, OH, 44511",
+"type": "Exact",
+"when": "2026-12-22"
 },
 "2504 Glenwood Avenue Youngstown OH 44511": {
 "county": "39099",
@@ -7781,6 +7823,13 @@
 "type": "",
 "when": "2026-12-14"
 },
+"403 jacquete street bridgeport OH 43912": {
+"county": "39013",
+"match": "Match",
+"matched": "403 JACQUETTE ST, BRIDGEPORT, OH, 43912",
+"type": "Non_Exact",
+"when": "2026-12-22"
+},
 "4041 Northfield Road Highland Hills OH 44122": {
 "county": "39035",
 "match": "Match",
@@ -9120,12 +9169,19 @@
 },
 "52174 Twp. Rd. 964 Powhatan Point OH 43942": {
 "alt": null,
-"alt_when": "2026-12-08",
+"alt_when": "2026-12-22",
 "county": "",
 "match": "Tie",
 "matched": "",
 "type": "",
-"when": "2026-12-08"
+"when": "2026-12-22"
+},
+"5221 Madison Rd Cincinnati OH 45227": {
+"county": "39061",
+"match": "Match",
+"matched": "5221 MADISON RD, CINCINNATI, OH, 45227",
+"type": "Exact",
+"when": "2026-12-22"
 },
 "5222 Ridge Rd. Parma OH 44129": {
 "county": "39035",
@@ -9133,6 +9189,20 @@
 "matched": "5222 RIDGE RD, PARMA, OH, 44129",
 "type": "Exact",
 "when": "2026-12-01"
+},
+"5225 Madison Rd Cincinnati OH 45227": {
+"county": "39061",
+"match": "Match",
+"matched": "5225 MADISON RD, CINCINNATI, OH, 45227",
+"type": "Exact",
+"when": "2026-12-22"
+},
+"5229 Madison Rd Cincinnati OH 45227": {
+"county": "39061",
+"match": "Match",
+"matched": "5229 MADISON RD, CINCINNATI, OH, 45227",
+"type": "Exact",
+"when": "2026-12-22"
 },
 "523 Stimmel Rd. Columbus OH 43223": {
 "county": "39049",
@@ -10817,6 +10887,13 @@
 "type": "Exact",
 "when": "2026-11-16"
 },
+"7614 KENILWORTH AVE PARMA OH 44129": {
+"county": "39035",
+"match": "Match",
+"matched": "7614 KENILWORTH AVE, PARMA, OH, 44129",
+"type": "Exact",
+"when": "2026-12-22"
+},
 "7650 Lakeview dr. Nashport OH 43830": {
 "county": "39119",
 "match": "Match",
@@ -10947,12 +11024,12 @@
 },
 "800 Dupont Rd Circleville OH 43113": {
 "alt": null,
-"alt_when": "2026-12-08",
+"alt_when": "2026-12-22",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-12-08"
+"when": "2026-12-22"
 },
 "800 Huron Dayton OH 45402": {
 "county": "39113",
@@ -10960,6 +11037,13 @@
 "matched": "800 HURON AVE, DAYTON, OH, 45402",
 "type": "Non_Exact",
 "when": "2026-11-16"
+},
+"8001 Kenwood Road Cincinnati OH 45236": {
+"county": "39061",
+"match": "Match",
+"matched": "8001 KENWOOD RD, CINCINNATI, OH, 45236",
+"type": "Exact",
+"when": "2026-12-22"
 },
 "8009 Eckmansville Road winchester OH 45897": {
 "county": "39001",
@@ -12281,6 +12365,15 @@
 "matched": "726 WINNERLINE RD, EATON, OH, 45320",
 "type": "Non_Exact",
 "when": "2026-12-18"
+},
+"Schaaf Road bridge over state route 17 Brooklyn Heights OH 44131": {
+"alt": null,
+"alt_when": "2026-12-22",
+"county": "",
+"match": "No_Match",
+"matched": "",
+"type": "",
+"when": "2026-12-22"
 },
 "See attached building list Columbus OH 43210": {
 "alt": null,
