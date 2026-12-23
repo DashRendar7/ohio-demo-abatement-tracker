@@ -826,6 +826,13 @@
 "type": "Exact",
 "when": "2026-12-09"
 },
+"110 Central Plaza South Canton OH 44702": {
+"county": "39151",
+"match": "Match",
+"matched": "110 CENTRAL PLZ S, CANTON, OH, 44702",
+"type": "Exact",
+"when": "2026-12-23"
+},
 "110 Central Plaze South Canton OH 44702": {
 "county": "39151",
 "match": "Match",
@@ -862,6 +869,13 @@
 "matched": "11000 CEDAR AVE, CLEVELAND, OH, 44106",
 "type": "Exact",
 "when": "2026-11-25"
+},
+"1105 DeCliff LaRue OH 43332": {
+"county": "39101",
+"match": "Match",
+"matched": "1105 DECLIFF RD N, LA RUE, OH, 43332",
+"type": "Non_Exact",
+"when": "2026-12-23"
 },
 "111 White Pond Drive Akron OH 44313": {
 "county": "39153",
@@ -1497,6 +1511,13 @@
 "type": "Exact",
 "when": "2026-11-16"
 },
+"121-123 E. Crawford St. Van Wert OH 45891": {
+"county": "39161",
+"match": "Match",
+"matched": "123 E CRAWFORD ST, VAN WERT, OH, 45891",
+"type": "Non_Exact",
+"when": "2026-12-23"
+},
 "1210 E 79th St Cleveland OH 44103": {
 "county": "39035",
 "match": "Match",
@@ -1518,6 +1539,13 @@
 "type": "Exact",
 "when": "2026-12-02"
 },
+"12138 Devils Hole Rd Bowling Green OH 43402": {
+"county": "39173",
+"match": "Match",
+"matched": "12138 DEVILS HOLE RD, BOWLING GREEN, OH, 43402",
+"type": "Exact",
+"when": "2026-12-23"
+},
 "12138 Jug St. Johnstown OH 43031": {
 "alt": null,
 "alt_when": "2026-12-14",
@@ -1526,6 +1554,13 @@
 "matched": "",
 "type": "",
 "when": "2026-12-14"
+},
+"12170 Devils Hole RD Bowling Green OH 43402": {
+"county": "39173",
+"match": "Match",
+"matched": "12170 DEVILS HOLE RD, BOWLING GREEN, OH, 43402",
+"type": "Exact",
+"when": "2026-12-23"
 },
 "12170 Jug St. Johnstown OH 43031": {
 "alt": null,
@@ -2251,6 +2286,13 @@
 "type": "Non_Exact",
 "when": "2026-11-16"
 },
+"1375 Hentz Dr Reynoldsburg OH 43068": {
+"county": "39049",
+"match": "Match",
+"matched": "1375 HENTZ DR, REYNOLDSBURG, OH, 43068",
+"type": "Exact",
+"when": "2026-12-23"
+},
 "13800 Terrace Ave East Cleveland OH 44112": {
 "county": "39035",
 "match": "Match",
@@ -2264,6 +2306,13 @@
 "matched": "13823 BEAUMONT AVE, EAST CLEVELAND, OH, 44112",
 "type": "Non_Exact",
 "when": "2026-12-15"
+},
+"1384 Burdette Ave Cincinnati OH 45206": {
+"county": "39061",
+"match": "Match",
+"matched": "1384 BURDETT AVE, CINCINNATI, OH, 45206",
+"type": "Non_Exact",
+"when": "2026-12-23"
 },
 "139 Townsend Street Zanesville OH 43701": {
 "county": "39119",
@@ -2834,6 +2883,13 @@
 "type": "Exact",
 "when": "2026-11-16"
 },
+"156 Westbridge Dr Berea OH 44017": {
+"county": "39035",
+"match": "Match",
+"matched": "156 WESTBRIDGE DR, BEREA, OH, 44017",
+"type": "Exact",
+"when": "2026-12-23"
+},
 "1560 Mistletoe Drive Cleveland OH 44106": {
 "county": "39035",
 "match": "Match",
@@ -3175,6 +3231,13 @@
 "matched": "1683 JUANITA AVE, YOUNGSTOWN, OH, 44504",
 "type": "Exact",
 "when": "2026-12-18"
+},
+"1692 Wakefield Mound Drive Piketon OH 45661": {
+"county": "39131",
+"match": "Match",
+"matched": "1692 WAKEFIELD MOUND RD, PIKETON, OH, 45661",
+"type": "Non_Exact",
+"when": "2026-12-23"
 },
 "17 Indian Creek Rudolph OH 43462": {
 "county": "39173",
@@ -3747,12 +3810,12 @@
 },
 "193 DONNELLY DRIVE MILFORD OH 45150": {
 "alt": null,
-"alt_when": "2026-12-09",
+"alt_when": "2026-12-23",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-12-09"
+"when": "2026-12-23"
 },
 "1947 Harrington Memorial Rd. Mansfield OH 44903": {
 "alt": null,
@@ -3886,6 +3949,13 @@
 "type": "Exact",
 "when": "2026-11-16"
 },
+"20 Marco Lane Dayton OH 45458": {
+"county": "39113",
+"match": "Match",
+"matched": "20 MARCO LN, DAYTON, OH, 45458",
+"type": "Exact",
+"when": "2026-12-23"
+},
 "200 East Loop Granville OH 43023": {
 "county": "39089",
 "match": "Match",
@@ -3945,6 +4015,13 @@
 "matched": "200 E LORAIN ST, OBERLIN, OH, 44074",
 "type": "Non_Exact",
 "when": "2026-11-16"
+},
+"200 Yacht Club Drive Rocky River OH 47189": {
+"county": "39035",
+"match": "Match",
+"matched": "200 YACHT CLUB DR, ROCKY RIVER, OH, 44116",
+"type": "Non_Exact",
+"when": "2026-12-23"
 },
 "2000 Beersford Avenue East Cleveland OH 44112": {
 "county": "39035",
@@ -4022,6 +4099,13 @@
 "matched": "2021 W STATE ST, ALLIANCE, OH, 44601",
 "type": "Exact",
 "when": "2026-11-16"
+},
+"20217 Mercer Rd Bowling Green OH 43402": {
+"county": "39173",
+"match": "Match",
+"matched": "20217 MERCER RD, BOWLING GREEN, OH, 43402",
+"type": "Exact",
+"when": "2026-12-23"
 },
 "20220 Center Ridge Rd. Rocky River OH 44116": {
 "county": "39035",
@@ -4120,6 +4204,13 @@
 "matched": "20370 CENTER RIDGE RD, ROCKY RIVER, OH, 44116",
 "type": "Exact",
 "when": "2026-11-16"
+},
+"20381 Mercer Rd Bowling Green OH 43402": {
+"county": "39173",
+"match": "Match",
+"matched": "20381 MERCER RD, BOWLING GREEN, OH, 43402",
+"type": "Exact",
+"when": "2026-12-23"
 },
 "204 Arlington Ave SW Canton OH 44706": {
 "county": "39151",
@@ -4333,6 +4424,13 @@
 "type": "Exact",
 "when": "2026-11-16"
 },
+"210 S Main New Bloomington OH 43341": {
+"county": "39101",
+"match": "Match",
+"matched": "210 MAIN ST, NEW BLOOMINGTON, OH, 43341",
+"type": "Non_Exact",
+"when": "2026-12-23"
+},
 "2100 Hard Road Columbus OH 43235": {
 "county": "39049",
 "match": "Match",
@@ -4513,6 +4611,27 @@
 "matched": "215 MAIN ST, PLEASANT CITY, OH, 43772",
 "type": "Exact",
 "when": "2026-11-16"
+},
+"21576 N. Dixie Highway Bowling Green OH 43402": {
+"county": "39173",
+"match": "Match",
+"matched": "21576 N DIXIE HWY, BOWLING GREEN, OH, 43402",
+"type": "Exact",
+"when": "2026-12-23"
+},
+"21588 N. Dixie Highway Bowling green OH 43402": {
+"county": "39173",
+"match": "Match",
+"matched": "21588 N DIXIE HWY, BOWLING GREEN, OH, 43402",
+"type": "Exact",
+"when": "2026-12-23"
+},
+"21588 North Dixie Highway Bowling Green OH 43402": {
+"county": "39173",
+"match": "Match",
+"matched": "21588 N DIXIE HWY, BOWLING GREEN, OH, 43402",
+"type": "Exact",
+"when": "2026-12-23"
 },
 "216 Flanders Ave Lima OH 45801": {
 "county": "39003",
@@ -5387,6 +5506,13 @@
 "type": "Exact",
 "when": "2026-11-16"
 },
+"2501 East Branch Road Malta OH 43758": {
+"county": "39115",
+"match": "Match",
+"matched": "2501 SE BRANCH RD SW, MALTA, OH, 43758",
+"type": "Non_Exact",
+"when": "2026-12-23"
+},
 "2501 Glenwood Ave Youngstown OH 44511": {
 "county": "39099",
 "match": "Match",
@@ -5421,6 +5547,13 @@
 "matched": "2520 S 3RD ST, IRONTON, OH, 45638",
 "type": "Exact",
 "when": "2026-11-20"
+},
+"2520 Stratford Road Cleveland Heights OH 44118": {
+"county": "39035",
+"match": "Match",
+"matched": "2520 STRATFORD RD, CLEVELAND HEIGHTS, OH, 44118",
+"type": "Exact",
+"when": "2026-12-23"
 },
 "2525 Wayne Madison Road Trenton OH 45067": {
 "county": "39017",
@@ -5906,6 +6039,13 @@
 "matched": "281 DICKEY AVE NW, WARREN, OH, 44485",
 "type": "Exact",
 "when": "2026-11-16"
+},
+"281 Myers Ave Mansfield OH 44902": {
+"county": "39139",
+"match": "Match",
+"matched": "281 MYERS AVE, MANSFIELD, OH, 44902",
+"type": "Exact",
+"when": "2026-12-23"
 },
 "2810 Clover Valley Rd. Johnstown OH 43031": {
 "county": "39089",
@@ -7346,6 +7486,13 @@
 "type": "Non_Exact",
 "when": "2026-11-16"
 },
+"3600 Dawson Ave Cincinnati OH 45223": {
+"county": "39061",
+"match": "Match",
+"matched": "3600 DAWSON AVE, CINCINNATI, OH, 45223",
+"type": "Exact",
+"when": "2026-12-23"
+},
 "3602 N County Line Rd Geneva OH 44057": {
 "county": "39007",
 "match": "Match",
@@ -8060,12 +8207,12 @@
 },
 "4172 Duvall Road Ashville OH 43103": {
 "alt": null,
-"alt_when": "2026-12-09",
+"alt_when": "2026-12-23",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-12-09"
+"when": "2026-12-23"
 },
 "4180 Watson Way Dayton OH 45433": {
 "alt": null,
@@ -8678,6 +8825,13 @@
 "type": "Exact",
 "when": "2026-11-24"
 },
+"479 Wayne St Mansfield OH 44902": {
+"county": "39139",
+"match": "Match",
+"matched": "479 WAYNE ST, MANSFIELD, OH, 44902",
+"type": "Exact",
+"when": "2026-12-23"
+},
 "48 Douglas Avenue Mansfield OH 44902": {
 "county": "39139",
 "match": "Match",
@@ -8920,6 +9074,13 @@
 "matched": "",
 "type": "",
 "when": "2026-12-14"
+},
+"503 Woodland Ave Mansfield OH 44903": {
+"county": "39139",
+"match": "Match",
+"matched": "503 WOODLAND AVE, MANSFIELD, OH, 44903",
+"type": "Exact",
+"when": "2026-12-23"
 },
 "5037 ROWLAND RD TOLEDO OH 43613": {
 "county": "39095",
@@ -9575,12 +9736,12 @@
 },
 "5582 State Route 61 Shelby OH 44875": {
 "alt": null,
-"alt_when": "2026-12-09",
+"alt_when": "2026-12-23",
 "county": "",
 "match": "Tie",
 "matched": "",
 "type": "",
-"when": "2026-12-09"
+"when": "2026-12-23"
 },
 "5599 Lafayette Ave. Maple Heights OH 44137": {
 "county": "39035",
@@ -9954,6 +10115,13 @@
 "type": "Exact",
 "when": "2026-12-01"
 },
+"608 Hart St Dayton OH 45404": {
+"county": "39113",
+"match": "Match",
+"matched": "608 HART ST, DAYTON, OH, 45404",
+"type": "Exact",
+"when": "2026-12-23"
+},
 "61 Lake St Akron OH 44301": {
 "county": "39153",
 "match": "Match",
@@ -10032,6 +10200,13 @@
 "matched": "616 WALTON AVE, DAYTON, OH, 45417",
 "type": "Non_Exact",
 "when": "2026-11-16"
+},
+"6176 Ridge Road Wadsworth OH 44281": {
+"county": "39103",
+"match": "Match",
+"matched": "6176 RIDGE RD, WADSWORTH, OH, 44281",
+"type": "Exact",
+"when": "2026-12-23"
 },
 "618 Broadway Ave. Bedford OH 44146": {
 "county": "39035",
@@ -10374,6 +10549,13 @@
 "matched": "6603 HOSMER AVE, CLEVELAND, OH, 44105",
 "type": "Exact",
 "when": "2026-11-16"
+},
+"6619 Clark Avenue Cleveland OH 44102": {
+"county": "39035",
+"match": "Match",
+"matched": "6619 CLARK AVE, CLEVELAND, OH, 44102",
+"type": "Exact",
+"when": "2026-12-23"
 },
 "664 Tibbetts Ave. Springfield OH 45505": {
 "county": "39023",
@@ -11315,6 +11497,13 @@
 "type": "",
 "when": "2026-12-14"
 },
+"838 Danwood Rd Mansfield OH 44907": {
+"county": "39139",
+"match": "Match",
+"matched": "838 DANWOOD RD, MANSFIELD, OH, 44907",
+"type": "Exact",
+"when": "2026-12-23"
+},
 "838 Lisbon St. East Liverpool OH 43920": {
 "alt": null,
 "alt_when": "2026-12-14",
@@ -12048,12 +12237,12 @@
 },
 "Coordinates; 41.172197, -81.312827 Ravenna OH 44266": {
 "alt": null,
-"alt_when": "2026-12-09",
+"alt_when": "2026-12-23",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-12-09"
+"when": "2026-12-23"
 },
 "E 1st Street Roseville OH 43777": {
 "alt": null,

@@ -1,17 +1,17 @@
 {
  "basis": {
-  "Census address match": 1271,
+  "Census address match": 1291,
   "County not confirmed": 14,
   "Likely county": 80,
   "ODOT county code": 8,
   "ZIP in one county": 116
  },
- "built": "2026-12-22T23:21:41+00:00",
- "confirmed": 1395,
- "epa_as_of": "12/21/2026 9:00:01 PM",
- "epa_posted": "Tue, 22 Dec 2026 14:08:23 GMT",
- "epa_rows": 73691,
- "epa_sha256": "a6730cc339aa18bedf15fea3a45463241244fb28a8264190e2eb61c1c782588b",
+ "built": "2026-12-23T06:18:40+00:00",
+ "confirmed": 1415,
+ "epa_as_of": "12/22/2026 9:00:07 PM",
+ "epa_posted": "Wed, 23 Dec 2026 06:08:22 GMT",
+ "epa_rows": 73721,
+ "epa_sha256": "5a233876d64256410049b542991e2403c7ec21d78e933d20ff3428558cd062a6",
  "likely": 80,
  "local_counties": {
   "1015": [
@@ -175,34 +175,34 @@
  },
  "locals": {
   "1015": {
-   "abate_underway": 50,
+   "abate_underway": 51,
    "abate_upcoming": 7,
-   "demo_underway": 26,
-   "demo_upcoming": 6,
+   "demo_underway": 27,
+   "demo_upcoming": 5,
    "likely": 3,
    "maybe": 3,
    "not_confirmed": 3,
-   "sites": 80
+   "sites": 81
   },
   "1216": {
    "abate_underway": 6,
-   "abate_upcoming": 3,
+   "abate_upcoming": 5,
    "demo_underway": 21,
-   "demo_upcoming": 4,
+   "demo_upcoming": 8,
    "likely": 6,
    "maybe": 4,
    "not_confirmed": 6,
-   "sites": 31
+   "sites": 35
   },
   "125": {
    "abate_underway": 6,
    "abate_upcoming": 2,
-   "demo_underway": 26,
+   "demo_underway": 25,
    "demo_upcoming": 2,
    "likely": 0,
    "maybe": 3,
    "not_confirmed": 0,
-   "sites": 35
+   "sites": 34
   },
   "134": {
    "abate_underway": 3,
@@ -215,60 +215,60 @@
    "sites": 14
   },
   "1410": {
-   "abate_underway": 34,
+   "abate_underway": 35,
    "abate_upcoming": 8,
-   "demo_underway": 61,
-   "demo_upcoming": 16,
+   "demo_underway": 62,
+   "demo_upcoming": 17,
    "likely": 2,
    "maybe": 3,
    "not_confirmed": 3,
-   "sites": 98
+   "sites": 100
   },
   "245": {
-   "abate_underway": 5,
+   "abate_underway": 4,
    "abate_upcoming": 1,
    "demo_underway": 9,
    "demo_upcoming": 4,
    "likely": 0,
    "maybe": 0,
    "not_confirmed": 0,
-   "sites": 15
+   "sites": 14
   },
   "265": {
-   "abate_underway": 41,
-   "abate_upcoming": 18,
+   "abate_underway": 40,
+   "abate_upcoming": 20,
    "demo_underway": 64,
    "demo_upcoming": 13,
    "likely": 10,
    "maybe": 5,
    "not_confirmed": 10,
-   "sites": 124
+   "sites": 125
   },
   "310": {
-   "abate_underway": 201,
-   "abate_upcoming": 38,
-   "demo_underway": 164,
-   "demo_upcoming": 37,
+   "abate_underway": 204,
+   "abate_upcoming": 40,
+   "demo_underway": 165,
+   "demo_upcoming": 38,
    "likely": 0,
    "maybe": 1,
    "not_confirmed": 0,
-   "sites": 393
+   "sites": 398
   },
   "329": {
    "abate_underway": 10,
-   "abate_upcoming": 3,
+   "abate_upcoming": 4,
    "demo_underway": 34,
-   "demo_upcoming": 3,
+   "demo_upcoming": 4,
    "likely": 11,
    "maybe": 3,
    "not_confirmed": 11,
-   "sites": 47
+   "sites": 48
   },
   "423": {
    "abate_underway": 65,
    "abate_upcoming": 8,
-   "demo_underway": 112,
-   "demo_upcoming": 10,
+   "demo_underway": 111,
+   "demo_upcoming": 11,
    "likely": 17,
    "maybe": 2,
    "not_confirmed": 20,
@@ -285,14 +285,14 @@
    "sites": 17
   },
   "500": {
-   "abate_underway": 23,
-   "abate_upcoming": 7,
-   "demo_underway": 36,
-   "demo_upcoming": 11,
+   "abate_underway": 21,
+   "abate_upcoming": 8,
+   "demo_underway": 38,
+   "demo_upcoming": 15,
    "likely": 4,
    "maybe": 1,
    "not_confirmed": 4,
-   "sites": 69
+   "sites": 76
   },
   "530": {
    "abate_underway": 8,
@@ -315,24 +315,24 @@
    "sites": 26
   },
   "574": {
-   "abate_underway": 8,
+   "abate_underway": 6,
    "abate_upcoming": 2,
-   "demo_underway": 10,
-   "demo_upcoming": 6,
+   "demo_underway": 9,
+   "demo_upcoming": 8,
    "likely": 3,
    "maybe": 13,
    "not_confirmed": 3,
-   "sites": 21
+   "sites": 20
   },
   "639": {
-   "abate_underway": 4,
+   "abate_underway": 5,
    "abate_upcoming": 2,
    "demo_underway": 5,
    "demo_upcoming": 1,
    "likely": 0,
    "maybe": 1,
    "not_confirmed": 0,
-   "sites": 12
+   "sites": 13
   },
   "758": {
    "abate_underway": 21,
@@ -358,48 +358,48 @@
    "abate_underway": 12,
    "abate_upcoming": 1,
    "demo_underway": 39,
-   "demo_upcoming": 3,
+   "demo_upcoming": 4,
    "likely": 5,
    "maybe": 2,
    "not_confirmed": 7,
-   "sites": 52
+   "sites": 53
   },
   "860": {
-   "abate_underway": 201,
-   "abate_upcoming": 38,
-   "demo_underway": 164,
-   "demo_upcoming": 37,
+   "abate_underway": 204,
+   "abate_upcoming": 40,
+   "demo_underway": 165,
+   "demo_upcoming": 38,
    "likely": 0,
    "maybe": 1,
    "not_confirmed": 0,
-   "sites": 393
+   "sites": 398
   },
   "894": {
-   "abate_underway": 50,
+   "abate_underway": 51,
    "abate_upcoming": 25,
    "demo_underway": 32,
    "demo_upcoming": 10,
    "likely": 10,
    "maybe": 1,
    "not_confirmed": 10,
-   "sites": 110
+   "sites": 111
   },
   "935": {
-   "abate_underway": 6,
+   "abate_underway": 5,
    "abate_upcoming": 1,
-   "demo_underway": 47,
+   "demo_underway": 46,
    "demo_upcoming": 0,
    "likely": 1,
    "maybe": 2,
    "not_confirmed": 1,
-   "sites": 50
+   "sites": 49
   }
  },
  "no_details": 2,
  "not_confirmed": 94,
  "not_confirmed_no_local": 8,
- "notifications": 1044,
+ "notifications": 1055,
  "review": 99,
- "sites": 1489,
- "today": "2026-12-22"
+ "sites": 1509,
+ "today": "2026-12-23"
 }
