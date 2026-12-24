@@ -672,6 +672,13 @@
 "type": "Exact",
 "when": "2026-12-01"
 },
+"106 Water St. Marblehead OH 43440": {
+"county": "39123",
+"match": "Match",
+"matched": "106 WATER ST, MARBLEHEAD, OH, 43440",
+"type": "Exact",
+"when": "2026-12-24"
+},
 "106 church st stryker OH 43557": {
 "county": "39171",
 "match": "Match",
@@ -2797,6 +2804,13 @@
 "type": "Non_Exact",
 "when": "2026-11-19"
 },
+"1520 Madison Road Cincinnai OH 45206": {
+"county": "39061",
+"match": "Match",
+"matched": "1520 MADISON RD, CINCINNATI, OH, 45206",
+"type": "Non_Exact",
+"when": "2026-12-24"
+},
 "1520 Pontiac Ave Fremont OH 43420": {
 "county": "39143",
 "match": "Match",
@@ -3577,6 +3591,13 @@
 "matched": "18101 LORAIN AVE, CLEVELAND, OH, 44111",
 "type": "Exact",
 "when": "2026-11-16"
+},
+"1812 Cleveland Road Wooster OH 44691": {
+"county": "39169",
+"match": "Match",
+"matched": "1812 CLEVELAND RD, WOOSTER, OH, 44691",
+"type": "Exact",
+"when": "2026-12-24"
 },
 "18164 Kraft Mill Rd Fredericktown OH 43019": {
 "county": "39083",
@@ -5413,6 +5434,13 @@
 "type": "Exact",
 "when": "2026-11-16"
 },
+"246 South Conover Street Dayton OH 45402": {
+"county": "39113",
+"match": "Match",
+"matched": "246 S CONOVER ST, DAYTON, OH, 45402",
+"type": "Exact",
+"when": "2026-12-24"
+},
 "2464 C Street WPAFB OH 45433": {
 "alt": null,
 "alt_when": "2026-12-22",
@@ -5540,6 +5568,13 @@
 "matched": "2511 E 46TH ST, CLEVELAND, OH, 44104",
 "type": "Exact",
 "when": "2026-11-16"
+},
+"2515 Medina Rd Medina OH 44426": {
+"county": "39103",
+"match": "Match",
+"matched": "2515 MEDINA RD, MEDINA, OH, 44256",
+"type": "Non_Exact",
+"when": "2026-12-24"
 },
 "2520 S 3rd Street Ironton OH 45638": {
 "county": "39087",
@@ -5671,6 +5706,13 @@
 "matched": "262 WILMER AVE, CINCINNATI, OH, 45226",
 "type": "Exact",
 "when": "2026-11-25"
+},
+"263 W. Second Street Seaman OH 45679": {
+"county": "39001",
+"match": "Match",
+"matched": "263 W 2ND ST, SEAMAN, OH, 45679",
+"type": "Exact",
+"when": "2026-12-24"
 },
 "2630 Linden Ave. Zanesville OH 43701": {
 "county": "39119",
@@ -5820,12 +5862,12 @@
 },
 "2700 Miamisburg Centerville Road Dayton OH 45459": {
 "alt": null,
-"alt_when": "2026-12-10",
+"alt_when": "2026-12-24",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-12-10"
+"when": "2026-12-24"
 },
 "2701 Lake Ave. Ashtabula OH 44004": {
 "county": "39007",
@@ -6633,6 +6675,13 @@
 "type": "Exact",
 "when": "2026-11-16"
 },
+"306 Liberty St Painesville OH 44077": {
+"county": "39085",
+"match": "Match",
+"matched": "306 LIBERTY ST, PAINESVILLE, OH, 44077",
+"type": "Exact",
+"when": "2026-12-24"
+},
 "3060 Eggers Avenue Cleveland OH 44105": {
 "county": "39035",
 "match": "Match",
@@ -6674,6 +6723,13 @@
 "matched": "31 S WALNUT ST, MANSFIELD, OH, 44902",
 "type": "Exact",
 "when": "2026-12-19"
+},
+"31 W. Water St. Versailles OH 45380": {
+"county": "39037",
+"match": "Match",
+"matched": "31 W WATER ST, VERSAILLES, OH, 45380",
+"type": "Exact",
+"when": "2026-12-24"
 },
 "31-33 Peete St Cincinnati OH 45202": {
 "county": "39061",
@@ -7365,6 +7421,13 @@
 "type": "Exact",
 "when": "2026-11-16"
 },
+"346 Luck Ave. Zanesville OH 43701": {
+"county": "39119",
+"match": "Match",
+"matched": "346 LUCK AVE, ZANESVILLE, OH, 43701",
+"type": "Exact",
+"when": "2026-12-24"
+},
 "3464 Central Parkway Cincinnati OH 45233": {
 "county": "39061",
 "match": "Match",
@@ -7744,6 +7807,13 @@
 "type": "Exact",
 "when": "2026-11-26"
 },
+"3848 stanton ave new boston OH 45662": {
+"county": "39145",
+"match": "Match",
+"matched": "3848 STANTON AVE, NEW BOSTON, OH, 45662",
+"type": "Exact",
+"when": "2026-12-24"
+},
 "3849 30th ST.NE CANTON OH 44705": {
 "county": "39151",
 "match": "Match",
@@ -8057,6 +8127,22 @@
 "matched": "",
 "type": "",
 "when": "2026-12-12"
+},
+"41 RILEY STREET CELINA OH 45822": {
+"alt": null,
+"alt_when": "2026-12-24",
+"county": "",
+"match": "No_Match",
+"matched": "",
+"type": "",
+"when": "2026-12-24"
+},
+"41 W. Water St. Versailles OH 45380": {
+"county": "39037",
+"match": "Match",
+"matched": "41 W WATER ST, VERSAILLES, OH, 45380",
+"type": "Exact",
+"when": "2026-12-24"
 },
 "410 Canton St Youngstown OH 44502": {
 "county": "39099",
@@ -10093,6 +10179,13 @@
 "matched": "6036 LEXINGTON SALEM RD, WEST ALEXANDRIA, OH, 45381",
 "type": "Exact",
 "when": "2026-11-16"
+},
+"604 N. WALNUT STREET CELINA OH 45822": {
+"county": "39107",
+"match": "Match",
+"matched": "604 N WALNUT ST, CELINA, OH, 45822",
+"type": "Exact",
+"when": "2026-12-24"
 },
 "6041 Hill Avenue Toledo OH 43615": {
 "county": "39095",
