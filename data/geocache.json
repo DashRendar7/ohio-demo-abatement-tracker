@@ -1035,12 +1035,12 @@
 },
 "1125 risman dr kent OH 44242": {
 "alt": null,
-"alt_when": "2026-12-16",
+"alt_when": "2026-12-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-12-16"
+"when": "2026-12-30"
 },
 "113 South Ardmore Avenue Dayton OH 45417": {
 "county": "39113",
@@ -1295,12 +1295,12 @@
 },
 "117 Wilson Ave. Bellville OH 44813": {
 "alt": null,
-"alt_when": "2026-12-16",
+"alt_when": "2026-12-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-12-16"
+"when": "2026-12-30"
 },
 "117 w. Main st Junction city OH 43748": {
 "county": "39127",
@@ -2753,6 +2753,13 @@
 "type": "Non_Exact",
 "when": "2026-11-19"
 },
+"1501 N. Marginal Road Cleveland OH 44114": {
+"county": "39035",
+"match": "Match",
+"matched": "1501 N MARGINAL RD, CLEVELAND, OH, 44114",
+"type": "Exact",
+"when": "2026-12-30"
+},
 "1504 Milan Rd. Sandusky OH 44870": {
 "county": "39043",
 "match": "Match",
@@ -3279,6 +3286,13 @@
 "type": "Non_Exact",
 "when": "2026-12-23"
 },
+"1699-1701 PARSONS AVE. COLUMBUS OH 43207": {
+"county": "39049",
+"match": "Match",
+"matched": "1701 PARSONS AVE, COLUMBUS, OH, 43207",
+"type": "Non_Exact",
+"when": "2026-12-30"
+},
 "17 Indian Creek Rudolph OH 43462": {
 "county": "39173",
 "match": "Match",
@@ -3299,6 +3313,13 @@
 "matched": "1705 OGDEN AVE NW, WARREN, OH, 44483",
 "type": "Non_Exact",
 "when": "2026-11-16"
+},
+"1705 PARSONS AVE. COLUMBUS OH 43207": {
+"county": "39049",
+"match": "Match",
+"matched": "1705 PARSONS AVE, COLUMBUS, OH, 43207",
+"type": "Exact",
+"when": "2026-12-30"
 },
 "1716 Spielbusch Avenue Toledo OH 43604": {
 "county": "39095",
@@ -3785,6 +3806,15 @@
 "matched": "190 OVAL DR N, COLUMBUS, OH, 43210",
 "type": "Non_Exact",
 "when": "2026-11-16"
+},
+"1900 Fort Amanda Rd. Lima OH 45804": {
+"alt": null,
+"alt_when": "2026-12-30",
+"county": "",
+"match": "No_Match",
+"matched": "",
+"type": "",
+"when": "2026-12-30"
 },
 "1900 Ft. Amanda Rd. Lima OH 45804": {
 "alt": null,
@@ -4422,6 +4452,13 @@
 "type": "Exact",
 "when": "2026-11-16"
 },
+"208 Hall St. Orrville OH 44667": {
+"county": "39169",
+"match": "Match",
+"matched": "208 HALL ST, ORRVILLE, OH, 44667",
+"type": "Exact",
+"when": "2026-12-30"
+},
 "2080 County Rd 23 Burgoon OH 43407": {
 "county": "39143",
 "match": "Match",
@@ -4768,12 +4805,12 @@
 },
 "2175 Pearl Rd. Medina OH 47565": {
 "alt": null,
-"alt_when": "2026-12-16",
+"alt_when": "2026-12-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-12-16"
+"when": "2026-12-30"
 },
 "218 Cleveland Ave SW Canton OH 44702": {
 "county": "39151",
@@ -4940,12 +4977,12 @@
 },
 "2229 Buck Street (aka 2229 Spring Grove) Cincinnati OH 45214": {
 "alt": null,
-"alt_when": "2026-12-16",
+"alt_when": "2026-12-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-12-16"
+"when": "2026-12-30"
 },
 "2234 Main Avenue SW Warren OH 44481": {
 "alt": {
@@ -6104,12 +6141,12 @@
 },
 "280 Akron General Avenue Akron OH 44307": {
 "alt": null,
-"alt_when": "2026-12-16",
+"alt_when": "2026-12-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-12-16"
+"when": "2026-12-30"
 },
 "280 N. High Street Columbus OH 43215": {
 "county": "39049",
@@ -7472,6 +7509,13 @@
 "type": "Exact",
 "when": "2026-11-16"
 },
+"3381 Fulton Road Cleveland OH 44109": {
+"county": "39035",
+"match": "Match",
+"matched": "3381 FULTON RD, CLEVELAND, OH, 44109",
+"type": "Exact",
+"when": "2026-12-30"
+},
 "3389 NORTH RIDGE RD PERRY OH 44081": {
 "county": "39085",
 "match": "Match",
@@ -7734,6 +7778,13 @@
 "matched": "3650 GRAFTON RD, BRUNSWICK, OH, 44212",
 "type": "Exact",
 "when": "2026-11-16"
+},
+"3650 Riverside Dr. Upper Arlington OH 43221": {
+"county": "39049",
+"match": "Match",
+"matched": "3650 RIVERSIDE DR, UPPER ARLINGTON, OH, 43221",
+"type": "Exact",
+"when": "2026-12-30"
 },
 "367 Uncapher Ave Marion OH 43302": {
 "county": "39101",
@@ -9027,12 +9078,12 @@
 },
 "4723 Hardin Wapak Rd Sidney OH 45365": {
 "alt": null,
-"alt_when": "2026-12-16",
+"alt_when": "2026-12-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-12-16"
+"when": "2026-12-30"
 },
 "473 W. 12th Ave Columbus OH 43210": {
 "county": "39049",
@@ -9711,12 +9762,12 @@
 },
 "5300 Riverside Drive Cleveland OH 44135": {
 "alt": null,
-"alt_when": "2026-12-14",
+"alt_when": "2026-12-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-12-14"
+"when": "2026-12-30"
 },
 "531 Douglas Warren OH 44483": {
 "alt": null,
@@ -9921,6 +9972,13 @@
 "matched": "551 STREBY ST, CANAL FULTON, OH, 44614",
 "type": "Non_Exact",
 "when": "2026-12-15"
+},
+"5530 Whitmer Dr Toledo OH 43613": {
+"county": "39095",
+"match": "Match",
+"matched": "5530 WHITMER DR, TOLEDO, OH, 43613",
+"type": "Exact",
+"when": "2026-12-30"
 },
 "5530 Whitmer Drive Toledo OH 43613": {
 "county": "39095",
@@ -10372,6 +10430,13 @@
 "matched": "6041 HILL AVE, TOLEDO, OH, 43615",
 "type": "Exact",
 "when": "2026-11-16"
+},
+"6042 Fairway Dr Mason OH 45040": {
+"county": "39165",
+"match": "Match",
+"matched": "6042 FAIRWAY DR, MASON, OH, 45040",
+"type": "Exact",
+"when": "2026-12-30"
 },
 "6060 MINK ST. PATASKALA OH 43062": {
 "county": "39089",
@@ -11488,6 +11553,13 @@
 "type": "Non_Exact",
 "when": "2026-11-16"
 },
+"8 E CHURCH ST MARSHALLVILLE OH 44645": {
+"county": "39169",
+"match": "Match",
+"matched": "8 E CHURCH ST, MARSHALLVILLE, OH, 44645",
+"type": "Exact",
+"when": "2026-12-30"
+},
 "80 East Main Street Montezuma OH 45866": {
 "county": "39107",
 "match": "Match",
@@ -12069,6 +12141,13 @@
 "matched": "9048 PORT UNION RIALTO RD, WEST CHESTER, OH, 45069",
 "type": "Exact",
 "when": "2026-11-16"
+},
+"905 Miami St Akron OH 44311": {
+"county": "39153",
+"match": "Match",
+"matched": "905 MIAMI ST, AKRON, OH, 44311",
+"type": "Exact",
+"when": "2026-12-30"
 },
 "9050 Maple Street Hemlock OH 43730": {
 "county": "39127",
@@ -12927,48 +13006,48 @@
 },
 "See attached list. Columbus OH 43210": {
 "alt": null,
-"alt_when": "2026-12-16",
+"alt_when": "2026-12-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-12-16"
+"when": "2026-12-30"
 },
 "See attached list. Mansfield OH 44901": {
 "alt": null,
-"alt_when": "2026-12-16",
+"alt_when": "2026-12-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-12-16"
+"when": "2026-12-30"
 },
 "See attached list. Marion OH 43301": {
 "alt": null,
-"alt_when": "2026-12-16",
+"alt_when": "2026-12-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-12-16"
+"when": "2026-12-30"
 },
 "See attached list. Newark OH 43056": {
 "alt": null,
-"alt_when": "2026-12-16",
+"alt_when": "2026-12-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-12-16"
+"when": "2026-12-30"
 },
 "See attached list. Wooster OH 44691": {
 "alt": null,
-"alt_when": "2026-12-16",
+"alt_when": "2026-12-30",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-12-16"
+"when": "2026-12-30"
 },
 "Shurz Road over Elk Creek Middletown OH 45042": {
 "alt": null,
