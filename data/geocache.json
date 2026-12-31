@@ -55,12 +55,12 @@
 },
 "0.62 Miles West of SR-71 Columbus OH 43232": {
 "alt": null,
-"alt_when": "2026-12-17",
+"alt_when": "2026-12-31",
 "county": "",
 "match": "Tie",
 "matched": "",
 "type": "",
-"when": "2026-12-17"
+"when": "2026-12-31"
 },
 "0.92 Mi N Of SR245 Marysville OH 43040": {
 "alt": null,
@@ -167,12 +167,12 @@
 },
 "1.99 Miles East of SR-270 Columbus OH 43232": {
 "alt": null,
-"alt_when": "2026-12-17",
+"alt_when": "2026-12-31",
 "county": "",
 "match": "Tie",
 "matched": "",
 "type": "",
-"when": "2026-12-17"
+"when": "2026-12-31"
 },
 "10 EAST VINE ST. MT. VERNON OH 43050": {
 "county": "39083",
@@ -380,6 +380,13 @@
 "matched": "101 LAWRENCE ST, PROCTORVILLE, OH, 45669",
 "type": "Exact",
 "when": "2026-12-01"
+},
+"101 South St Claire Street Dayton OH 45402": {
+"county": "39113",
+"match": "Match",
+"matched": "101 S SAINT CLAIR ST, DAYTON, OH, 45402",
+"type": "Non_Exact",
+"when": "2026-12-31"
 },
 "10119 Walnut Creek Pike Ashville OH 43103": {
 "county": "39129",
@@ -1350,6 +1357,13 @@
 "matched": "118 ARLINGTON AVE SW, CANTON, OH, 44706",
 "type": "Exact",
 "when": "2026-11-16"
+},
+"118 East 4th Street Dayton OH 45402": {
+"county": "39113",
+"match": "Match",
+"matched": "118 E 4TH ST, DAYTON, OH, 45402",
+"type": "Exact",
+"when": "2026-12-31"
 },
 "118-120 Frank Street Dayton OH 45409": {
 "county": "39113",
@@ -3279,6 +3293,13 @@
 "type": "Exact",
 "when": "2026-12-18"
 },
+"1685 Universal Rd Columbus OH 43207": {
+"county": "39049",
+"match": "Match",
+"matched": "1685 UNIVERSAL RD, COLUMBUS, OH, 43207",
+"type": "Exact",
+"when": "2026-12-31"
+},
 "1692 Wakefield Mound Drive Piketon OH 45661": {
 "county": "39131",
 "match": "Match",
@@ -3871,12 +3892,12 @@
 },
 "19245 Vera Cruz Rd Fayetteville OH 45118": {
 "alt": null,
-"alt_when": "2026-12-17",
+"alt_when": "2026-12-31",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-12-17"
+"when": "2026-12-31"
 },
 "1925 TANNER AVE SW CANTON OH 44706": {
 "county": "39151",
@@ -5275,12 +5296,12 @@
 },
 "2350 COLLING RD.SE NEWARK OH 43055": {
 "alt": null,
-"alt_when": "2026-12-17",
+"alt_when": "2026-12-31",
 "county": "",
 "match": "No_Match",
 "matched": "",
 "type": "",
-"when": "2026-12-17"
+"when": "2026-12-31"
 },
 "2352 state route 45 austinburg OH 44010": {
 "alt": null,
@@ -7960,6 +7981,15 @@
 "type": "Exact",
 "when": "2026-12-12"
 },
+"3800 w 143 rd st cleveland OH 44111": {
+"alt": null,
+"alt_when": "2026-12-31",
+"county": "",
+"match": "No_Match",
+"matched": "",
+"type": "",
+"when": "2026-12-31"
+},
 "381 Robbins Rd. Niles OH 44446": {
 "county": "39155",
 "match": "Match",
@@ -10066,6 +10096,13 @@
 "type": "Exact",
 "when": "2026-12-10"
 },
+"56 State route 335 Beaver OH 45613": {
+"county": "39131",
+"match": "Match",
+"matched": "56 STATE RTE 335, BEAVER, OH, 45613",
+"type": "Exact",
+"when": "2026-12-31"
+},
 "5600 Central Ave./East 55 St. Cleveland OH 44104": {
 "county": "39035",
 "match": "Match",
@@ -10309,6 +10346,13 @@
 "matched": "5833 STUDENT ST, DAYTON, OH, 45449",
 "type": "Exact",
 "when": "2026-12-01"
+},
+"59 King Street Oberlin OH 44074": {
+"county": "39093",
+"match": "Match",
+"matched": "59 KING ST, OBERLIN, OH, 44074",
+"type": "Exact",
+"when": "2026-12-31"
 },
 "5903 Bramble Ave Cincinnati OH 45227": {
 "county": "39061",
@@ -12500,12 +12544,12 @@
 },
 "9873 Rd. 151 Oakwood OH 45873": {
 "alt": null,
-"alt_when": "2026-12-17",
+"alt_when": "2026-12-31",
 "county": "",
 "match": "Tie",
 "matched": "",
 "type": "",
-"when": "2026-12-17"
+"when": "2026-12-31"
 },
 "99 Kent St Akron OH 44308": {
 "county": "39153",
