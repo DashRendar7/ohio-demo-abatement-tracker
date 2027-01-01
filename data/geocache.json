@@ -5709,6 +5709,13 @@
 "type": "Exact",
 "when": "2026-11-16"
 },
+"2515 Medina Rd Medina OH 44256": {
+"county": "39103",
+"match": "Match",
+"matched": "2515 MEDINA RD, MEDINA, OH, 44256",
+"type": "Exact",
+"when": "2027-01-01"
+},
 "2515 Medina Rd Medina OH 44426": {
 "county": "39103",
 "match": "Match",
@@ -11440,6 +11447,13 @@
 "matched": "7488 RD 187, OAKWOOD, OH, 45873",
 "type": "Exact",
 "when": "2026-11-16"
+},
+"750 Faulkner Avenue Dayton OH 45402": {
+"county": "39113",
+"match": "Match",
+"matched": "750 FAULKNER AVE, DAYTON, OH, 45402",
+"type": "Exact",
+"when": "2027-01-01"
 },
 "752 N. Stewart Rd. Mansfield OH 44905": {
 "county": "39139",
