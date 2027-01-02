@@ -3,15 +3,15 @@
   "Census address match": 798,
   "County not confirmed": 8,
   "Likely county": 44,
-  "ODOT county code": 8,
+  "ODOT county code": 7,
   "ZIP in one county": 83
  },
- "built": "2027-01-01T20:08:35+00:00",
- "confirmed": 889,
- "epa_as_of": "12/31/2026 9:00:10 PM",
- "epa_posted": "Fri, 01 Jan 2027 19:38:08 GMT",
+ "built": "2027-01-02T06:50:29+00:00",
+ "confirmed": 888,
+ "epa_as_of": "1/1/2027 9:00:03 PM",
+ "epa_posted": "Sat, 02 Jan 2027 06:38:02 GMT",
  "epa_rows": 73798,
- "epa_sha256": "3841754aaf28e74e48f54095f5182cfc7d378bcd0e5f920098e401aa940a7547",
+ "epa_sha256": "394ba03cdf7f6c3c6c7952de87e198bf8a3a55fdde39e5806105b3b508259137",
  "likely": 44,
  "local_counties": {
   "1015": [
@@ -247,8 +247,8 @@
   "310": {
    "abate_underway": 129,
    "abate_upcoming": 22,
-   "demo_underway": 119,
-   "demo_upcoming": 32,
+   "demo_underway": 120,
+   "demo_upcoming": 31,
    "likely": 0,
    "maybe": 0,
    "not_confirmed": 0,
@@ -315,7 +315,7 @@
    "sites": 19
   },
   "574": {
-   "abate_underway": 6,
+   "abate_underway": 4,
    "abate_upcoming": 1,
    "demo_underway": 8,
    "demo_upcoming": 6,
@@ -357,18 +357,18 @@
   "83": {
    "abate_underway": 5,
    "abate_upcoming": 2,
-   "demo_underway": 11,
+   "demo_underway": 10,
    "demo_upcoming": 6,
    "likely": 1,
    "maybe": 1,
    "not_confirmed": 2,
-   "sites": 21
+   "sites": 20
   },
   "860": {
    "abate_underway": 129,
    "abate_upcoming": 22,
-   "demo_underway": 119,
-   "demo_upcoming": 32,
+   "demo_underway": 120,
+   "demo_upcoming": 31,
    "likely": 0,
    "maybe": 0,
    "not_confirmed": 0,
@@ -398,8 +398,8 @@
  "no_details": 1,
  "not_confirmed": 52,
  "not_confirmed_no_local": 4,
- "notifications": 688,
+ "notifications": 687,
  "review": 56,
- "sites": 941,
- "today": "2027-01-01"
+ "sites": 940,
+ "today": "2027-01-02"
 }
